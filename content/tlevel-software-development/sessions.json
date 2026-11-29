@@ -1118,9 +1118,9 @@
     "id": "week-11-lesson-1",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 1: Who owns each SDLC stage",
+      "title": "Lesson 1: Product owner, Scrum master, technical lead",
       "kind": "session",
-      "summary": "Retrieve SDLC stages and meet the first official role set.",
+      "summary": "Decide who leads when several people could help. Keep the decision with one role.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -1130,7 +1130,12 @@
       "activities": [
         "week-11-lesson-1-retrieval",
         "week-11-lesson-1-main",
-        "week-11-lesson-1-formative"
+        "week-11-lesson-1-formative",
+        "week-11-lesson-1-ex-04",
+        "week-11-lesson-1-ex-05",
+        "week-11-lesson-1-ex-06",
+        "week-11-lesson-1-ex-07",
+        "week-11-lesson-1-ex-08"
       ]
     }
   },
@@ -1140,9 +1145,9 @@
     "id": "week-11-lesson-2",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 2: Project manager responsibilities",
+      "title": "Lesson 2: Project manager",
       "kind": "session",
-      "summary": "Budget, scope, schedule, risk and quality.",
+      "summary": "Plan, communicate, depend, escalate and stay accountable without taking the product decision.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -1152,7 +1157,12 @@
       "activities": [
         "week-11-lesson-2-retrieval",
         "week-11-lesson-2-main",
-        "week-11-lesson-2-formative"
+        "week-11-lesson-2-formative",
+        "week-11-lesson-2-ex-04",
+        "week-11-lesson-2-ex-05",
+        "week-11-lesson-2-ex-06",
+        "week-11-lesson-2-ex-07",
+        "week-11-lesson-2-ex-08"
       ]
     }
   },
@@ -1162,9 +1172,9 @@
     "id": "week-11-lesson-3",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 3: Analyst, designer, and assigning the increment",
+      "title": "Lesson 3: Systems analyst and UX/UI designer",
       "kind": "session",
-      "summary": "Assign the first role set to one Oakfield increment.",
+      "summary": "Separate what the service must do from how a person gets through it. Include a disagreement.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -1174,7 +1184,12 @@
       "activities": [
         "week-11-lesson-3-retrieval",
         "week-11-lesson-3-main",
-        "week-11-lesson-3-formative"
+        "week-11-lesson-3-formative",
+        "week-11-lesson-3-ex-04",
+        "week-11-lesson-3-ex-05",
+        "week-11-lesson-3-ex-06",
+        "week-11-lesson-3-ex-07",
+        "week-11-lesson-3-ex-08"
       ]
     }
   },
@@ -1184,9 +1199,9 @@
     "id": "week-11-homework",
     "version": "0.1.0",
     "metadata": {
-      "title": "Homework: job advertisement",
+      "title": "Homework: a job advert",
       "kind": "homework",
-      "summary": "Research one job advertisement for a digital role from this week's set and list the responsibilities that match the specification.",
+      "summary": "Read a real digital job advert and map three responsibilities to roles from this week.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"

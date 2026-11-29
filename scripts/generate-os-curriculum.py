@@ -19,15 +19,16 @@ from week7_curriculum import WEEK_7
 from week8_curriculum import WEEK_8
 from week9_curriculum import WEEK_9
 from week10_curriculum import WEEK_10
+from week11_curriculum import WEEK_11
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "tlevel-software-development"
 SCHEMA = "0.1.0"
-# Authoring form of the live package 0.4.47 (5 November 2026).
 # 0.4.32 to 0.4.46 changed visibility only. 0.4.47 published the Week 7
-# activities. Answers and teacher notes stay in this authoring copy.
-# Do not treat a higher number as a new publication.
-PACKAGE_VERSION = "0.4.47"
+# activities (5 November 2026). 0.4.48 is the Weeks 8 to 11 content
+# publication. Do not reuse 0.4.48 for a visibility-only bump.
+# Answers and teacher notes stay in this authoring copy.
+PACKAGE_VERSION = "0.4.48"
 
 # Weeks available to learners in live package 0.4.47.
 # Admin can still override visibility without a git commit.
@@ -754,65 +755,7 @@ WEEKS_REST = [
     WEEK_8,
     WEEK_9,
     WEEK_10,
-    w(11, "Digital Team Roles, Product Owner to Designer", "2026-11-23", "digital-team",
-      "LO1 / 1.2 — identify product owner, Scrum master and technical lead; explain project manager, systems analyst and UX/UI designer roles",
-      ["lo1"],
-      [("w11-po-sm-lead", "Identify product owner, Scrum master and technical lead roles"), ("w11-pm", "Explain the project manager role"), ("w11-analyst-ux", "Explain systems analyst and UX/UI designer responsibilities")],
-      [
-        L("Lesson 1: Who owns each SDLC stage", "Retrieve SDLC stages and meet the first official role set.",
-          A("Retrieval: guessed owners", "Name who you think owns each stage before seeing the official set.", "Retrieval", 8, ["Roles", "SDLC"], [
-              ("h2", "Before the role cards"),
-              ("short", "guess", "Who did you think owned requirements, design and go-live before this lesson?", "Requirements: ... Design: ... Go-live: ..."),
-              ("single", "q1", "Software is delivered by:",
-               [("a", "A single genius with no handovers"), ("b", "A team with distinct responsibilities and handovers"), ("c", "The client typing the code"), ("d", "Testers only, after everyone else has finished")],
-               "b", "Understanding roles is required to plan work, communication and quality.", "Diverse teams can reduce blind spots about users, accessibility and ethical risk."),
-          ]),
-          A("Introduce the first role set", "Product owner, Scrum master, technical lead, project manager, systems analyst, UX/UI designer.", "Guided learning", 35, ["Digital team"], [
-              ("h2", "First role set"),
-              ("p", "intro", "The tutor models who is responsible in a requirements workshop, a design review and a planning meeting. The client is not assumed to be the only user. The product owner is not the same as the project manager."),
-              ("short", "match", "In your own words, what does each of these do: product owner, Scrum master, technical lead?", "PO: ... SM: ... Tech lead: ..."),
-              ("short", "handover", "Explain one handover between systems analyst and UX/UI designer on Oakfield.", "Handover: ..."),
-              ("t", "SoL Week 11: role cards and large-team diagram. Supported: match pairs. Extension: conflict between two roles."),
-          ]),
-          A("Progress check: PO versus PM", "Distinguish product owner from project manager.", "Progress check", 8, ["Product owner", "Project manager"], [
-              ("h2", "Two different jobs"),
-              ("short", "diff", "How is the product owner different from the project manager on Oakfield?", "PO: ... PM: ..."),
-          ])),
-        L("Lesson 2: Project manager responsibilities", "Budget, scope, schedule, risk and quality.",
-          A("Retrieval: PM is not PO", "Retrieve the PO/PM distinction.", "Retrieval", 8, ["Project manager"], [
-              ("h2", "Retrieve the distinction"),
-              ("short", "pm", "Name the five PM concerns taught this week.", "Budget, ..."),
-          ]),
-          A("PM on the Oakfield increment", "Apply PM concerns to one increment.", "Guided learning", 30, ["Project manager"], [
-              ("h2", "Budget, scope, schedule, risk, quality"),
-              ("short", "apply", "For Oakfield increment 1, write one note under each PM concern.", "Budget: ... Scope: ... Schedule: ... Risk: ... Quality: ..."),
-              ("short", "conflict", "Give one conflict that could appear between PM (schedule) and PO (scope), and how it should be resolved.", "Conflict: ... Resolution: ..."),
-              ("t", "SoL Week 11: PM covers budget, scope, schedule, risk and quality."),
-          ]),
-          A("Progress check: client is not the only user", "Check that the client is not assumed to be the only user.", "Progress check", 8, ["Users"], [
-              ("h2", "Users beyond the sponsor"),
-              ("short", "users", "Name two Oakfield users who are not the paying client.", "1. ... 2. ..."),
-          ])),
-        L("Lesson 3: Analyst, designer, and assigning the increment", "Assign the first role set to one Oakfield increment.",
-          A("Retrieval: analyst versus designer", "Retrieve the handover between analyst and designer.", "Retrieval", 8, ["Systems analyst", "UX/UI"], [
-              ("h2", "Handover"),
-              ("short", "h", "What does the analyst pass to the designer on Oakfield?", "They pass..."),
-          ]),
-          A("Assign roles to the increment", "Independent application: role assignment with a PO/PM justification.", "Independent application", 25, ["Roles"], [
-              ("h2", "Assign the first set"),
-              ("short", "assign", "Assign PO, Scrum master, technical lead, PM, systems analyst and UX/UI designer to the Oakfield increment. One sentence each on what they own this sprint.", "PO: ..."),
-              ("short", "why", "Why is the product owner not the same as the project manager here?", "Because..."),
-              ("t", "SoL Week 11 independent: assign roles; justify PO vs PM."),
-          ]),
-          A("Progress check: analyst–designer handover", "Explain one handover between analyst and designer.", "Progress check", 8, ["Handovers"], [
-              ("h2", "If the handover is skipped"),
-              ("short", "skip", "What fails if the designer never sees the analyst's user stories?", "Then..."),
-          ])),
-      ],
-      H("Homework: job advertisement", "Research one job advertisement for a digital role from this week's set and list the responsibilities that match the specification.", "job-ad", 20, ["Roles", "Industry"], [
-          ("h2", "Independent study"),
-          ("short", "ad", "Role title, organisation, and three responsibilities that match this week's specification.", "Title: ... Matches: ..."),
-      ])),
+    WEEK_11,
     w(12, "Remaining Team Roles and Agile Artefacts", "2026-11-30", "digital-team",
       "LO1 / 1.2 — identify developer, operations and security roles; explain tester and QA; use Agile sprints, epics, stories and spikes",
       ["lo1"],

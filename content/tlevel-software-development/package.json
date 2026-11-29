@@ -2,7 +2,7 @@
   "schema": "lp.content.package",
   "schemaVersion": "0.1.0",
   "id": "tlevel-software-development-content",
-  "version": "0.4.47",
+  "version": "0.4.48",
   "hub": {
     "schema": "lp.content.hub",
     "schemaVersion": "0.1.0",
@@ -2800,9 +2800,9 @@
       "id": "week-11-lesson-1",
       "version": "0.1.0",
       "metadata": {
-        "title": "Lesson 1: Who owns each SDLC stage",
+        "title": "Lesson 1: Product owner, Scrum master, technical lead",
         "kind": "session",
-        "summary": "Retrieve SDLC stages and meet the first official role set.",
+        "summary": "Decide who leads when several people could help. Keep the decision with one role.",
         "sortOrder": 1,
         "defaultOpen": true,
         "status": "available"
@@ -2812,7 +2812,12 @@
         "activities": [
           "week-11-lesson-1-retrieval",
           "week-11-lesson-1-main",
-          "week-11-lesson-1-formative"
+          "week-11-lesson-1-formative",
+          "week-11-lesson-1-ex-04",
+          "week-11-lesson-1-ex-05",
+          "week-11-lesson-1-ex-06",
+          "week-11-lesson-1-ex-07",
+          "week-11-lesson-1-ex-08"
         ]
       }
     },
@@ -2822,9 +2827,9 @@
       "id": "week-11-lesson-2",
       "version": "0.1.0",
       "metadata": {
-        "title": "Lesson 2: Project manager responsibilities",
+        "title": "Lesson 2: Project manager",
         "kind": "session",
-        "summary": "Budget, scope, schedule, risk and quality.",
+        "summary": "Plan, communicate, depend, escalate and stay accountable without taking the product decision.",
         "sortOrder": 2,
         "defaultOpen": false,
         "status": "available"
@@ -2834,7 +2839,12 @@
         "activities": [
           "week-11-lesson-2-retrieval",
           "week-11-lesson-2-main",
-          "week-11-lesson-2-formative"
+          "week-11-lesson-2-formative",
+          "week-11-lesson-2-ex-04",
+          "week-11-lesson-2-ex-05",
+          "week-11-lesson-2-ex-06",
+          "week-11-lesson-2-ex-07",
+          "week-11-lesson-2-ex-08"
         ]
       }
     },
@@ -2844,9 +2854,9 @@
       "id": "week-11-lesson-3",
       "version": "0.1.0",
       "metadata": {
-        "title": "Lesson 3: Analyst, designer, and assigning the increment",
+        "title": "Lesson 3: Systems analyst and UX/UI designer",
         "kind": "session",
-        "summary": "Assign the first role set to one Oakfield increment.",
+        "summary": "Separate what the service must do from how a person gets through it. Include a disagreement.",
         "sortOrder": 3,
         "defaultOpen": false,
         "status": "available"
@@ -2856,7 +2866,12 @@
         "activities": [
           "week-11-lesson-3-retrieval",
           "week-11-lesson-3-main",
-          "week-11-lesson-3-formative"
+          "week-11-lesson-3-formative",
+          "week-11-lesson-3-ex-04",
+          "week-11-lesson-3-ex-05",
+          "week-11-lesson-3-ex-06",
+          "week-11-lesson-3-ex-07",
+          "week-11-lesson-3-ex-08"
         ]
       }
     },
@@ -2866,9 +2881,9 @@
       "id": "week-11-homework",
       "version": "0.1.0",
       "metadata": {
-        "title": "Homework: job advertisement",
+        "title": "Homework: a job advert",
         "kind": "homework",
-        "summary": "Research one job advertisement for a digital role from this week's set and list the responsibilities that match the specification.",
+        "summary": "Read a real digital job advert and map three responsibilities to roles from this week.",
         "sortOrder": 4,
         "defaultOpen": false,
         "status": "available"
@@ -36680,26 +36695,23 @@
       "id": "week-11-lesson-1-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: guessed owners",
+        "title": "Three roles, three jobs",
         "status": "available",
-        "summary": "Name who you think owns each stage before seeing the official set.",
+        "summary": "Say what each role owns on Oakfield.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-1-retrieval",
         "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "activityType": "Written response",
         "topics": [
-          "Roles",
-          "SDLC"
+          "Team roles"
         ],
-        "detail": "Name who you think owns each stage before seeing the official set."
+        "detail": "Say what each role owns on Oakfield."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
-          "w11-analyst-ux"
+          "w11-po-sm-lead"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -36710,69 +36722,19 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-retrieval-title",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "heading",
-          "content": {
-            "text": "Before the role cards",
-            "level": 2
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-retrieval-guess",
+          "id": "week-11-lesson-1-retrieval-roles",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-1-retrieval:guess",
-            "sourceQuestionId": "guess",
-            "prompt": "Who did you think owned requirements, design and go-live before this lesson?",
-            "placeholder": "Requirements: ... Design: ... Go-live: ..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-retrieval-q1",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "single-choice",
-          "content": {
-            "formative": true,
-            "questionId": "week-11-lesson-1-retrieval:q1",
-            "sourceQuestionId": "q1",
-            "sourceType": "single",
-            "prompt": "Software is delivered by:",
-            "options": [
-              {
-                "id": "a",
-                "label": "A single genius with no handovers"
-              },
-              {
-                "id": "b",
-                "label": "A team with distinct responsibilities and handovers"
-              },
-              {
-                "id": "c",
-                "label": "The client typing the code"
-              },
-              {
-                "id": "d",
-                "label": "Testers only, after everyone else has finished"
-              }
-            ],
-            "correctOptionId": "b",
-            "feedback": {
-              "correct": "Understanding roles is required to plan work, communication and quality.",
-              "incorrect": "Diverse teams can reduce blind spots about users, accessibility and ethical risk."
-            }
+            "questionId": "week-11-lesson-1-retrieval:roles",
+            "sourceQuestionId": "roles",
+            "prompt": "In one line each, what does the product owner own, what does the Scrum master protect, and what does the technical lead decide?",
+            "placeholder": "Product owner: ... Scrum master: ... Technical lead: ...",
+            "guidance": "The product owner owns what is in and why. The Scrum master protects the way the team works. The technical lead decides how the product is built.",
+            "minChars": 80
           }
         }
       ]
@@ -36783,25 +36745,23 @@
       "id": "week-11-lesson-1-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "Introduce the first role set",
+        "title": "Who leads this decision",
         "status": "available",
-        "summary": "Product owner, Scrum master, technical lead, project manager, systems analyst, UX/UI designer.",
+        "summary": "Several people could speak. One should lead.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-1-main",
-        "estimatedDurationMinutes": 35,
-        "activityType": "Guided learning",
+        "estimatedDurationMinutes": 12,
+        "activityType": "Written response",
         "topics": [
-          "Digital team"
+          "Accountability"
         ],
-        "detail": "Product owner, Scrum master, technical lead, project manager, systems analyst, UX/UI designer."
+        "detail": "Several people could speak. One should lead."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
-          "w11-analyst-ux"
+          "w11-po-sm-lead"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -36818,64 +36778,44 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "First role set",
+            "text": "One decision, one owner",
             "level": 2
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-main-intro",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "paragraph",
-          "content": {
-            "text": "The tutor models who is responsible in a requirements workshop, a design review and a planning meeting. The client is not assumed to be the only user. The product owner is not the same as the project manager."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-main-match",
+          "id": "week-11-lesson-1-main-cut",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-1-main:match",
-            "sourceQuestionId": "match",
-            "prompt": "In your own words, what does each of these do: product owner, Scrum master, technical lead?",
-            "placeholder": "PO: ... SM: ... Tech lead: ..."
+            "questionId": "week-11-lesson-1-main:cut",
+            "sourceQuestionId": "cut",
+            "prompt": "The course catalogue must lose one feature before Thursday. Who leads that decision, who else is consulted, and why?",
+            "placeholder": "Leads: ... Consulted: ... Why: ...",
+            "guidance": "The product owner leads because it is a priority. The technical lead is consulted on what is feasible. The Scrum master does not choose the feature.",
+            "minChars": 90
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-main-handover",
+          "id": "week-11-lesson-1-main-blocked",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-1-main:handover",
-            "sourceQuestionId": "handover",
-            "prompt": "Explain one handover between systems analyst and UX/UI designer on Oakfield.",
-            "placeholder": "Handover: ..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-main-teacher",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "teacher-note",
-          "content": {
-            "text": "SoL Week 11: role cards and large-team diagram. Supported: match pairs. Extension: conflict between two roles."
+            "questionId": "week-11-lesson-1-main:blocked",
+            "sourceQuestionId": "blocked",
+            "prompt": "The team is blocked because two people are editing the same acceptance criterion. Who should step in first, and what do they do?",
+            "placeholder": "Who: ... They: ...",
+            "guidance": "The Scrum master steps in to clear the working problem. They do not rewrite the criterion. The product owner still owns the wording.",
+            "minChars": 70
           }
         }
       ]
@@ -36886,26 +36826,23 @@
       "id": "week-11-lesson-1-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: PO versus PM",
+        "title": "Priority versus design",
         "status": "available",
-        "summary": "Distinguish product owner from project manager.",
+        "summary": "Separate the two decisions.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-1-formative",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
         "topics": [
-          "Product owner",
-          "Project manager"
+          "Product owner"
         ],
-        "detail": "Distinguish product owner from project manager."
+        "detail": "Separate the two decisions."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
-          "w11-analyst-ux"
+          "w11-po-sm-lead"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -36916,30 +36853,364 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-formative-title",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "heading",
-          "content": {
-            "text": "Two different jobs",
-            "level": 2
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-1-formative-diff",
+          "id": "week-11-lesson-1-formative-split",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-1-formative:diff",
-            "sourceQuestionId": "diff",
-            "prompt": "How is the product owner different from the project manager on Oakfield?",
-            "placeholder": "PO: ... PM: ..."
+            "questionId": "week-11-lesson-1-formative:split",
+            "sourceQuestionId": "split",
+            "prompt": "A tutor asks for a new confirmation sentence and a new database. Which of those is a product-owner decision, and which needs the technical lead?",
+            "placeholder": "Product owner: ... Technical lead: ...",
+            "guidance": "Whether the sentence is in scope is the product owner. How the data is stored is the technical lead.",
+            "minChars": 60
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-1-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "The catalogue cut",
+        "status": "available",
+        "summary": "Pick the person who decides.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-1-ex-04",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Product owner"
+        ],
+        "detail": "Pick the person who decides."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-po-sm-lead"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-1-ex-04-who",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-1-ex-04:who",
+            "sourceQuestionId": "who",
+            "sourceType": "single",
+            "prompt": "Oakfield can ship the register or the course catalogue this month, not both. Who decides which one is in the release?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Whoever wrote the most code this week"
+              },
+              {
+                "id": "b",
+                "label": "The product owner, after hearing what is feasible"
+              },
+              {
+                "id": "c",
+                "label": "The Scrum master, because they run the meeting"
+              },
+              {
+                "id": "d",
+                "label": "The first tutor who sends an email"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "Priority is the product owner's decision. Feasibility is advice, not the decision itself.",
+              "incorrect": "The Scrum master does not choose the product."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-1-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A blocked morning",
+        "status": "available",
+        "summary": "The working method is stuck. The product is not.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-1-ex-05",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Scrum master"
+        ],
+        "detail": "The working method is stuck. The product is not."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-po-sm-lead"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-1-ex-05-sm",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-1-ex-05:sm",
+            "sourceQuestionId": "sm",
+            "sourceType": "single",
+            "prompt": "Two developers disagree about who picks up the confirmation change, and the morning is stuck. Who should act first?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The product owner, by rewriting the requirement"
+              },
+              {
+                "id": "b",
+                "label": "The Scrum master, by helping the team agree how the work is picked up"
+              },
+              {
+                "id": "c",
+                "label": "A learner in the evening class"
+              },
+              {
+                "id": "d",
+                "label": "Nobody, because disagreement means the work should be deleted"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "This is a way-of-working problem. The Scrum master helps the team unblock. The requirement stays with the product owner.",
+              "incorrect": "Do not delete the work to avoid the conversation."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-1-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A technical fork",
+        "status": "available",
+        "summary": "The sentence is agreed. The design is not.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-1-ex-06",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Technical lead"
+        ],
+        "detail": "The sentence is agreed. The design is not."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-po-sm-lead"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-1-ex-06-lead",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-1-ex-06:lead",
+            "sourceQuestionId": "lead",
+            "sourceType": "single",
+            "prompt": "The confirmation sentence is agreed. Two sound designs would store it differently. Who should lead that choice?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The technical lead, with the team"
+              },
+              {
+                "id": "b",
+                "label": "The product owner, because every choice is a product choice"
+              },
+              {
+                "id": "c",
+                "label": "The college principal, in the same meeting as the budget"
+              },
+              {
+                "id": "d",
+                "label": "Whichever design uses more files"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "How it is built is the technical lead's decision once the sentence is in scope.",
+              "incorrect": "More files is not a reason."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-1-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Sort the decisions",
+        "status": "available",
+        "summary": "Three decisions, three owners.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-1-ex-07",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Team roles"
+        ],
+        "detail": "Three decisions, three owners."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-po-sm-lead"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-1-ex-07-own",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-1-ex-07:own",
+            "sourceQuestionId": "own",
+            "prompt": "Who leads each decision?",
+            "categories": [
+              {
+                "id": "po",
+                "label": "Product owner"
+              },
+              {
+                "id": "sm",
+                "label": "Scrum master"
+              },
+              {
+                "id": "tl",
+                "label": "Technical lead"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "Whether the catalogue cut is acceptable to the sponsor",
+                "correctCategoryId": "po"
+              },
+              {
+                "id": "item-2",
+                "label": "How the team picks up work when two people are stuck",
+                "correctCategoryId": "sm"
+              },
+              {
+                "id": "item-3",
+                "label": "Which of two sound designs stores the confirmation",
+                "correctCategoryId": "tl"
+              }
+            ],
+            "feedback": {
+              "correct": "Value and priority sit with the product owner. The working method sits with the Scrum master. The design choice sits with the technical lead.",
+              "incorrect": "Do not give every decision to the product owner."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-1-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Tell the sponsor",
+        "status": "available",
+        "summary": "Write one sentence the product owner could say.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-1-ex-08",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
+        "topics": [
+          "Stakeholders"
+        ],
+        "detail": "Write one sentence the product owner could say."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-po-sm-lead"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-1-ex-08-say",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-1-ex-08:say",
+            "sourceQuestionId": "say",
+            "prompt": "Write the sentence the product owner uses to tell the sponsor that the catalogue is deferred and the register ships.",
+            "placeholder": "Sentence: ...",
+            "guidance": "Name what ships, what waits, and why. Do not blame a developer.",
+            "minChars": 40
           }
         }
       ]
@@ -36950,25 +37221,23 @@
       "id": "week-11-lesson-2-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: PM is not PO",
+        "title": "What the project manager owns",
         "status": "available",
-        "summary": "Retrieve the PO/PM distinction.",
+        "summary": "Separate the plan from the product choice.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-2-retrieval",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
         "topics": [
           "Project manager"
         ],
-        "detail": "Retrieve the PO/PM distinction."
+        "detail": "Separate the plan from the product choice."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
-          "w11-analyst-ux"
+          "w11-pm"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -36976,19 +37245,6 @@
         "prerequisites": []
       },
       "blocks": [
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-2-retrieval-title",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "heading",
-          "content": {
-            "text": "Retrieve the distinction",
-            "level": 2
-          }
-        },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
@@ -37001,8 +37257,10 @@
             "formative": true,
             "questionId": "week-11-lesson-2-retrieval:pm",
             "sourceQuestionId": "pm",
-            "prompt": "Name the five PM concerns taught this week.",
-            "placeholder": "Budget, ..."
+            "prompt": "What does the project manager own on Oakfield, and what do they not decide?",
+            "placeholder": "Owns: ... Does not decide: ...",
+            "guidance": "They own the plan, the dependencies and the communication. They do not choose which feature is in the product.",
+            "minChars": 60
           }
         }
       ]
@@ -37013,25 +37271,23 @@
       "id": "week-11-lesson-2-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "PM on the Oakfield increment",
+        "title": "A late dependency",
         "status": "available",
-        "summary": "Apply PM concerns to one increment.",
+        "summary": "The confirmation copy is late. Someone has to act.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-2-main",
-        "estimatedDurationMinutes": 30,
-        "activityType": "Guided learning",
+        "estimatedDurationMinutes": 12,
+        "activityType": "Written response",
         "topics": [
-          "Project manager"
+          "Dependencies"
         ],
-        "detail": "Apply PM concerns to one increment."
+        "detail": "The confirmation copy is late. Someone has to act."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
-          "w11-analyst-ux"
+          "w11-pm"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -37048,52 +37304,44 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Budget, scope, schedule, risk, quality",
+            "text": "The plan, not the product",
             "level": 2
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-2-main-apply",
+          "id": "week-11-lesson-2-main-late",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-2-main:apply",
-            "sourceQuestionId": "apply",
-            "prompt": "For Oakfield increment 1, write one note under each PM concern.",
-            "placeholder": "Budget: ... Scope: ... Schedule: ... Risk: ... Quality: ..."
+            "questionId": "week-11-lesson-2-main:late",
+            "sourceQuestionId": "late",
+            "prompt": "The sentence the tutors must see is not written, and Thursday is close. What does the project manager do, and who do they ask for the wording?",
+            "placeholder": "The project manager: ... They ask: ...",
+            "guidance": "They surface the dependency and the date. The product owner still owns the wording. The project manager does not invent the sentence.",
+            "minChars": 80
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-2-main-conflict",
+          "id": "week-11-lesson-2-main-tell",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-2-main:conflict",
-            "sourceQuestionId": "conflict",
-            "prompt": "Give one conflict that could appear between PM (schedule) and PO (scope), and how it should be resolved.",
-            "placeholder": "Conflict: ... Resolution: ..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-2-main-teacher",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "teacher-note",
-          "content": {
-            "text": "SoL Week 11: PM covers budget, scope, schedule, risk and quality."
+            "questionId": "week-11-lesson-2-main:tell",
+            "sourceQuestionId": "tell",
+            "prompt": "Write the note to the evening tutors if the sentence will not be ready. Plain language.",
+            "placeholder": "Note: ...",
+            "guidance": "Say what will not change on Thursday and what they should keep doing. Do not describe the database.",
+            "minChars": 50
           }
         }
       ]
@@ -37104,25 +37352,23 @@
       "id": "week-11-lesson-2-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: client is not the only user",
+        "title": "Escalate or decide",
         "status": "available",
-        "summary": "Check that the client is not assumed to be the only user.",
+        "summary": "The project manager has a limit.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-2-formative",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
         "topics": [
-          "Users"
+          "Escalation"
         ],
-        "detail": "Check that the client is not assumed to be the only user."
+        "detail": "The project manager has a limit."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
-          "w11-analyst-ux"
+          "w11-pm"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -37133,30 +37379,344 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-2-formative-title",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "heading",
-          "content": {
-            "text": "Users beyond the sponsor",
-            "level": 2
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-2-formative-users",
+          "id": "week-11-lesson-2-formative-esc",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-2-formative:users",
-            "sourceQuestionId": "users",
-            "prompt": "Name two Oakfield users who are not the paying client.",
-            "placeholder": "1. ... 2. ..."
+            "questionId": "week-11-lesson-2-formative:esc",
+            "sourceQuestionId": "esc",
+            "prompt": "The sponsor and the product owner disagree about the catalogue cut, and the date will slip. What does the project manager escalate, and what do they still not decide?",
+            "placeholder": "Escalate: ... Not their decision: ...",
+            "guidance": "Escalate the disagreement and the date risk. The product choice remains with the product owner and the sponsor.",
+            "minChars": 60
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-2-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Who owns the date",
+        "status": "available",
+        "summary": "A slip is a plan problem.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-2-ex-04",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Project manager"
+        ],
+        "detail": "A slip is a plan problem."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-pm"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-2-ex-04-date",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-2-ex-04:date",
+            "sourceQuestionId": "date",
+            "sourceType": "single",
+            "prompt": "The confirmation copy is three days late and Thursday's class is at risk. Who should make that risk visible first?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The project manager"
+              },
+              {
+                "id": "b",
+                "label": "A learner who has not seen the register"
+              },
+              {
+                "id": "c",
+                "label": "Nobody, until the class has already failed"
+              },
+              {
+                "id": "d",
+                "label": "The person who designs the logo"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Making the date risk visible is the project manager's job. Waiting until the class fails is too late.",
+              "incorrect": "The logo is not this risk."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-2-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A business note and a technical note",
+        "status": "available",
+        "summary": "Same fact, two audiences.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-2-ex-05",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Communication"
+        ],
+        "detail": "Same fact, two audiences."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-pm"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-2-ex-05-two",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-2-ex-05:two",
+            "sourceQuestionId": "two",
+            "prompt": "The register will keep the previous confirmation on Thursday. Write one sentence for tutors and one sentence for the technical lead.",
+            "placeholder": "Tutors: ... Technical lead: ...",
+            "guidance": "Tutors hear what they will see in class. The technical lead hears that the sentence change is deferred and the previous behaviour stays.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-2-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Accountability",
+        "status": "available",
+        "summary": "Saying who is accountable is not the same as blaming.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-2-ex-06",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Accountability"
+        ],
+        "detail": "Saying who is accountable is not the same as blaming."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-pm"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-2-ex-06-acc",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-2-ex-06:acc",
+            "sourceQuestionId": "acc",
+            "sourceType": "single",
+            "prompt": "The date slipped because the sentence was late. Who is accountable for the plan that did not show the risk in time?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The project manager, for the plan and the warning"
+              },
+              {
+                "id": "b",
+                "label": "Every learner in the evening class"
+              },
+              {
+                "id": "c",
+                "label": "Nobody, because a plan is only a suggestion"
+              },
+              {
+                "id": "d",
+                "label": "The Scrum master, for the wording of the sentence"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The project manager is accountable for the plan and for raising the risk. The wording itself is still the product owner's.",
+              "incorrect": "A plan is a commitment to look ahead."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-2-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Sort the project manager's work",
+        "status": "available",
+        "summary": "Four actions. Only some are theirs.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-2-ex-07",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Project manager"
+        ],
+        "detail": "Four actions. Only some are theirs."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-pm"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-2-ex-07-job",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-2-ex-07:job",
+            "sourceQuestionId": "job",
+            "prompt": "Whose job is each action?",
+            "categories": [
+              {
+                "id": "pm",
+                "label": "Project manager"
+              },
+              {
+                "id": "po",
+                "label": "Product owner"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "Record that the sentence is a dependency for Thursday",
+                "correctCategoryId": "pm"
+              },
+              {
+                "id": "item-2",
+                "label": "Decide the wording tutors will see",
+                "correctCategoryId": "po"
+              },
+              {
+                "id": "item-3",
+                "label": "Tell tutors the date has moved",
+                "correctCategoryId": "pm"
+              },
+              {
+                "id": "item-4",
+                "label": "Accept or reject the catalogue cut",
+                "correctCategoryId": "po"
+              }
+            ],
+            "feedback": {
+              "correct": "The plan, the dependency and the notice sit with the project manager. The wording and the cut sit with the product owner.",
+              "incorrect": "Do not give the product choice to the project manager."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-2-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A disagreement in the room",
+        "status": "available",
+        "summary": "Both people are right about their own job.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-2-ex-08",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
+        "topics": [
+          "Disagreements"
+        ],
+        "detail": "Both people are right about their own job."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-pm"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-2-ex-08-room",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-2-ex-08:room",
+            "sourceQuestionId": "room",
+            "prompt": "The product owner wants the new sentence on Thursday. The technical lead says the test has not been re-run. What should the project manager say in the room?",
+            "placeholder": "They say: ...",
+            "guidance": "Name both facts and the date. Do not tell the technical lead to skip the test, and do not invent a new sentence.",
+            "minChars": 60
           }
         }
       ]
@@ -37167,25 +37727,23 @@
       "id": "week-11-lesson-3-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: analyst versus designer",
+        "title": "Analyst and designer",
         "status": "available",
-        "summary": "Retrieve the handover between analyst and designer.",
+        "summary": "Two different questions.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-3-retrieval",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
         "topics": [
-          "Systems analyst",
-          "UX/UI"
+          "Analysis",
+          "Design"
         ],
-        "detail": "Retrieve the handover between analyst and designer."
+        "detail": "Two different questions."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
           "w11-analyst-ux"
         ],
         "assignment": "os-formative",
@@ -37197,30 +37755,19 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-3-retrieval-title",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "heading",
-          "content": {
-            "text": "Handover",
-            "level": 2
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-3-retrieval-h",
+          "id": "week-11-lesson-3-retrieval-two",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-3-retrieval:h",
-            "sourceQuestionId": "h",
-            "prompt": "What does the analyst pass to the designer on Oakfield?",
-            "placeholder": "They pass..."
+            "questionId": "week-11-lesson-3-retrieval:two",
+            "sourceQuestionId": "two",
+            "prompt": "What question does the systems analyst answer for Oakfield, and what question does the UX/UI designer answer?",
+            "placeholder": "Analyst: ... Designer: ...",
+            "guidance": "The analyst asks what the service must do and for whom. The designer asks how a person gets through that task on the screen.",
+            "minChars": 70
           }
         }
       ]
@@ -37231,24 +37778,22 @@
       "id": "week-11-lesson-3-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "Assign roles to the increment",
+        "title": "A tutor cannot tell it saved",
         "status": "available",
-        "summary": "Independent application: role assignment with a PO/PM justification.",
+        "summary": "The requirement and the screen are both involved.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-3-main",
-        "estimatedDurationMinutes": 25,
-        "activityType": "Independent application",
+        "estimatedDurationMinutes": 12,
+        "activityType": "Written response",
         "topics": [
-          "Roles"
+          "User needs"
         ],
-        "detail": "Independent application: role assignment with a PO/PM justification."
+        "detail": "The requirement and the screen are both involved."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
           "w11-analyst-ux"
         ],
         "assignment": "os-formative",
@@ -37266,52 +37811,44 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Assign the first set",
+            "text": "Need, then screen",
             "level": 2
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-3-main-assign",
+          "id": "week-11-lesson-3-main-need",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-3-main:assign",
-            "sourceQuestionId": "assign",
-            "prompt": "Assign PO, Scrum master, technical lead, PM, systems analyst and UX/UI designer to the Oakfield increment. One sentence each on what they own this sprint.",
-            "placeholder": "PO: ..."
+            "questionId": "week-11-lesson-3-main:need",
+            "sourceQuestionId": "need",
+            "prompt": "Tutors cannot tell that a register saved. What does the analyst record, and what does the designer change?",
+            "placeholder": "Analyst: ... Designer: ...",
+            "guidance": "The analyst records the need: a tutor must know the save worked. The designer changes the confirmation so that need is visible.",
+            "minChars": 80
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-3-main-why",
+          "id": "week-11-lesson-3-main-disagree",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-3-main:why",
-            "sourceQuestionId": "why",
-            "prompt": "Why is the product owner not the same as the project manager here?",
-            "placeholder": "Because..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-3-main-teacher",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "teacher-note",
-          "content": {
-            "text": "SoL Week 11 independent: assign roles; justify PO vs PM."
+            "questionId": "week-11-lesson-3-main:disagree",
+            "sourceQuestionId": "disagree",
+            "prompt": "The designer wants a short sentence. A stakeholder wants a paragraph of policy on the same screen. Who should resolve the conflict about what the screen is for, and what do you recommend?",
+            "placeholder": "Resolves: ... Recommend: ...",
+            "guidance": "The product owner resolves the scope. Recommend the short sentence that meets the tested need, with policy kept somewhere a tutor can find it.",
+            "minChars": 80
           }
         }
       ]
@@ -37322,24 +37859,22 @@
       "id": "week-11-lesson-3-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: analyst–designer handover",
+        "title": "One screen change",
         "status": "available",
-        "summary": "Explain one handover between analyst and designer.",
+        "summary": "Tie it to the need.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-lesson-3-formative",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
         "topics": [
-          "Handovers"
+          "UX/UI"
         ],
-        "detail": "Explain one handover between analyst and designer."
+        "detail": "Tie it to the need."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w11-po-sm-lead",
-          "w11-pm",
           "w11-analyst-ux"
         ],
         "assignment": "os-formative",
@@ -37351,30 +37886,343 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-3-formative-title",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "heading",
-          "content": {
-            "text": "If the handover is skipped",
-            "level": 2
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-11-lesson-3-formative-skip",
+          "id": "week-11-lesson-3-formative-screen",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-11-lesson-3-formative:skip",
-            "sourceQuestionId": "skip",
-            "prompt": "What fails if the designer never sees the analyst's user stories?",
-            "placeholder": "Then..."
+            "questionId": "week-11-lesson-3-formative:screen",
+            "sourceQuestionId": "screen",
+            "prompt": "Name one screen change that would show a tutor the register saved, and the need it meets.",
+            "placeholder": "Change: ... Need: ...",
+            "guidance": "A clear sentence such as 'Request received' in the place the tutor already looks. The need is knowing the save worked.",
+            "minChars": 50
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-3-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Whose question",
+        "status": "available",
+        "summary": "Pick the role.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-3-ex-04",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Systems analyst"
+        ],
+        "detail": "Pick the role."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-analyst-ux"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-3-ex-04-q",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-3-ex-04:q",
+            "sourceQuestionId": "q",
+            "sourceType": "single",
+            "prompt": "Someone must write down that a blank class must not be stored, and who is affected. Whose question is that?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The systems analyst"
+              },
+              {
+                "id": "b",
+                "label": "The UX/UI designer, because it mentions a screen"
+              },
+              {
+                "id": "c",
+                "label": "The project manager, because it mentions a date"
+              },
+              {
+                "id": "d",
+                "label": "The evening class, by vote"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "What the service must do, and for whom, is the analyst's question. The screen comes after the need is clear.",
+              "incorrect": "A date or a vote does not replace the analysis."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-3-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Whose screen",
+        "status": "available",
+        "summary": "The need is already agreed.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-3-ex-05",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "UX/UI"
+        ],
+        "detail": "The need is already agreed."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-analyst-ux"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-3-ex-05-screen",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-3-ex-05:screen",
+            "sourceQuestionId": "screen",
+            "sourceType": "single",
+            "prompt": "The need is agreed: the tutor must see that the save worked. Who leads how that appears on the screen?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The UX/UI designer"
+              },
+              {
+                "id": "b",
+                "label": "The systems analyst, by choosing the font in the same breath as the requirement"
+              },
+              {
+                "id": "c",
+                "label": "The sponsor, by pasting the policy paragraph"
+              },
+              {
+                "id": "d",
+                "label": "Whoever has the brightest monitor"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "How a person gets through the agreed task is the designer's work.",
+              "incorrect": "The requirement is already written."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-3-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Sort the work",
+        "status": "available",
+        "summary": "Need, screen, plan.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-3-ex-06",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Team roles"
+        ],
+        "detail": "Need, screen, plan."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-analyst-ux"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-3-ex-06-work",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-3-ex-06:work",
+            "sourceQuestionId": "work",
+            "prompt": "Who leads each piece of work?",
+            "categories": [
+              {
+                "id": "an",
+                "label": "Systems analyst"
+              },
+              {
+                "id": "ux",
+                "label": "UX/UI designer"
+              },
+              {
+                "id": "pm",
+                "label": "Project manager"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "Record that tutors must know a save worked",
+                "correctCategoryId": "an"
+              },
+              {
+                "id": "item-2",
+                "label": "Place the sentence where the tutor already looks",
+                "correctCategoryId": "ux"
+              },
+              {
+                "id": "item-3",
+                "label": "Warn the evening class that the screen changes on Monday",
+                "correctCategoryId": "pm"
+              }
+            ],
+            "feedback": {
+              "correct": "The need is analysis. The placement is design. The warning is the plan.",
+              "incorrect": "Do not give the warning to the designer."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-3-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Technical and non-technical",
+        "status": "available",
+        "summary": "Same change, two explanations.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-3-ex-07",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Communication"
+        ],
+        "detail": "Same change, two explanations."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-analyst-ux"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-3-ex-07-both",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-3-ex-07:both",
+            "sourceQuestionId": "both",
+            "prompt": "Explain the confirmation change in one sentence a tutor can use, and one sentence a technical teammate can use.",
+            "placeholder": "Tutor: ... Teammate: ...",
+            "guidance": "Tutor: you will see 'Request received' when the register saves. Teammate: the save response now returns that sentence instead of 'Saved'.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-11-lesson-3-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A team that can ship",
+        "status": "available",
+        "summary": "Structure the conversation, not the job titles of Week 12.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-11-lesson-3-ex-08",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Team structure"
+        ],
+        "detail": "Structure the conversation, not the job titles of Week 12."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w11-analyst-ux"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-lesson-3-ex-08-shape",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-lesson-3-ex-08:shape",
+            "sourceQuestionId": "shape",
+            "prompt": "For the Thursday register, who is in the conversation, who leads the product choice, and who is informed rather than asked to decide?",
+            "placeholder": "In the conversation: ... Leads: ... Informed: ...",
+            "guidance": "Product owner, analyst, designer, technical lead and project manager are in it. The product owner leads the choice. Evening tutors are informed before Monday.",
+            "minChars": 80
           }
         }
       ]
@@ -37385,19 +38233,18 @@
       "id": "week-11-homework-job-ad",
       "version": "0.1.0",
       "metadata": {
-        "title": "Homework: job advertisement",
+        "title": "Homework: a job advert",
         "status": "available",
-        "summary": "Research one job advertisement for a digital role from this week's set and list the responsibilities that match the specification.",
+        "summary": "Read a real digital job advert and map three responsibilities to roles from this week.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-11-homework-job-ad",
-        "estimatedDurationMinutes": 20,
+        "estimatedDurationMinutes": 25,
         "activityType": "Independent study",
         "topics": [
-          "Roles",
-          "Industry"
+          "Team roles"
         ],
-        "detail": "Research one job advertisement for a digital role from this week's set and list the responsibilities that match the specification."
+        "detail": "Read a real digital job advert and map three responsibilities to roles from this week."
       },
       "relationships": {
         "learningOutcomes": [
@@ -37437,8 +38284,28 @@
             "formative": true,
             "questionId": "week-11-homework-job-ad:ad",
             "sourceQuestionId": "ad",
-            "prompt": "Role title, organisation, and three responsibilities that match this week's specification.",
-            "placeholder": "Title: ... Matches: ..."
+            "prompt": "Find one real digital job advert. Quote three responsibilities in your own words and say which role from this week each one is closest to.",
+            "placeholder": "Advert: ... 1. ... 2. ... 3. ...",
+            "guidance": "Use product owner, Scrum master, technical lead, project manager, systems analyst or UX/UI designer. Say when a line is only close, not exact.",
+            "minChars": 120
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-11-homework-job-ad-gap",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-11-homework-job-ad:gap",
+            "sourceQuestionId": "gap",
+            "prompt": "Name one responsibility in the advert that this week's roles do not cover.",
+            "placeholder": "Gap: ...",
+            "guidance": "Leave developer, operations, security, testing and quality assurance for Week 12 if they appear.",
+            "minChars": 40
           }
         }
       ]

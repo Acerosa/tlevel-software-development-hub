@@ -68,6 +68,7 @@ test("the Vite production build is a static GitHub Pages site", function () {
   // expanded Oakfield banks, UI practice-progress/Try-again helpers, and Core
   // Realtime/dirty handling sit under the reviewed caps below.
   // Week 7 (package 0.4.47) adds 45 activities to the inline catalogue.
+  // Package 0.4.48 adds the Weeks 8 to 11 teaching sets.
   // Uncompressed JS is about 1631KB. Total JS gzip is about 356KB.
   // Do not raise further without a new attribution.
   assert.ok(jsTotal < 1680 * 1024, "learner JS should stay under 1680KB uncompressed, got " + jsTotal);
