@@ -11,8 +11,8 @@ const pkg = JSON.parse(
   )
 );
 
-test("T Level 0.4.48 passes canonical package validation including drag-drop", function () {
-  assert.equal(pkg.version, "0.4.48");
+test("T Level 0.4.50 passes canonical package validation including drag-drop", function () {
+  assert.equal(pkg.version, "0.4.50");
   function interactiveType(activity) {
     const block = (activity.blocks || []).find(function (item) {
       return item.type === "single-choice" || item.type === "classification" || item.type === "drag-drop" || item.type === "short-response";

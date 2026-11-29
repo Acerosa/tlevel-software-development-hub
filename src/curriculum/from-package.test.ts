@@ -65,7 +65,7 @@ describe("T Level package hydration", () => {
     expect(weeks[1].weekCommencing).toBe("2026-09-07");
     expect(weeks[21].openable).toBe(false);
     expect(weeks[21].status).toBe("planned");
-    expect(weeks.filter((week) => week.openable)).toHaveLength(7);
+    expect(weeks.filter((week) => week.openable)).toHaveLength(8);
     expect(isWeekAvailable("available")).toBe(true);
     expect(isWeekAvailable("planned")).toBe(false);
     expect(isWeekAvailable("archived")).toBe(false);
@@ -87,7 +87,8 @@ describe("T Level package hydration", () => {
     expect(weekPageFromPackage(pkg, "week-4")?.week.status).toBe("available");
     expect(weekPageFromPackage(pkg, "week-6")?.week.status).toBe("available");
     expect(weekPageFromPackage(pkg, "week-7")?.week.status).toBe("available");
-    expect(weekPageFromPackage(pkg, "week-8")?.week.status).toBe("planned");
+    expect(weekPageFromPackage(pkg, "week-8")?.week.status).toBe("available");
+    expect(weekPageFromPackage(pkg, "week-9")?.week.status).toBe("planned");
     const week2Page = weekPageFromPackage(pkg, "week-2");
     expect(week2Page?.sessions.every((session) => session.accessible === true)).toBe(true);
     expect(week2Page?.sessions.flatMap((session) => session.activities).length).toBe(55);

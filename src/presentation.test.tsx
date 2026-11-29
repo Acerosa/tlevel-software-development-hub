@@ -156,8 +156,9 @@ describe("T Level presentation", () => {
     render(<HomePage root="." />);
     expect(screen.getByRole("link", { name: "Open Week 1" }).getAttribute("href")).toBe("./week-1/");
     expect(screen.getByRole("link", { name: "Open Week 2" }).getAttribute("href")).toBe("./week-2/");
+    expect(screen.getByRole("link", { name: "Open Week 8" }).getAttribute("href")).toBe("./week-8/");
     expect(screen.queryByRole("link", { name: "Open Week 22" })).toBeNull();
-    expect(screen.getByText("Coming soon · week commencing 2 November 2026")).toBeTruthy();
+    expect(screen.getByText("Coming soon · week commencing 9 November 2026")).toBeTruthy();
     expect(screen.getAllByText(/Coming soon/).length).toBeGreaterThan(1);
     expect(screen.getByRole("link", { name: "Open Foundations" }).getAttribute("href")).toBe("./foundations/");
     expect(screen.queryByRole("link", { name: /Task 1/i })).toBeNull();
@@ -177,12 +178,12 @@ describe("T Level presentation", () => {
 
   it("updates home after an async loadLatest package lands in React state", async () => {
     render(
-      <DeferredCurriculum live={withWeekStatus(content, { "week-8": "available" })}>
+      <DeferredCurriculum live={withWeekStatus(content, { "week-9": "available" })}>
         {(pkg) => <HomePage root="." pkg={pkg} />}
       </DeferredCurriculum>
     );
-    expect(screen.queryByRole("link", { name: "Open Week 8" })).toBeNull();
-    expect(await screen.findByRole("link", { name: "Open Week 8" })).toBeTruthy();
+    expect(screen.queryByRole("link", { name: "Open Week 9" })).toBeNull();
+    expect(await screen.findByRole("link", { name: "Open Week 9" })).toBeTruthy();
   });
 
   it("keeps bundled home weeks when a thin live package only overlays status", () => {
@@ -216,8 +217,9 @@ describe("T Level presentation", () => {
     expect(within(nav).getByRole("link", { name: /^Week 1(?!\d)/ })).toBeTruthy();
     expect(within(nav).getByRole("link", { name: /^Week 2(?!\d)/ })).toBeTruthy();
     expect(within(nav).getByRole("link", { name: /^Week 3(?!\d)/ })).toBeTruthy();
-    expect(within(nav).queryByRole("link", { name: /^Week 8(?!\d)/ })).toBeNull();
-    expect(within(nav).getByText(/^Week 8$/)).toBeTruthy();
+    expect(within(nav).getByRole("link", { name: /^Week 8(?!\d)/ })).toBeTruthy();
+    expect(within(nav).queryByRole("link", { name: /^Week 9(?!\d)/ })).toBeNull();
+    expect(within(nav).getByText(/^Week 9$/)).toBeTruthy();
     expect(within(nav).getAllByText("Coming soon").length).toBeGreaterThan(0);
   });
 
@@ -233,13 +235,13 @@ describe("T Level presentation", () => {
 
   it("updates the sidebar after an async loadLatest package lands in React state", async () => {
     render(
-      <DeferredCurriculum live={withWeekStatus(content, { "week-8": "available" })}>
+      <DeferredCurriculum live={withWeekStatus(content, { "week-9": "available" })}>
         {(pkg) => <CourseSidebar currentPage="home" root=".." pkg={pkg} />}
       </DeferredCurriculum>
     );
     const nav = () => screen.getByRole("navigation", { name: "Course sections" });
-    expect(within(nav()).queryByRole("link", { name: /^Week 8(?!\d)/ })).toBeNull();
-    expect(await screen.findByRole("link", { name: /^Week 8(?!\d)/ })).toBeTruthy();
+    expect(within(nav()).queryByRole("link", { name: /^Week 9(?!\d)/ })).toBeNull();
+    expect(await screen.findByRole("link", { name: /^Week 9(?!\d)/ })).toBeTruthy();
   });
 
   it("builds nested breadcrumbs for Foundations activities", () => {
@@ -368,9 +370,9 @@ describe("T Level presentation", () => {
   });
 
   it("blocks a direct week URL when the package status is not available", () => {
-    const { container } = render(<WeekPage weekId="week-8" root=".." pkg={content} />);
+    const { container } = render(<WeekPage weekId="week-9" root=".." pkg={content} />);
     expect(screen.getByRole("heading", { name: "Coming soon" })).toBeTruthy();
-    expect(screen.getByText(/planned to commence 2 November 2026/i)).toBeTruthy();
+    expect(screen.getByText(/planned to commence 9 November 2026/i)).toBeTruthy();
     expect(screen.getByRole("link", { name: "Back to course home" })).toBeTruthy();
     expect(container.querySelector("[data-lp-activity]")).toBeNull();
     expect(container.querySelector("[data-lp-week-locked]")).toBeTruthy();
@@ -400,16 +402,22 @@ describe("T Level presentation", () => {
     expect(container.querySelector("[data-lp-week-locked]")).toBeNull();
   });
 
-  it("keeps Week 8 locked while the bundled package marks it planned", () => {
-    const { container } = render(<WeekPage weekId="week-8" root=".." pkg={content} />);
+  it("keeps Week 9 locked while the bundled package marks it planned", () => {
+    const { container } = render(<WeekPage weekId="week-9" root=".." pkg={content} />);
     expect(screen.getByRole("heading", { name: "Coming soon" })).toBeTruthy();
     expect(container.querySelector("[data-lp-activity]")).toBeNull();
   });
 
+  it("opens Week 8 from the bundled package once it is available", () => {
+    const { container } = render(<WeekPage weekId="week-8" root=".." pkg={content} />);
+    expect(screen.queryByRole("heading", { name: "Coming soon" })).toBeNull();
+    expect(container.querySelector("[data-lp-activity]")).toBeTruthy();
+  });
+
   it("updates a week page after an async loadLatest package marks it available", async () => {
-    const { rerender } = render(<WeekPage weekId="week-8" root=".." pkg={null} />);
+    const { rerender } = render(<WeekPage weekId="week-9" root=".." pkg={null} />);
     expect(screen.getByRole("heading", { name: "Coming soon" })).toBeTruthy();
-    rerender(<WeekPage weekId="week-8" root=".." pkg={withWeekStatus(content, { "week-8": "available" })} />);
+    rerender(<WeekPage weekId="week-9" root=".." pkg={withWeekStatus(content, { "week-9": "available" })} />);
     expect(await screen.findByRole("heading", { name: /Lesson 1:/i })).toBeTruthy();
   });
 
