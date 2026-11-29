@@ -17,6 +17,7 @@ from week2_curriculum import WEEK_2
 from week5_curriculum import WEEK_5
 from week7_curriculum import WEEK_7
 from week8_curriculum import WEEK_8
+from week9_curriculum import WEEK_9
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "tlevel-software-development"
@@ -750,69 +751,7 @@ WEEKS_REST = [
       ])),
     WEEK_7,
     WEEK_8,
-    w(9, "Testing Plans and Deployment", "2026-11-09", "analyse-problem",
-      "LO1 / 1.1 — plan module, integration, automated and user testing; explain deploy, install, configure and update steps",
-      ["lo1"],
-      [("w9-module-integration", "Plan module and integration testing"), ("w9-automated-user", "Plan automated and user testing and gather feedback"), ("w9-deploy", "Explain deploy, install, configure and update steps")],
-      [
-        L("Lesson 1: Test levels", "Map module, integration, automated and user testing onto the lifecycle.",
-          A("Retrieval: prototype is not live", "Retrieve why a prototype is not the same as a live service.", "Retrieval", 8, ["Testing"], [
-              ("h2", "Before users rely on it"),
-              ("short", "true", "List three things that must be true before Oakfield staff rely on the solution for a real register.", "1. ..."),
-              ("single", "q1", "Module testing mainly checks:",
-               [("a", "The whole organisation including funders"), ("b", "A small unit of behaviour in isolation"), ("c", "Only the colour scheme"), ("d", "Whether the CEO likes the name")],
-               "b", "Integration testing checks that parts work together. Plan tests; do not leave them until the end.", "This week covers testing as SDLC understanding under 1.1, not the full later testing occupational area."),
-          ]),
-          A("Plan tests for one increment", "Include module and integration examples for Oakfield.", "Guided learning", 35, ["Module testing", "Integration testing"], [
-              ("h2", "Tests belong in the plan"),
-              ("p", "intro", "Supported learners sequence prepared lifecycle cards. Extension: rollback or communication if a release fails. Users who cannot update devices quickly, and staff who need training, are part of go-live risk."),
-              ("short", "mod", "Write one module test and one integration test for the register increment.", "Module: ... Integration: ..."),
-              ("short", "when", "When in the increment would these tests run?", "When: ..."),
-              ("t", "SoL Week 9: tutor maps test levels onto the lifecycle. Testing-level diagram."),
-          ]),
-          A("Progress check: name two levels", "Name one module test and one integration test.", "Progress check", 8, ["Testing"], [
-              ("h2", "Two levels"),
-              ("short", "two", "Module test: ... Integration test: ...", "Module: ... Integration: ..."),
-          ])),
-        L("Lesson 2: Automated tests, user tests and feedback", "Plan automated and user testing and how feedback would be gathered.",
-          A("Retrieval: who the testers are", "Retrieve who should try the increment besides developers.", "Retrieval", 8, ["User testing"], [
-              ("h2", "Users in testing"),
-              ("short", "who", "Who should trial the Oakfield register besides the developer, and why?", "Who: ... Why: ..."),
-          ]),
-          A("Plan feedback", "Plan automated checks plus a small user test.", "Guided learning", 30, ["Automated testing", "User testing"], [
-              ("h2", "Machines and people"),
-              ("short", "auto", "Name one check you would automate (for example, cannot submit an empty register).", "Automate: ..."),
-              ("short", "user", "Plan a 20-minute user test with a tutor: tasks, data you would collect, and one accessibility check.", "Tasks: ... Data: ... Access: ..."),
-              ("t", "SoL Week 9 guided: plan tests including how feedback is gathered."),
-          ]),
-          A("Progress check: testing is planned", "Confirm testing is not left until the end.", "Progress check", 8, ["Testing"], [
-              ("h2", "Not an afterthought"),
-              ("short", "plan", "Where does testing sit in your Week 5 milestone plan now?", "It sits..."),
-          ])),
-        L("Lesson 3: Deploy, install, configure, update", "Outline go-live steps including who does what.",
-          A("Retrieval: post-release risk", "Identify one post-release risk.", "Retrieval", 8, ["Deployment"], [
-              ("h2", "After go-live"),
-              ("short", "risk", "Name one post-release risk for Oakfield.", "Risk: ..."),
-              ("single", "q1", "Configuration in this week's sequence means:",
-               [("a", "Choosing a nice font after launch only"), ("b", "Setting up the live environment so the product works in the real venues, accounts and permissions"), ("c", "Deleting all test accounts forever with no record"), ("d", "Ignoring Microsoft 365 because it is boring")],
-               "b", "Deploy, install, configure, update — with named roles.", "Include who does what at go-live."),
-          ]),
-          A("Go-live outline", "Independent application: deployment, configuration and update steps.", "Independent application", 30, ["Deployment"], [
-              ("h2", "Who does what at go-live"),
-              ("short", "steps", "Outline deploy, install, configure and update for the register increment. Name roles.", "Deploy: ... Install: ... Configure: ... Update: ..."),
-              ("short", "fail", "What is the rollback or communication step if a release fails on a teaching evening?", "If it fails..."),
-              ("t", "SoL Week 9 independent: go-live outline. Extension: rollback/communication."),
-          ]),
-          A("Progress check: post-release risk", "Identify one post-release risk.", "Progress check", 8, ["Deployment"], [
-              ("h2", "After the evening class"),
-              ("short", "r", "One post-release risk and who notices it first.", "Risk: ... Who notices: ..."),
-          ])),
-      ],
-      H("Homework: how a familiar app updates", "Describe how a familiar app updates and what users are asked to do, then note one support or training implication.", "updates", 20, ["Updates", "Training"], [
-          ("h2", "Independent study"),
-          ("short", "how", "How does a familiar app update, and what are users asked to do?", "App: ... Users must: ..."),
-          ("short", "train", "One support or training implication for Oakfield staff if your service updates?", "Implication: ..."),
-      ])),
+    WEEK_9,
     w(10, "Version Control, Maintenance and the Value of the SDLC", "2026-11-16", "analyse-problem",
       "LO1 / 1.1 — document changes and use version control; outline maintenance and support; explain organisational value of the SDLC",
       ["lo1"],

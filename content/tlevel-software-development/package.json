@@ -2585,7 +2585,7 @@
       "metadata": {
         "title": "Lesson 1: Test levels",
         "kind": "session",
-        "summary": "Map module, integration, automated and user testing onto the lifecycle.",
+        "summary": "Choose module or integration checks, complete a test-plan row, and treat a rejected invalid input as a pass.",
         "sortOrder": 1,
         "defaultOpen": true,
         "status": "available"
@@ -2595,7 +2595,16 @@
         "activities": [
           "week-9-lesson-1-retrieval",
           "week-9-lesson-1-main",
-          "week-9-lesson-1-formative"
+          "week-9-lesson-1-formative",
+          "week-9-lesson-1-ex-04",
+          "week-9-lesson-1-ex-05",
+          "week-9-lesson-1-ex-06",
+          "week-9-lesson-1-ex-07",
+          "week-9-lesson-1-ex-08",
+          "week-9-lesson-1-ex-09",
+          "week-9-lesson-1-ex-10",
+          "week-9-lesson-1-ex-11",
+          "week-9-lesson-1-ex-12"
         ]
       }
     },
@@ -2607,7 +2616,7 @@
       "metadata": {
         "title": "Lesson 2: Automated tests, user tests and feedback",
         "kind": "session",
-        "summary": "Plan automated and user testing and how feedback would be gathered.",
+        "summary": "Plan an automated check, a short tutor trial, and what to do with a failed result.",
         "sortOrder": 2,
         "defaultOpen": false,
         "status": "available"
@@ -2617,7 +2626,15 @@
         "activities": [
           "week-9-lesson-2-retrieval",
           "week-9-lesson-2-main",
-          "week-9-lesson-2-formative"
+          "week-9-lesson-2-formative",
+          "week-9-lesson-2-ex-04",
+          "week-9-lesson-2-ex-05",
+          "week-9-lesson-2-ex-06",
+          "week-9-lesson-2-ex-07",
+          "week-9-lesson-2-ex-08",
+          "week-9-lesson-2-ex-09",
+          "week-9-lesson-2-ex-10",
+          "week-9-lesson-2-ex-11"
         ]
       }
     },
@@ -2629,7 +2646,7 @@
       "metadata": {
         "title": "Lesson 3: Deploy, install, configure, update",
         "kind": "session",
-        "summary": "Outline go-live steps including who does what.",
+        "summary": "Explain the four release steps, the risks, and what you do if a teaching-evening release fails.",
         "sortOrder": 3,
         "defaultOpen": false,
         "status": "available"
@@ -2639,7 +2656,15 @@
         "activities": [
           "week-9-lesson-3-retrieval",
           "week-9-lesson-3-main",
-          "week-9-lesson-3-formative"
+          "week-9-lesson-3-formative",
+          "week-9-lesson-3-ex-04",
+          "week-9-lesson-3-ex-05",
+          "week-9-lesson-3-ex-06",
+          "week-9-lesson-3-ex-07",
+          "week-9-lesson-3-ex-08",
+          "week-9-lesson-3-ex-09",
+          "week-9-lesson-3-ex-10",
+          "week-9-lesson-3-ex-11"
         ]
       }
     },
@@ -2651,7 +2676,7 @@
       "metadata": {
         "title": "Homework: how a familiar app updates",
         "kind": "homework",
-        "summary": "Describe how a familiar app updates and what users are asked to do, then note one support or training implication.",
+        "summary": "Describe one real update, what the user had to do, and the training consequence for Oakfield.",
         "sortOrder": 4,
         "defaultOpen": false,
         "status": "available"
@@ -32204,25 +32229,23 @@
       "id": "week-9-lesson-1-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: prototype is not live",
+        "title": "Before staff rely on it",
         "status": "available",
-        "summary": "Retrieve why a prototype is not the same as a live service.",
+        "summary": "Name what must be true before a live register, then identify a module test.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-1-retrieval",
         "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "activityType": "Single choice",
         "topics": [
           "Testing"
         ],
-        "detail": "Retrieve why a prototype is not the same as a live service."
+        "detail": "Name what must be true before a live register, then identify a module test."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
-          "w9-deploy"
+          "w9-module-integration"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -32239,7 +32262,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Before users rely on it",
+            "text": "Not live yet",
             "level": 2
           }
         },
@@ -32255,8 +32278,10 @@
             "formative": true,
             "questionId": "week-9-lesson-1-retrieval:true",
             "sourceQuestionId": "true",
-            "prompt": "List three things that must be true before Oakfield staff rely on the solution for a real register.",
-            "placeholder": "1. ..."
+            "prompt": "List three things that must be true before Oakfield staff use the register for a real class.",
+            "placeholder": "1. ... 2. ... 3. ...",
+            "guidance": "Think of a passed test, a known way to roll back, and staff who know what changed.",
+            "minChars": 70
           }
         },
         {
@@ -32272,29 +32297,29 @@
             "questionId": "week-9-lesson-1-retrieval:q1",
             "sourceQuestionId": "q1",
             "sourceType": "single",
-            "prompt": "Module testing mainly checks:",
+            "prompt": "Which check is a module test for the Oakfield register?",
             "options": [
               {
                 "id": "a",
-                "label": "The whole organisation including funders"
+                "label": "Whether the college name looks impressive on a poster"
               },
               {
                 "id": "b",
-                "label": "A small unit of behaviour in isolation"
+                "label": "Whether reserve_place returns full and changes nothing when places_left is already 0"
               },
               {
                 "id": "c",
-                "label": "Only the colour scheme"
+                "label": "Whether the tutor, the course record and the confirmation screen all agree after a booking"
               },
               {
                 "id": "d",
-                "label": "Whether the CEO likes the name"
+                "label": "Whether the chief executive likes the project name"
               }
             ],
             "correctOptionId": "b",
             "feedback": {
-              "correct": "Integration testing checks that parts work together. Plan tests; do not leave them until the end.",
-              "incorrect": "This week covers testing as SDLC understanding under 1.1, not the full later testing occupational area."
+              "correct": "A module test checks one unit. The tutor, course and screen together are an integration check.",
+              "incorrect": "Module means one behaviour in isolation. Do not pick a slogan."
             }
           }
         }
@@ -32306,26 +32331,24 @@
       "id": "week-9-lesson-1-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "Plan tests for one increment",
+        "title": "One module test and one integration test",
         "status": "available",
-        "summary": "Include module and integration examples for Oakfield.",
+        "summary": "Write both for the same increment, and say when they run.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-1-main",
-        "estimatedDurationMinutes": 35,
-        "activityType": "Guided learning",
+        "estimatedDurationMinutes": 16,
+        "activityType": "Written response",
         "topics": [
           "Module testing",
           "Integration testing"
         ],
-        "detail": "Include module and integration examples for Oakfield."
+        "detail": "Write both for the same increment, and say when they run."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
-          "w9-deploy"
+          "w9-module-integration"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -32342,7 +32365,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Tests belong in the plan",
+            "text": "Two different questions",
             "level": 2
           }
         },
@@ -32355,7 +32378,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Supported learners sequence prepared lifecycle cards. Extension: rollback or communication if a release fails. Users who cannot update devices quickly, and staff who need training, are part of go-live risk."
+            "text": "Module testing asks whether one function behaves. Integration testing asks whether the parts the learner actually meets still agree."
           }
         },
         {
@@ -32371,7 +32394,9 @@
             "questionId": "week-9-lesson-1-main:mod",
             "sourceQuestionId": "mod",
             "prompt": "Write one module test and one integration test for the register increment.",
-            "placeholder": "Module: ... Integration: ..."
+            "placeholder": "Module: ... Integration: ...",
+            "guidance": "Module: reserve_place when places_left is 0. Integration: the course screen, the save, and the confirmation the tutor sees.",
+            "minChars": 90
           }
         },
         {
@@ -32386,20 +32411,10 @@
             "formative": true,
             "questionId": "week-9-lesson-1-main:when",
             "sourceQuestionId": "when",
-            "prompt": "When in the increment would these tests run?",
-            "placeholder": "When: ..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-1-main-teacher",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "teacher-note",
-          "content": {
-            "text": "SoL Week 9: tutor maps test levels onto the lifecycle. Testing-level diagram."
+            "prompt": "When in the increment would each test run?",
+            "placeholder": "Module runs ... Integration runs ...",
+            "guidance": "Module tests can run as the function is written. Integration runs when the screens and the save are joined.",
+            "minChars": 60
           }
         }
       ]
@@ -32410,25 +32425,23 @@
       "id": "week-9-lesson-1-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: name two levels",
+        "title": "Name the level",
         "status": "available",
-        "summary": "Name one module test and one integration test.",
+        "summary": "Do not copy the main task. Classify two ready-made checks.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-1-formative",
         "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "activityType": "Classification",
         "topics": [
           "Testing"
         ],
-        "detail": "Name one module test and one integration test."
+        "detail": "Do not copy the main task. Classify two ready-made checks."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
-          "w9-deploy"
+          "w9-module-integration"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -32445,24 +32458,677 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Two levels",
+            "text": "Which level is this?",
             "level": 2
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-1-formative-two",
+          "id": "week-9-lesson-1-formative-level",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-formative:level",
+            "sourceQuestionId": "level",
+            "prompt": "Classify each Oakfield check.",
+            "categories": [
+              {
+                "id": "module",
+                "label": "Module test"
+              },
+              {
+                "id": "integration",
+                "label": "Integration test"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "reserve_place rejects a blank learner_id and saves nothing",
+                "correctCategoryId": "module"
+              },
+              {
+                "id": "item-2",
+                "label": "After a successful reserve, the course list and the confirmation show the same remaining places",
+                "correctCategoryId": "integration"
+              },
+              {
+                "id": "item-3",
+                "label": "A function returns full when places_left is 0",
+                "correctCategoryId": "module"
+              },
+              {
+                "id": "item-4",
+                "label": "A tutor submits from the screen and the attendance record matches the course they chose",
+                "correctCategoryId": "integration"
+              }
+            ],
+            "feedback": {
+              "correct": "One function is a module test. A check that crosses the screen and the stored record is integration.",
+              "incorrect": "Do not call every check integration."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Choose the method",
+        "status": "available",
+        "summary": "Pick the test that answers the risk.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-04",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Test methods"
+        ],
+        "detail": "Pick the test that answers the risk."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-04-method",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-04:method",
+            "sourceQuestionId": "method",
+            "sourceType": "single",
+            "prompt": "The risk is that a full course still accepts another learner. Which test should you write first?",
+            "options": [
+              {
+                "id": "a",
+                "label": "A module test of reserve_place with places_left already 0"
+              },
+              {
+                "id": "b",
+                "label": "A survey of whether tutors like the colour blue"
+              },
+              {
+                "id": "c",
+                "label": "A test of the college phone system"
+              },
+              {
+                "id": "d",
+                "label": "A check that the logo file is under 1 megabyte"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The risk is one function's decision. Start with that module test.",
+              "incorrect": "Match the test to the risk."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Normal, boundary and erroneous",
+        "status": "available",
+        "summary": "Sort data for places_left and the learner id.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-05",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Test data"
+        ],
+        "detail": "Sort data for places_left and the learner id."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-05-data",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-05:data",
+            "sourceQuestionId": "data",
+            "prompt": "Classify each input for reserve_place. Boundary here means the edge of the valid range.",
+            "categories": [
+              {
+                "id": "normal",
+                "label": "Normal valid"
+              },
+              {
+                "id": "boundary",
+                "label": "Boundary"
+              },
+              {
+                "id": "erroneous",
+                "label": "Erroneous"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "places_left is 4 and both ids are real",
+                "correctCategoryId": "normal"
+              },
+              {
+                "id": "item-2",
+                "label": "places_left is 1, the last place",
+                "correctCategoryId": "boundary"
+              },
+              {
+                "id": "item-3",
+                "label": "places_left is 0",
+                "correctCategoryId": "boundary"
+              },
+              {
+                "id": "item-4",
+                "label": "course_id is blank",
+                "correctCategoryId": "erroneous"
+              },
+              {
+                "id": "item-5",
+                "label": "learner_id is the text 'drop table'",
+                "correctCategoryId": "erroneous"
+              }
+            ],
+            "feedback": {
+              "correct": "Normal data is comfortably valid. 1 and 0 are the edges. Blank and hostile ids are erroneous.",
+              "incorrect": "0 is an edge the function must handle, not a reason to skip the test."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A test case",
+        "status": "available",
+        "summary": "Write one complete case.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-06",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Test cases"
+        ],
+        "detail": "Write one complete case."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-06-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Enough to run",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-06-case",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-9-lesson-1-formative:two",
-            "sourceQuestionId": "two",
-            "prompt": "Module test: ... Integration test: ...",
-            "placeholder": "Module: ... Integration: ..."
+            "questionId": "week-9-lesson-1-ex-06:case",
+            "sourceQuestionId": "case",
+            "prompt": "Write one test case: purpose, input, and expected result for a blank course_id.",
+            "placeholder": "Purpose: ... Input: ... Expected: ...",
+            "guidance": "Expected: the function reports a missing input and does not save. That rejection is a pass.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Finish the plan row",
+        "status": "available",
+        "summary": "The row is incomplete. Complete it.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-07",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Test plan"
+        ],
+        "detail": "The row is incomplete. Complete it."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-07-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Incomplete row",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-07-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Row so far: purpose 'full course'. Input: places_left 0, real learner_id, real course_id. Expected result: blank. Actual result: blank."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-07-fill",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-07:fill",
+            "sourceQuestionId": "fill",
+            "prompt": "Write the missing expected result, and say what you would record as the actual result if the function returned reserved.",
+            "placeholder": "Expected: ... If it returned reserved, actual: ... and the outcome is ...",
+            "guidance": "Expected is full, with no change to places_left. An actual result of reserved is a fail.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Predict before you run",
+        "status": "available",
+        "summary": "Give the expected result without seeing an actual one.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-08",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
+        "topics": [
+          "Expected results"
+        ],
+        "detail": "Give the expected result without seeing an actual one."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-08-expect",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-08:expect",
+            "sourceQuestionId": "expect",
+            "prompt": "places_left is 1. A valid learner reserves the place. What is the expected result, including the new places_left?",
+            "placeholder": "Expected: ...",
+            "guidance": "Reserved, and places_left becomes 0. Do not also email the class.",
+            "minChars": 40
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-09",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Rejecting invalid input is a pass",
+        "status": "available",
+        "summary": "A blocked bad call is success.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-09",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Pass and fail"
+        ],
+        "detail": "A blocked bad call is success."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-09-pass",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-09:pass",
+            "sourceQuestionId": "pass",
+            "sourceType": "single",
+            "prompt": "The test expected reserve_place to reject a blank learner_id and save nothing. It did reject it. What is the test outcome?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Fail, because the learner did not get a place"
+              },
+              {
+                "id": "b",
+                "label": "Pass, because the function did what the requirement required for bad input"
+              },
+              {
+                "id": "c",
+                "label": "Ignore the test, because blank data should not be in a plan"
+              },
+              {
+                "id": "d",
+                "label": "Fail, because any error message means the software is broken"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "The requirement is to refuse a blank id. Seeing that refusal is a pass.",
+              "incorrect": "Compare actual with expected. A deliberate rejection is not a defect."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-10",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Expected against actual",
+        "status": "available",
+        "summary": "Interpret a result that does not match.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-10",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Expected and actual"
+        ],
+        "detail": "Interpret a result that does not match."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-10-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "They differ",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-10-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Expected: places_left 0 returns full and places_left stays 0. Actual: the function returned reserved and places_left became -1."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-10-gap",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-10:gap",
+            "sourceQuestionId": "gap",
+            "prompt": "State the outcome and what is wrong.",
+            "placeholder": "Outcome: ... What is wrong: ...",
+            "guidance": "This is a fail. A full course was treated as having a place.",
+            "minChars": 50
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-11",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Defect or not",
+        "status": "available",
+        "summary": "Only a failed requirement is a defect.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-11",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Defects"
+        ],
+        "detail": "Only a failed requirement is a defect."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-11-defect",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-11:defect",
+            "sourceQuestionId": "defect",
+            "sourceType": "single",
+            "prompt": "A tutor says the confirmation is correct but they would prefer green. The test expected the words 'Request received'. The screen shows those words. What should you record?",
+            "options": [
+              {
+                "id": "a",
+                "label": "A failed test and a defect, because a preference was not met"
+              },
+              {
+                "id": "b",
+                "label": "A pass, and a separate note that colour was a wish, not the expected result"
+              },
+              {
+                "id": "c",
+                "label": "A fail, because someone spoke during the test"
+              },
+              {
+                "id": "d",
+                "label": "Delete the test so the plan stays short"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "The expected result happened. A colour wish is not this test's defect.",
+              "incorrect": "Judge the test against its expected result."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-1-ex-12",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Write the missing expected result",
+        "status": "available",
+        "summary": "Three rows, expected column empty.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-1-ex-12",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Test plan"
+        ],
+        "detail": "Three rows, expected column empty."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-module-integration"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-1-ex-12-rows",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-1-ex-12:rows",
+            "sourceQuestionId": "rows",
+            "prompt": "Give the expected result for: valid reserve with places_left 3; places_left 0; blank course_id.",
+            "placeholder": "1. ... 2. ... 3. ...",
+            "guidance": "Reserved and places_left 2; full and no change; missing input and no save.",
+            "minChars": 70
           }
         }
       ]
@@ -32473,25 +33139,23 @@
       "id": "week-9-lesson-2-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: who the testers are",
+        "title": "Who else tries it",
         "status": "available",
-        "summary": "Retrieve who should try the increment besides developers.",
+        "summary": "Name testers who are not the developer.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-2-retrieval",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
         "topics": [
           "User testing"
         ],
-        "detail": "Retrieve who should try the increment besides developers."
+        "detail": "Name testers who are not the developer."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
-          "w9-deploy"
+          "w9-automated-user"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -32508,7 +33172,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Users in testing",
+            "text": "Not only the author",
             "level": 2
           }
         },
@@ -32524,8 +33188,10 @@
             "formative": true,
             "questionId": "week-9-lesson-2-retrieval:who",
             "sourceQuestionId": "who",
-            "prompt": "Who should trial the Oakfield register besides the developer, and why?",
-            "placeholder": "Who: ... Why: ..."
+            "prompt": "Who should try the Oakfield register besides the developer, and what can they notice that the developer might miss?",
+            "placeholder": "Who: ... They might notice: ...",
+            "guidance": "A tutor or a learner. They might notice unclear words or a step that does not match the evening class.",
+            "minChars": 60
           }
         }
       ]
@@ -32536,26 +33202,24 @@
       "id": "week-9-lesson-2-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "Plan feedback",
+        "title": "Automated check and a 20-minute trial",
         "status": "available",
-        "summary": "Plan automated checks plus a small user test.",
+        "summary": "Plan both. Do not leave testing until the night before go-live.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-2-main",
-        "estimatedDurationMinutes": 30,
-        "activityType": "Guided learning",
+        "estimatedDurationMinutes": 16,
+        "activityType": "Written response",
         "topics": [
           "Automated testing",
           "User testing"
         ],
-        "detail": "Plan automated checks plus a small user test."
+        "detail": "Plan both. Do not leave testing until the night before go-live."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
-          "w9-deploy"
+          "w9-automated-user"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -32572,7 +33236,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Machines and people",
+            "text": "Machine and person",
             "level": 2
           }
         },
@@ -32588,8 +33252,10 @@
             "formative": true,
             "questionId": "week-9-lesson-2-main:auto",
             "sourceQuestionId": "auto",
-            "prompt": "Name one check you would automate (for example, cannot submit an empty register).",
-            "placeholder": "Automate: ..."
+            "prompt": "Name one check you would automate, and the expected result that means the check passed.",
+            "placeholder": "Automate: ... Expected: ...",
+            "guidance": "Example: submit with an empty register. Expected: the submit is refused and nothing is stored.",
+            "minChars": 70
           }
         },
         {
@@ -32604,20 +33270,10 @@
             "formative": true,
             "questionId": "week-9-lesson-2-main:user",
             "sourceQuestionId": "user",
-            "prompt": "Plan a 20-minute user test with a tutor: tasks, data you would collect, and one accessibility check.",
-            "placeholder": "Tasks: ... Data: ... Access: ..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-2-main-teacher",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "teacher-note",
-          "content": {
-            "text": "SoL Week 9 guided: plan tests including how feedback is gathered."
+            "prompt": "Plan a 20-minute tutor test: one task, one piece of data you will collect, and one accessibility check.",
+            "placeholder": "Task: ... Collect: ... Accessibility: ...",
+            "guidance": "Task: mark a known class. Collect what the tutor says they saw. Accessibility: can they read the status text.",
+            "minChars": 80
           }
         }
       ]
@@ -32628,25 +33284,23 @@
       "id": "week-9-lesson-2-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: testing is planned",
+        "title": "Where testing sits",
         "status": "available",
-        "summary": "Confirm testing is not left until the end.",
+        "summary": "Place testing in the Week 5 milestone plan.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-2-formative",
         "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "activityType": "Written response",
         "topics": [
-          "Testing"
+          "Planning"
         ],
-        "detail": "Confirm testing is not left until the end."
+        "detail": "Place testing in the Week 5 milestone plan."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
-          "w9-deploy"
+          "w9-automated-user"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -32679,8 +33333,552 @@
             "formative": true,
             "questionId": "week-9-lesson-2-formative:plan",
             "sourceQuestionId": "plan",
-            "prompt": "Where does testing sit in your Week 5 milestone plan now?",
-            "placeholder": "It sits..."
+            "prompt": "Name the milestone where module tests must already have passed, and the milestone where a tutor trial happens.",
+            "placeholder": "Module tests before: ... Tutor trial before: ...",
+            "guidance": "Module tests before the build is called complete. The tutor trial before go-live, with time left to change the failed part.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A check worth automating",
+        "status": "available",
+        "summary": "Choose the repeatable check.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-04",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Automated testing"
+        ],
+        "detail": "Choose the repeatable check."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-04-auto",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-04:auto",
+            "sourceQuestionId": "auto",
+            "sourceType": "single",
+            "prompt": "Which check is the better candidate to automate?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Whether this particular tutor enjoyed the colour of the header today"
+              },
+              {
+                "id": "b",
+                "label": "Whether an empty register submit is refused every time the function is built"
+              },
+              {
+                "id": "c",
+                "label": "Whether the college principal is in a good mood"
+              },
+              {
+                "id": "d",
+                "label": "Whether a one-off joke in a comment is funny"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "An empty submit is a stable rule. Mood and a one-off opinion are not.",
+              "incorrect": "Automate a rule you would otherwise repeat by hand."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Read the feedback",
+        "status": "available",
+        "summary": "The trial produced a result. Interpret it.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-05",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Feedback"
+        ],
+        "detail": "The trial produced a result. Interpret it."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-05-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Tutor note: 'I submitted the register. The screen still looked like the form. I could not tell if it had saved. The status text was pale grey.'"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-05-read",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-05:read",
+            "sourceQuestionId": "read",
+            "prompt": "What is the actual result, and does it pass a test whose expected result was 'the tutor can tell the register saved'?",
+            "placeholder": "Actual: ... Outcome: ...",
+            "guidance": "The tutor could not tell. That expected result failed.",
+            "minChars": 60
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Pass, fail, or not this test",
+        "status": "available",
+        "summary": "Three notes from the same trial.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-06",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Pass and fail"
+        ],
+        "detail": "Three notes from the same trial."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-06-out",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-06:out",
+            "sourceQuestionId": "out",
+            "prompt": "The expected result was: the tutor can tell the register saved, and empty submit is refused.",
+            "categories": [
+              {
+                "id": "pass",
+                "label": "Pass"
+              },
+              {
+                "id": "fail",
+                "label": "Fail"
+              },
+              {
+                "id": "note",
+                "label": "Note, not this test"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "Empty submit showed an error and stored nothing",
+                "correctCategoryId": "pass"
+              },
+              {
+                "id": "item-2",
+                "label": "The tutor could not tell that a completed register had saved",
+                "correctCategoryId": "fail"
+              },
+              {
+                "id": "item-3",
+                "label": "The tutor asked for a darker green logo next year",
+                "correctCategoryId": "note"
+              },
+              {
+                "id": "item-4",
+                "label": "Status text was too faint to read",
+                "correctCategoryId": "fail"
+              }
+            ],
+            "feedback": {
+              "correct": "A met expected result is a pass. A missed confirmation or unreadable status fails the test. A logo wish is a note.",
+              "incorrect": "Do not turn every comment into a fail."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Failed test and defect",
+        "status": "available",
+        "summary": "Write the defect from the failed confirmation.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-07",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Defects"
+        ],
+        "detail": "Write the defect from the failed confirmation."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-07-defect",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-07:defect",
+            "sourceQuestionId": "defect",
+            "prompt": "Write the defect: what you did, what you expected, what happened.",
+            "placeholder": "Did: ... Expected: ... Happened: ...",
+            "guidance": "Use the tutor who submitted and could not see a saved state.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Regression",
+        "status": "available",
+        "summary": "A fix can break an earlier pass.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-08",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Regression"
+        ],
+        "detail": "A fix can break an earlier pass."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-08-reg",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-08:reg",
+            "sourceQuestionId": "reg",
+            "sourceType": "single",
+            "prompt": "You change the confirmation text so the tutor can see that the register saved. Which earlier test must you run again?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The empty-submit test, in case the new message now appears for an empty register too"
+              },
+              {
+                "id": "b",
+                "label": "No earlier test, because a wording change cannot affect behaviour"
+              },
+              {
+                "id": "c",
+                "label": "Only a test from a different college's project"
+              },
+              {
+                "id": "d",
+                "label": "The logo colour preference, because that was the loudest comment"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The new message might show in the empty-submit case. Re-run that test. That is regression testing.",
+              "incorrect": "After a fix, repeat the test that should still pass."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-09",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "What you will collect",
+        "status": "available",
+        "summary": "Feedback needs a record, not a promise to ask later.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-09",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
+        "topics": [
+          "Feedback"
+        ],
+        "detail": "Feedback needs a record, not a promise to ask later."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-09-record",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-09:record",
+            "sourceQuestionId": "record",
+            "prompt": "List two things you will write down during the 20-minute tutor test.",
+            "placeholder": "1. ... 2. ...",
+            "guidance": "What the tutor was asked to do, and what they said or did. A plan to 'get feedback sometime' is not a record.",
+            "minChars": 50
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-10",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "User test or automated",
+        "status": "available",
+        "summary": "Match the question to the method.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-10",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Matching",
+        "topics": [
+          "Test methods"
+        ],
+        "detail": "Match the question to the method."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-10-method",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "drag-drop",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-10:method",
+            "sourceQuestionId": "method",
+            "prompt": "Match each question to the better method.",
+            "items": [
+              {
+                "id": "q1",
+                "label": "Is an empty register refused on every build?"
+              },
+              {
+                "id": "q2",
+                "label": "Can a tutor tell the register saved?"
+              },
+              {
+                "id": "q3",
+                "label": "Does places_left 0 stay 0 inside reserve_place?"
+              }
+            ],
+            "targets": [
+              {
+                "id": "auto",
+                "label": "Automate"
+              },
+              {
+                "id": "user",
+                "label": "User test"
+              }
+            ],
+            "correct": {
+              "q1": "auto",
+              "q2": "user",
+              "q3": "auto"
+            },
+            "feedback": {
+              "correct": "Stable rules can be automated. Whether a person understands the screen needs that person.",
+              "incorrect": "Do not send every question to a user test."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-11",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "After a fail",
+        "status": "available",
+        "summary": "Decide the next action.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-2-ex-11",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Failed tests"
+        ],
+        "detail": "Decide the next action."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-automated-user"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-2-ex-11-next",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-2-ex-11:next",
+            "sourceQuestionId": "next",
+            "sourceType": "single",
+            "prompt": "The confirmation test failed on Tuesday. Go-live is planned for Thursday. What should the team do?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Go live and mention the fail in a later newsletter"
+              },
+              {
+                "id": "b",
+                "label": "Fix the confirmation, re-run that test and the empty-submit regression, and only then keep Thursday if both pass"
+              },
+              {
+                "id": "c",
+                "label": "Delete the failed test so the plan is all passes"
+              },
+              {
+                "id": "d",
+                "label": "Add three new features so the fail is less visible"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "A failed test is a stop until the fix is retested. Do not delete it.",
+              "incorrect": "Retest the fail and the neighbour that might have broken."
+            }
           }
         }
       ]
@@ -32691,24 +33889,22 @@
       "id": "week-9-lesson-3-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: post-release risk",
+        "title": "A post-release risk",
         "status": "available",
-        "summary": "Identify one post-release risk.",
+        "summary": "Name a risk that appears after go-live, not only before it.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-3-retrieval",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
         "topics": [
           "Deployment"
         ],
-        "detail": "Identify one post-release risk."
+        "detail": "Name a risk that appears after go-live, not only before it."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
           "w9-deploy"
         ],
         "assignment": "os-formative",
@@ -32726,7 +33922,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "After go-live",
+            "text": "After the service is in use",
             "level": 2
           }
         },
@@ -32742,47 +33938,10 @@
             "formative": true,
             "questionId": "week-9-lesson-3-retrieval:risk",
             "sourceQuestionId": "risk",
-            "prompt": "Name one post-release risk for Oakfield.",
-            "placeholder": "Risk: ..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-3-retrieval-q1",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "single-choice",
-          "content": {
-            "formative": true,
-            "questionId": "week-9-lesson-3-retrieval:q1",
-            "sourceQuestionId": "q1",
-            "sourceType": "single",
-            "prompt": "Configuration in this week's sequence means:",
-            "options": [
-              {
-                "id": "a",
-                "label": "Choosing a nice font after launch only"
-              },
-              {
-                "id": "b",
-                "label": "Setting up the live environment so the product works in the real venues, accounts and permissions"
-              },
-              {
-                "id": "c",
-                "label": "Deleting all test accounts forever with no record"
-              },
-              {
-                "id": "d",
-                "label": "Ignoring Microsoft 365 because it is boring"
-              }
-            ],
-            "correctOptionId": "b",
-            "feedback": {
-              "correct": "Deploy, install, configure, update — with named roles.",
-              "incorrect": "Include who does what at go-live."
-            }
+            "prompt": "Name one post-release risk for the Oakfield register and who would notice it first.",
+            "placeholder": "Risk: ... Who notices: ...",
+            "guidance": "Example: a tutor cannot sign in during the evening class. The tutor notices first.",
+            "minChars": 50
           }
         }
       ]
@@ -32793,24 +33952,22 @@
       "id": "week-9-lesson-3-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "Go-live outline",
+        "title": "Four steps and the people",
         "status": "available",
-        "summary": "Independent application: deployment, configuration and update steps.",
+        "summary": "Outline deploy, install, configure and update with roles.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-3-main",
-        "estimatedDurationMinutes": 30,
-        "activityType": "Independent application",
+        "estimatedDurationMinutes": 16,
+        "activityType": "Written response",
         "topics": [
           "Deployment"
         ],
-        "detail": "Independent application: deployment, configuration and update steps."
+        "detail": "Outline deploy, install, configure and update with roles."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
           "w9-deploy"
         ],
         "assignment": "os-formative",
@@ -32828,7 +33985,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Who does what at go-live",
+            "text": "Who does what",
             "level": 2
           }
         },
@@ -32844,8 +34001,10 @@
             "formative": true,
             "questionId": "week-9-lesson-3-main:steps",
             "sourceQuestionId": "steps",
-            "prompt": "Outline deploy, install, configure and update for the register increment. Name roles.",
-            "placeholder": "Deploy: ... Install: ... Configure: ... Update: ..."
+            "prompt": "For the register increment, write one line each for deploy, install, configure and update. Name a role on each line.",
+            "placeholder": "Deploy: ... Install: ... Configure: ... Update: ...",
+            "guidance": "Deploy: put this version where the college will run it. Install: put it on the machines or service that staff use. Configure: accounts, permissions and the live course list, not the classroom sample. Update: a later change, with a note of what changed.",
+            "minChars": 120
           }
         },
         {
@@ -32860,20 +34019,10 @@
             "formative": true,
             "questionId": "week-9-lesson-3-main:fail",
             "sourceQuestionId": "fail",
-            "prompt": "What is the rollback or communication step if a release fails on a teaching evening?",
-            "placeholder": "If it fails..."
-          }
-        },
-        {
-          "schema": "lp.content.block",
-          "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-3-main-teacher",
-          "version": "0.1.0",
-          "metadata": {},
-          "relationships": {},
-          "type": "teacher-note",
-          "content": {
-            "text": "SoL Week 9 independent: go-live outline. Extension: rollback/communication."
+            "prompt": "If the release fails on a teaching evening, what is the rollback or the message to tutors, and who sends it?",
+            "placeholder": "Action: ... Who: ...",
+            "guidance": "Return to the previous version or tell tutors to use the paper register for that evening. Name the person who decides.",
+            "minChars": 70
           }
         }
       ]
@@ -32884,24 +34033,22 @@
       "id": "week-9-lesson-3-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: post-release risk",
+        "title": "Configuration means the live setting",
         "status": "available",
-        "summary": "Identify one post-release risk.",
+        "summary": "Do not confuse a font choice with the live environment.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-3-formative",
-        "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Single choice",
         "topics": [
-          "Deployment"
+          "Configuration"
         ],
-        "detail": "Identify one post-release risk."
+        "detail": "Do not confuse a font choice with the live environment."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w9-module-integration",
-          "w9-automated-user",
           "w9-deploy"
         ],
         "assignment": "os-formative",
@@ -32913,30 +34060,559 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-3-formative-title",
+          "id": "week-9-lesson-3-formative-q1",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
-          "type": "heading",
+          "type": "single-choice",
           "content": {
-            "text": "After the evening class",
-            "level": 2
+            "formative": true,
+            "questionId": "week-9-lesson-3-formative:q1",
+            "sourceQuestionId": "q1",
+            "sourceType": "single",
+            "prompt": "In this release sequence, what is configuration?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Choosing a font after launch and ignoring everything else"
+              },
+              {
+                "id": "b",
+                "label": "Deleting every test account with no record"
+              },
+              {
+                "id": "c",
+                "label": "Setting the live accounts, permissions and course list so the product works in the real venues"
+              },
+              {
+                "id": "d",
+                "label": "Skipping install because the developer already ran it on a laptop"
+              }
+            ],
+            "correctOptionId": "c",
+            "feedback": {
+              "correct": "Configuration is the live environment: accounts, permissions and the real course list.",
+              "incorrect": "The classroom laptop is not the live setting."
+            }
           }
-        },
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Order the release",
+        "status": "available",
+        "summary": "Put the steps in a workable order.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-04",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Matching",
+        "topics": [
+          "Deployment"
+        ],
+        "detail": "Put the steps in a workable order."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-3-formative-r",
+          "id": "week-9-lesson-3-ex-04-order",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "drag-drop",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-3-ex-04:order",
+            "sourceQuestionId": "order",
+            "prompt": "Match each step to its place for this increment.",
+            "items": [
+              {
+                "id": "s1",
+                "label": "Put the version on the college service staff will open"
+              },
+              {
+                "id": "s2",
+                "label": "Set live accounts and the real course list"
+              },
+              {
+                "id": "s3",
+                "label": "Make a later change and record what changed"
+              },
+              {
+                "id": "s4",
+                "label": "Give tutors the address or app they will use tonight"
+              }
+            ],
+            "targets": [
+              {
+                "id": "deploy",
+                "label": "Deploy"
+              },
+              {
+                "id": "install",
+                "label": "Install"
+              },
+              {
+                "id": "configure",
+                "label": "Configure"
+              },
+              {
+                "id": "update",
+                "label": "Update"
+              }
+            ],
+            "correct": {
+              "s1": "deploy",
+              "s2": "configure",
+              "s3": "update",
+              "s4": "install"
+            },
+            "feedback": {
+              "correct": "Deploy places the version. Install is how staff reach it. Configure is the live data and access. Update is a later change.",
+              "incorrect": "Update is not the first step."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Classroom versus live",
+        "status": "available",
+        "summary": "One setting that must change.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-05",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
+        "topics": [
+          "Configuration"
+        ],
+        "detail": "One setting that must change."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-05-live",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-9-lesson-3-formative:r",
-            "sourceQuestionId": "r",
-            "prompt": "One post-release risk and who notices it first.",
-            "placeholder": "Risk: ... Who notices: ..."
+            "questionId": "week-9-lesson-3-ex-05:live",
+            "sourceQuestionId": "live",
+            "prompt": "Name one setting that must differ between the classroom sample and the live Oakfield service, and why.",
+            "placeholder": "Setting: ... Why: ...",
+            "guidance": "The live course list, or staff accounts. The classroom sample must not be what tutors see tonight.",
+            "minChars": 50
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A release risk",
+        "status": "available",
+        "summary": "Choose the risk that belongs in the plan.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-06",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Risk"
+        ],
+        "detail": "Choose the risk that belongs in the plan."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-06-risk",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-3-ex-06:risk",
+            "sourceQuestionId": "risk",
+            "sourceType": "single",
+            "prompt": "Which risk belongs in the go-live plan for Thursday evening?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Tutors cannot sign in, so the class has no register"
+              },
+              {
+                "id": "b",
+                "label": "The developer prefers a different hobby"
+              },
+              {
+                "id": "c",
+                "label": "A poster printer is out of magenta ink"
+              },
+              {
+                "id": "d",
+                "label": "Someone might dislike the project codename"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "Sign-in failure stops the class using the register. That is a release risk.",
+              "incorrect": "Pick a risk that affects the teaching evening."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Two approaches",
+        "status": "available",
+        "summary": "Compare a big-bang evening with a single class first.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-07",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Approaches"
+        ],
+        "detail": "Compare a big-bang evening with a single class first."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-07-approach",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-3-ex-07:approach",
+            "sourceQuestionId": "approach",
+            "prompt": "Give one reason to try the register with one class first, and one risk of switching every class on the same evening.",
+            "placeholder": "One class first: ... Every class the same evening: ...",
+            "guidance": "One class limits the harm if confirmation fails. Every class the same evening leaves no paper fallback practised.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Rollback",
+        "status": "available",
+        "summary": "Write the steps if the new version mis-records attendance.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-08",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Rollback"
+        ],
+        "detail": "Write the steps if the new version mis-records attendance."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-08-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Get back",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-08-back",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-3-ex-08:back",
+            "sourceQuestionId": "back",
+            "prompt": "The new version marks the wrong learner absent. List the rollback steps and who is told.",
+            "placeholder": "1. ... 2. ... Tell: ...",
+            "guidance": "Stop the new version, return to the previous one, and tell the tutor what to do for that class. Do not keep typing into a version you know is wrong.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-09",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Who is told",
+        "status": "available",
+        "summary": "A failed release still needs a message.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-09",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Communication"
+        ],
+        "detail": "A failed release still needs a message."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-09-tell",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-3-ex-09:tell",
+            "sourceQuestionId": "tell",
+            "sourceType": "single",
+            "prompt": "The Thursday release is rolled back at 17:40. Who needs to know before the 18:00 class?",
+            "options": [
+              {
+                "id": "a",
+                "label": "The tutors taking that class, with a clear instruction to use the previous register"
+              },
+              {
+                "id": "b",
+                "label": "Nobody, if the developer has already noticed"
+              },
+              {
+                "id": "c",
+                "label": "Only a future inspection team"
+              },
+              {
+                "id": "d",
+                "label": "Every learner's family by public social media"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The people about to use it need the instruction. A public post of learner information is not the message.",
+              "incorrect": "Tell the tutors who are about to be affected."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-10",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Document the change",
+        "status": "available",
+        "summary": "An update is not finished until the change is written down.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-10",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Written response",
+        "topics": [
+          "Updates"
+        ],
+        "detail": "An update is not finished until the change is written down."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-10-note",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-3-ex-10:note",
+            "sourceQuestionId": "note",
+            "prompt": "Write the note for this update: what changed, who it is for, and what they should do differently.",
+            "placeholder": "Changed: ... For: ... Do differently: ...",
+            "guidance": "Example: confirmation text now says the register saved. Tutors should look for that sentence before they leave the room.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-3-ex-11",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Ready or not",
+        "status": "available",
+        "summary": "Decide if Thursday is still responsible.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-9-lesson-3-ex-11",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Deployment"
+        ],
+        "detail": "Decide if Thursday is still responsible."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w9-deploy"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-9-lesson-3-ex-11-go",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-9-lesson-3-ex-11:go",
+            "sourceQuestionId": "go",
+            "sourceType": "single",
+            "prompt": "The confirmation test is still failing at 16:00. Rollback has been rehearsed. What is the responsible decision for 18:00?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Go live with the failing version because the date was announced"
+              },
+              {
+                "id": "b",
+                "label": "Keep the previous version for tonight, because the new one fails a test staff will hit"
+              },
+              {
+                "id": "c",
+                "label": "Go live and turn off tests so the failure disappears"
+              },
+              {
+                "id": "d",
+                "label": "Ask learners to edit the database themselves"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "A failing confirmation is a reason to stay on the previous version. The announcement does not outrank the test.",
+              "incorrect": "Do not ship a version that fails the check staff will meet tonight."
+            }
           }
         }
       ]
@@ -32949,7 +34625,7 @@
       "metadata": {
         "title": "Homework: how a familiar app updates",
         "status": "available",
-        "summary": "Describe how a familiar app updates and what users are asked to do, then note one support or training implication.",
+        "summary": "Describe one real update, what the user had to do, and the training consequence for Oakfield.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-homework-updates",
@@ -32959,7 +34635,7 @@
           "Updates",
           "Training"
         ],
-        "detail": "Describe how a familiar app updates and what users are asked to do, then note one support or training implication."
+        "detail": "Describe one real update, what the user had to do, and the training consequence for Oakfield."
       },
       "relationships": {
         "learningOutcomes": [
@@ -32999,8 +34675,10 @@
             "formative": true,
             "questionId": "week-9-homework-updates:how",
             "sourceQuestionId": "how",
-            "prompt": "How does a familiar app update, and what are users asked to do?",
-            "placeholder": "App: ... Users must: ..."
+            "prompt": "Name a familiar app, what the last update changed for the user, and what the user had to do.",
+            "placeholder": "App: ... Change: ... User had to: ...",
+            "guidance": "Use a real update you have seen. One change is enough.",
+            "minChars": 70
           }
         },
         {
@@ -33015,8 +34693,10 @@
             "formative": true,
             "questionId": "week-9-homework-updates:train",
             "sourceQuestionId": "train",
-            "prompt": "One support or training implication for Oakfield staff if your service updates?",
-            "placeholder": "Implication: ..."
+            "prompt": "What training or notice would Oakfield staff need if your register changed in a similar way?",
+            "placeholder": "Staff would need: ...",
+            "guidance": "Name who is told and what they must do differently that evening.",
+            "minChars": 50
           }
         }
       ]

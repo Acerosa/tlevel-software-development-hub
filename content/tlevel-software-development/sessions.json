@@ -903,7 +903,7 @@
     "metadata": {
       "title": "Lesson 1: Test levels",
       "kind": "session",
-      "summary": "Map module, integration, automated and user testing onto the lifecycle.",
+      "summary": "Choose module or integration checks, complete a test-plan row, and treat a rejected invalid input as a pass.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -913,7 +913,16 @@
       "activities": [
         "week-9-lesson-1-retrieval",
         "week-9-lesson-1-main",
-        "week-9-lesson-1-formative"
+        "week-9-lesson-1-formative",
+        "week-9-lesson-1-ex-04",
+        "week-9-lesson-1-ex-05",
+        "week-9-lesson-1-ex-06",
+        "week-9-lesson-1-ex-07",
+        "week-9-lesson-1-ex-08",
+        "week-9-lesson-1-ex-09",
+        "week-9-lesson-1-ex-10",
+        "week-9-lesson-1-ex-11",
+        "week-9-lesson-1-ex-12"
       ]
     }
   },
@@ -925,7 +934,7 @@
     "metadata": {
       "title": "Lesson 2: Automated tests, user tests and feedback",
       "kind": "session",
-      "summary": "Plan automated and user testing and how feedback would be gathered.",
+      "summary": "Plan an automated check, a short tutor trial, and what to do with a failed result.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -935,7 +944,15 @@
       "activities": [
         "week-9-lesson-2-retrieval",
         "week-9-lesson-2-main",
-        "week-9-lesson-2-formative"
+        "week-9-lesson-2-formative",
+        "week-9-lesson-2-ex-04",
+        "week-9-lesson-2-ex-05",
+        "week-9-lesson-2-ex-06",
+        "week-9-lesson-2-ex-07",
+        "week-9-lesson-2-ex-08",
+        "week-9-lesson-2-ex-09",
+        "week-9-lesson-2-ex-10",
+        "week-9-lesson-2-ex-11"
       ]
     }
   },
@@ -947,7 +964,7 @@
     "metadata": {
       "title": "Lesson 3: Deploy, install, configure, update",
       "kind": "session",
-      "summary": "Outline go-live steps including who does what.",
+      "summary": "Explain the four release steps, the risks, and what you do if a teaching-evening release fails.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -957,7 +974,15 @@
       "activities": [
         "week-9-lesson-3-retrieval",
         "week-9-lesson-3-main",
-        "week-9-lesson-3-formative"
+        "week-9-lesson-3-formative",
+        "week-9-lesson-3-ex-04",
+        "week-9-lesson-3-ex-05",
+        "week-9-lesson-3-ex-06",
+        "week-9-lesson-3-ex-07",
+        "week-9-lesson-3-ex-08",
+        "week-9-lesson-3-ex-09",
+        "week-9-lesson-3-ex-10",
+        "week-9-lesson-3-ex-11"
       ]
     }
   },
@@ -969,7 +994,7 @@
     "metadata": {
       "title": "Homework: how a familiar app updates",
       "kind": "homework",
-      "summary": "Describe how a familiar app updates and what users are asked to do, then note one support or training implication.",
+      "summary": "Describe one real update, what the user had to do, and the training consequence for Oakfield.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
