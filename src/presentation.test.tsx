@@ -450,7 +450,8 @@ describe("T Level presentation", () => {
     expect(container.querySelector(`[data-lp-activity="${writtenId}"] [data-lp-block='short-response']`)).toBeTruthy();
     expect(within(panel).getByText(`Practice progress: 0 / ${expected} activities completed`)).toBeTruthy();
     expect(within(panel).queryByText(/of \d+ correct/)).toBeNull();
-    expect(within(panel).queryByText(new RegExp(`0 / ${classifyItems}`))).toBeNull();
+    // The count must be the whole number. "0 / 5" would otherwise match "0 / 56".
+    expect(within(panel).queryByText(new RegExp(`0 / ${classifyItems}(?!\\d)`))).toBeNull();
     expect(within(panel).queryByText(new RegExp(`0 / ${expected + plannedWeek1ActivityCount()}`))).toBeNull();
     expect(screen.getAllByText("Not released yet").length).toBe(2);
   });
