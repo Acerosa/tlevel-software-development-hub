@@ -121,9 +121,9 @@ test("Week 2 taught lessons use the curated 18-exercise activity model", () => {
   assert.equal(week2Total, 55);
 });
 
-test("Weeks 3, 4, 6 and 10 to 22 keep retrieval, main and formative activity ids", () => {
+test("Weeks 3, 4, 6 and 11 to 22 keep retrieval, main and formative activity ids", () => {
   for (let week = 3; week <= 22; week += 1) {
-    if (week === 5 || week === 7 || week === 8 || week === 9) continue;
+    if (week === 5 || week === 7 || week === 8 || week === 9 || week === 10) continue;
     for (let lesson = 1; lesson <= 3; lesson += 1) {
       const session = pkg.sessions.find((item) => item.id === `week-${week}-lesson-${lesson}`);
       assert.deepEqual(session.relationships.activities, [
@@ -182,6 +182,30 @@ test("Week 9 keeps the original three activity ids and adds testing and release 
     ["week-9-homework-updates"]
   );
   assert.equal(total + 1, 35);
+});
+
+test("Week 10 keeps the original three activity ids and adds version-control decisions", () => {
+  const week = pkg.weeks.find((item) => item.id === "week-10");
+  assert.equal(week.metadata.status, "planned");
+  const expected = { "week-10-lesson-1": 12, "week-10-lesson-2": 9, "week-10-lesson-3": 8 };
+  let total = 0;
+  for (const [sessionId, count] of Object.entries(expected)) {
+    const ids = pkg.sessions.find((item) => item.id === sessionId).relationships.activities;
+    assert.equal(ids.length, count, sessionId);
+    assert.equal(ids[0], `${sessionId}-retrieval`);
+    assert.equal(ids[1], `${sessionId}-main`);
+    assert.equal(ids[2], `${sessionId}-formative`);
+    total += count;
+  }
+  assert.deepEqual(
+    pkg.sessions.find((item) => item.id === "week-10-homework").relationships.activities,
+    ["week-10-homework-last-update"]
+  );
+  assert.equal(total + 1, 30);
+  const blob = JSON.stringify(pkg.activities.filter((item) => String(item.id).startsWith("week-10")));
+  for (const banned of ["Waterfall", "RAD", "Lean methodology"]) {
+    assert.equal(blob.includes(banned), false, banned);
+  }
 });
 
 test("Week 5 expanded exercises stay available with unique exercise ids", () => {

@@ -18,6 +18,7 @@ from week5_curriculum import WEEK_5
 from week7_curriculum import WEEK_7
 from week8_curriculum import WEEK_8
 from week9_curriculum import WEEK_9
+from week10_curriculum import WEEK_10
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "tlevel-software-development"
@@ -752,65 +753,7 @@ WEEKS_REST = [
     WEEK_7,
     WEEK_8,
     WEEK_9,
-    w(10, "Version Control, Maintenance and the Value of the SDLC", "2026-11-16", "analyse-problem",
-      "LO1 / 1.1 — document changes and use version control; outline maintenance and support; explain organisational value of the SDLC",
-      ["lo1"],
-      [("w10-version-control", "Document changes and use suitable version control"), ("w10-maintenance", "Outline maintenance, support, bug fixing, training and updates"), ("w10-sdlc-value", "Explain organisational value and the role of the SDLC")],
-      [
-        L("Lesson 1: Version control as a professional story", "A change, a commit message, why history matters, and a live bug.",
-          A("Retrieval: what still needs documenting", "Retrieve the deployment outline and list what still needs documenting after a change.", "Retrieval", 8, ["Documentation"], [
-              ("h2", "After a change"),
-              ("short", "doc", "List three things that should be recorded when the register behaviour changes.", "1. ..."),
-              ("single", "q1", "Version history protects a team because:",
-               [("a", "It makes the code slower"), ("b", "You can see what changed, who changed it, and you can recover or compare when a live bug appears"), ("c", "Git is only for hobbyists"), ("d", "Public sector teams are not allowed to use it")],
-               "b", "Maintenance and version control are part of understanding the SDLC under 1.1.", "Support is planned, not improvised."),
-          ]),
-          A("Commit messages and a live bug", "Walk a simple version-control story.", "Guided learning", 30, ["Version control"], [
-              ("h2", "History is a safety net"),
-              ("short", "commit", "Write a useful commit message for 'prevent empty register submit'.", "Message: ..."),
-              ("short", "bug", "A live bug marks the wrong learner absent. What does version history help you do first?", "First: ..."),
-              ("t", "SoL Week 10: tutor demonstrates change, commit, history, live bug. Commit-message examples."),
-          ]),
-          A("Progress check: why history", "Explain one reason version history protects a team.", "Progress check", 8, ["Version control"], [
-              ("h2", "Why keep history"),
-              ("short", "why", "One reason version history protects the Oakfield team.", "Because..."),
-          ])),
-        L("Lesson 2: Maintenance, support, training, updates", "Map maintenance activities onto the client scenario.",
-          A("Retrieval: who needs to know", "Retrieve who must be informed when a live service changes.", "Retrieval", 8, ["Maintenance"], [
-              ("h2", "Who is affected"),
-              ("short", "who", "If the register screens change on Monday, who needs training or a notice?", "Who: ..."),
-          ]),
-          A("Maintenance map", "System support, user support, bug fixing, training and updates.", "Guided learning", 30, ["Maintenance"], [
-              ("h2", "Keeping Oakfield running"),
-              ("short", "map", "For Oakfield, outline system support, user support, bug fixing, training and updates.", "System: ... Users: ... Bugs: ... Training: ... Updates: ..."),
-              ("short", "comm", "Plan one communication step if a release fails.", "Communication: ..."),
-              ("t", "SoL Week 10: maintenance checklist. Staff who need training; users who cannot update devices quickly."),
-          ]),
-          A("Progress check: support is planned", "Check that support is planned, not improvised.", "Progress check", 8, ["Support"], [
-              ("h2", "Planned support"),
-              ("short", "plan", "Where do tutors go if the register fails at 18:00, according to your outline?", "They..."),
-          ])),
-        L("Lesson 3: Why the SDLC adds organisational value", "Explain SDLC value using the continuing project.",
-          A("Retrieval: stages so far", "Retrieve SDLC stages already taught.", "Retrieval", 8, ["SDLC"], [
-              ("h2", "Stages so far"),
-              ("short", "stages", "List the SDLC stages you have already practised with Oakfield.", "Research, ..."),
-          ]),
-          A("Value explanation", "Independent application: short explanation a manager could read.", "Independent application", 25, ["SDLC"], [
-              ("h2", "Value to the organisation"),
-              ("p", "intro", "Skipping stages on a public or essential service can harm the people with least power to choose an alternative."),
-              ("short", "value", "Explain why following the SDLC adds value for Oakfield. Use the continuing project as the example.", "The SDLC helps Oakfield because..."),
-              ("short", "skip", "What would likely go wrong if they skipped user analysis or testing?", "If skipped..."),
-              ("t", "SoL Week 10 independent: organisational value and the role of the SDLC."),
-          ]),
-          A("Progress check: one organisational benefit", "State one organisational benefit of following the SDLC.", "Progress check", 8, ["SDLC"], [
-              ("h2", "Benefit"),
-              ("short", "b", "One organisational benefit, in a sentence a manager would accept.", "Benefit: ..."),
-          ])),
-      ],
-      H("Homework: the last update you noticed", "Describe the last update you noticed on a familiar service and who had to be informed or trained.", "last-update", 15, ["Updates", "Training"], [
-          ("h2", "Independent study"),
-          ("short", "update", "What updated, what changed for users, and who needed to know?", "Service: ... Change: ... Who: ..."),
-      ])),
+    WEEK_10,
     w(11, "Digital Team Roles, Product Owner to Designer", "2026-11-23", "digital-team",
       "LO1 / 1.2 — identify product owner, Scrum master and technical lead; explain project manager, systems analyst and UX/UI designer roles",
       ["lo1"],

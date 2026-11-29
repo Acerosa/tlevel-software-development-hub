@@ -30898,25 +30898,23 @@
     "id": "week-10-lesson-1-retrieval",
     "version": "0.1.0",
     "metadata": {
-      "title": "Retrieval: what still needs documenting",
+      "title": "What a change record needs",
       "status": "available",
-      "summary": "Retrieve the deployment outline and list what still needs documenting after a change.",
+      "summary": "List what to write down, then say why history protects the team.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-lesson-1-retrieval",
       "estimatedDurationMinutes": 8,
-      "activityType": "Retrieval",
+      "activityType": "Single choice",
       "topics": [
-        "Documentation"
+        "Version control"
       ],
-      "detail": "Retrieve the deployment outline and list what still needs documenting after a change."
+      "detail": "List what to write down, then say why history protects the team."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
-        "w10-sdlc-value"
+        "w10-version-control"
       ],
       "assignment": "os-formative",
       "questions": [],
@@ -30933,7 +30931,7 @@
         "relationships": {},
         "type": "heading",
         "content": {
-          "text": "After a change",
+          "text": "After behaviour changes",
           "level": 2
         }
       },
@@ -30949,8 +30947,10 @@
           "formative": true,
           "questionId": "week-10-lesson-1-retrieval:doc",
           "sourceQuestionId": "doc",
-          "prompt": "List three things that should be recorded when the register behaviour changes.",
-          "placeholder": "1. ..."
+          "prompt": "List three things to record when register behaviour changes.",
+          "placeholder": "1. ... 2. ... 3. ...",
+          "guidance": "What changed, why, and who needs to know. A file name alone is not enough.",
+          "minChars": 50
         }
       },
       {
@@ -30966,29 +30966,29 @@
           "questionId": "week-10-lesson-1-retrieval:q1",
           "sourceQuestionId": "q1",
           "sourceType": "single",
-          "prompt": "Version history protects a team because:",
+          "prompt": "Why does version history protect the Oakfield team?",
           "options": [
             {
               "id": "a",
-              "label": "It makes the code slower"
+              "label": "It makes the register run more slowly, which gives tutors time to think"
             },
             {
               "id": "b",
-              "label": "You can see what changed, who changed it, and you can recover or compare when a live bug appears"
+              "label": "You can see what changed and compare or return to an earlier version when a live bug appears"
             },
             {
               "id": "c",
-              "label": "Git is only for hobbyists"
+              "label": "Version control is only for people writing programs as a hobby"
             },
             {
               "id": "d",
-              "label": "Public sector teams are not allowed to use it"
+              "label": "Public sector teams are banned from keeping a history of their code"
             }
           ],
           "correctOptionId": "b",
           "feedback": {
-            "correct": "Maintenance and version control are part of understanding the SDLC under 1.1.",
-            "incorrect": "Support is planned, not improvised."
+            "correct": "History shows what changed and lets the team compare or recover. It is ordinary professional practice.",
+            "incorrect": "Do not treat history as a hobby or a ban."
           }
         }
       }
@@ -31000,25 +31000,23 @@
     "id": "week-10-lesson-1-main",
     "version": "0.1.0",
     "metadata": {
-      "title": "Commit messages and a live bug",
+      "title": "A message and a live bug",
       "status": "available",
-      "summary": "Walk a simple version-control story.",
+      "summary": "Write the commit message, then say what you would look at first.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-lesson-1-main",
-      "estimatedDurationMinutes": 30,
-      "activityType": "Guided learning",
+      "estimatedDurationMinutes": 12,
+      "activityType": "Written response",
       "topics": [
-        "Version control"
+        "Commit messages"
       ],
-      "detail": "Walk a simple version-control story."
+      "detail": "Write the commit message, then say what you would look at first."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
-        "w10-sdlc-value"
+        "w10-version-control"
       ],
       "assignment": "os-formative",
       "questions": [],
@@ -31035,7 +31033,7 @@
         "relationships": {},
         "type": "heading",
         "content": {
-          "text": "History is a safety net",
+          "text": "History is the safety net",
           "level": 2
         }
       },
@@ -31051,8 +31049,10 @@
           "formative": true,
           "questionId": "week-10-lesson-1-main:commit",
           "sourceQuestionId": "commit",
-          "prompt": "Write a useful commit message for 'prevent empty register submit'.",
-          "placeholder": "Message: ..."
+          "prompt": "Write a commit message for the change that refuses an empty register submit. Say what and why.",
+          "placeholder": "Message: ...",
+          "guidance": "A useful message names the behaviour, for example 'Refuse an empty register submit'. 'Update' is not enough.",
+          "minChars": 40
         }
       },
       {
@@ -31067,20 +31067,10 @@
           "formative": true,
           "questionId": "week-10-lesson-1-main:bug",
           "sourceQuestionId": "bug",
-          "prompt": "A live bug marks the wrong learner absent. What does version history help you do first?",
-          "placeholder": "First: ..."
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-1-main-teacher",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "teacher-note",
-        "content": {
-          "text": "SoL Week 10: tutor demonstrates change, commit, history, live bug. Commit-message examples."
+          "prompt": "A live bug marks the wrong learner absent. What should you look at in the history first, and why?",
+          "placeholder": "First: ... Why: ...",
+          "guidance": "The recent commits that touched attendance. You want the change that could have caused this, not a guess about the logo.",
+          "minChars": 60
         }
       }
     ]
@@ -31091,25 +31081,23 @@
     "id": "week-10-lesson-1-formative",
     "version": "0.1.0",
     "metadata": {
-      "title": "Progress check: why history",
+      "title": "One reason to keep history",
       "status": "available",
-      "summary": "Explain one reason version history protects a team.",
+      "summary": "A single sentence a teammate would accept.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-lesson-1-formative",
-      "estimatedDurationMinutes": 8,
-      "activityType": "Progress check",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
       "topics": [
         "Version control"
       ],
-      "detail": "Explain one reason version history protects a team."
+      "detail": "A single sentence a teammate would accept."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
-        "w10-sdlc-value"
+        "w10-version-control"
       ],
       "assignment": "os-formative",
       "questions": [],
@@ -31117,19 +31105,6 @@
       "prerequisites": []
     },
     "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-1-formative-title",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "heading",
-        "content": {
-          "text": "Why keep history",
-          "level": 2
-        }
-      },
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
@@ -31142,8 +31117,10 @@
           "formative": true,
           "questionId": "week-10-lesson-1-formative:why",
           "sourceQuestionId": "why",
-          "prompt": "One reason version history protects the Oakfield team.",
-          "placeholder": "Because..."
+          "prompt": "Give one reason version history protects Oakfield when the wrong learner is marked absent.",
+          "placeholder": "Because...",
+          "guidance": "You can see who changed attendance and what the previous behaviour was.",
+          "minChars": 40
         }
       }
     ]
@@ -31151,28 +31128,26 @@
   {
     "schema": "lp.content.activity",
     "schemaVersion": "0.1.0",
-    "id": "week-10-lesson-2-retrieval",
+    "id": "week-10-lesson-1-ex-04",
     "version": "0.1.0",
     "metadata": {
-      "title": "Retrieval: who needs to know",
+      "title": "Local and remote",
       "status": "available",
-      "summary": "Retrieve who must be informed when a live service changes.",
+      "summary": "Say which copy the team can share.",
       "href": null,
       "difficulty": "standard",
-      "familyId": "week-10-lesson-2-retrieval",
-      "estimatedDurationMinutes": 8,
-      "activityType": "Retrieval",
+      "familyId": "week-10-lesson-1-ex-04",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
       "topics": [
-        "Maintenance"
+        "Repositories"
       ],
-      "detail": "Retrieve who must be informed when a live service changes."
+      "detail": "Say which copy the team can share."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
-        "w10-sdlc-value"
+        "w10-version-control"
       ],
       "assignment": "os-formative",
       "questions": [],
@@ -31183,16 +31158,558 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-2-retrieval-title",
+        "id": "week-10-lesson-1-ex-04-where",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "heading",
+        "type": "single-choice",
         "content": {
-          "text": "Who is affected",
-          "level": 2
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-04:where",
+          "sourceQuestionId": "where",
+          "sourceType": "single",
+          "prompt": "A developer commits on their laptop but never sends the commits to the shared repository. What is true?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The shared Oakfield repository now contains those commits for every teammate"
+            },
+            {
+              "id": "b",
+              "label": "The commits exist on that laptop only, until they are sent to the remote repository"
+            },
+            {
+              "id": "c",
+              "label": "A local commit deletes the remote repository"
+            },
+            {
+              "id": "d",
+              "label": "Git refuses to run on Windows, so the laptop has no history"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "A commit on the laptop is local. Teammates see it after it is pushed to the remote repository.",
+            "incorrect": "Local and remote are different copies."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-05",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Read git status",
+      "status": "available",
+      "summary": "The hub is not running Git. Read this output.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-05",
+      "estimatedDurationMinutes": 8,
+      "activityType": "Written response",
+      "topics": [
+        "Git commands"
+      ],
+      "detail": "The hub is not running Git. Read this output."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-05-status",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "title": "Supplied output",
+          "text": "Supplied output of git status, run in PowerShell on a staff laptop:\nOn branch main\nChanges not staged for commit:\n  modified: register.py\nno changes added to commit",
+          "tone": "info"
         }
       },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-05-read",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-05:read",
+          "sourceQuestionId": "read",
+          "prompt": "What does this status tell you, and what command would you run next in PowerShell to stage register.py?",
+          "placeholder": "It says: ... Next command: ...",
+          "guidance": "The file is modified and not staged. Next is git add register.py. Do not commit before you stage it.",
+          "minChars": 50
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-06",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Stage and commit on Windows",
+      "status": "available",
+      "summary": "Write the two commands in order.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-06",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Git commands"
+      ],
+      "detail": "Write the two commands in order."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-06-cmds",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-06:cmds",
+          "sourceQuestionId": "cmds",
+          "prompt": "Write the PowerShell commands to stage register.py and commit it with the message 'Refuse an empty register submit'.",
+          "placeholder": "1. ... 2. ...",
+          "guidance": "git add register.py then git commit -m \"Refuse an empty register submit\". These commands also work in Command Prompt.",
+          "minChars": 40
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-07",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Read the log",
+      "status": "available",
+      "summary": "Say what changed most recently.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-07",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Git log"
+      ],
+      "detail": "Say what changed most recently."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-07-log",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "title": "Supplied output",
+          "text": "Supplied output of git log --oneline -4:\na1c Refuse an empty register submit\nb20 Show 'Request received' after a saved register\nc17 Reserve a place only when one remains\nd04 Add the course choice screen",
+          "tone": "info"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-07-log",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-07:log",
+          "sourceQuestionId": "log",
+          "prompt": "Which change is the most recent, and which earlier change introduced the course choice screen?",
+          "placeholder": "Most recent: ... Course choice: ...",
+          "guidance": "Most recent is 'Refuse an empty register submit'. The course choice screen is the oldest of these four lines.",
+          "minChars": 40
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-08",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Which message",
+      "status": "available",
+      "summary": "Pick the message a teammate can use.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-08",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Commit messages"
+      ],
+      "detail": "Pick the message a teammate can use."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-08-msg",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-08:msg",
+          "sourceQuestionId": "msg",
+          "sourceType": "single",
+          "prompt": "Which commit message is the most useful?",
+          "options": [
+            {
+              "id": "a",
+              "label": "stuff"
+            },
+            {
+              "id": "b",
+              "label": "asdf fix"
+            },
+            {
+              "id": "c",
+              "label": "Refuse an empty register submit so a blank class is not stored"
+            },
+            {
+              "id": "d",
+              "label": "final final FINAL"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "The useful message says what changed and why. The others force a teammate to open the diff.",
+            "incorrect": "Say what and why."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-09",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Why a branch",
+      "status": "available",
+      "summary": "A branch is a line of work, not a copy of the college.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-09",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Branching"
+      ],
+      "detail": "A branch is a line of work, not a copy of the college."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-09-branch",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-09:branch",
+          "sourceQuestionId": "branch",
+          "prompt": "You will change the confirmation text while a teammate fixes empty submit on main. Why create a branch, and what command starts one called fix-confirmation?",
+          "placeholder": "Why: ... Command: ...",
+          "guidance": "The branch keeps the confirmation experiment off main until it is reviewed. Command: git switch -c fix-confirmation",
+          "minChars": 60
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-10",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "A merge",
+      "status": "available",
+      "summary": "Say what a merge does here.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-10",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Merging"
+      ],
+      "detail": "Say what a merge does here."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-10-merge",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-10:merge",
+          "sourceQuestionId": "merge",
+          "sourceType": "single",
+          "prompt": "fix-confirmation is reviewed and should become part of main. What is the merge for?",
+          "options": [
+            {
+              "id": "a",
+              "label": "To delete main and keep only the laptop copy"
+            },
+            {
+              "id": "b",
+              "label": "To bring the confirmation change into main while keeping the history of both lines"
+            },
+            {
+              "id": "c",
+              "label": "To email the class list to every learner"
+            },
+            {
+              "id": "d",
+              "label": "To skip the review because a merge means the code is correct"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "A merge joins the reviewed branch into main. It does not prove the code is right by itself.",
+            "incorrect": "Merge after the review, not instead of it."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-11",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "A printed conflict",
+      "status": "available",
+      "summary": "Both sides edited the same line. Choose what to keep and why.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-11",
+      "estimatedDurationMinutes": 10,
+      "activityType": "Written response",
+      "topics": [
+        "Merge conflicts"
+      ],
+      "detail": "Both sides edited the same line. Choose what to keep and why."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-11-conflict",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "title": "Supplied conflict",
+          "text": "Supplied merge conflict in confirm.py:\n<<<<<<< HEAD\nreturn \"Request received\"\n=======\nreturn \"Saved\"\n>>>>>>> fix-confirmation",
+          "tone": "info"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-11-keep",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-11:keep",
+          "sourceQuestionId": "keep",
+          "prompt": "The requirement is that the tutor can tell the register saved. Which line do you keep, what do you delete, and why?",
+          "placeholder": "Keep: ... Delete: ... Why: ...",
+          "guidance": "Keep 'Request received' if that is the sentence the trial required. Remove the conflict markers. 'Saved' alone failed the earlier trial if tutors could not tell.",
+          "minChars": 80
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-1-ex-12",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "A pull request note",
+      "status": "available",
+      "summary": "Write the review comment. This is text, not a live Git host.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-1-ex-12",
+      "estimatedDurationMinutes": 8,
+      "activityType": "Written response",
+      "topics": [
+        "Code review"
+      ],
+      "detail": "Write the review comment. This is text, not a live Git host."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-version-control"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-1-ex-12-review",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-1-ex-12:review",
+          "sourceQuestionId": "review",
+          "prompt": "Write a short pull request comment on the confirmation change. Say one thing that meets the requirement and one check you still want re-run.",
+          "placeholder": "Meets the requirement: ... Re-run: ...",
+          "guidance": "The clearer sentence meets the tutor test. Re-run the empty-submit test so the new sentence does not appear for a blank register.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-2-retrieval",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Who needs a notice",
+      "status": "available",
+      "summary": "A Monday screen change affects the evening class.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-2-retrieval",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Maintenance"
+      ],
+      "detail": "A Monday screen change affects the evening class."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-maintenance"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
@@ -31205,8 +31722,10 @@
           "formative": true,
           "questionId": "week-10-lesson-2-retrieval:who",
           "sourceQuestionId": "who",
-          "prompt": "If the register screens change on Monday, who needs training or a notice?",
-          "placeholder": "Who: ..."
+          "prompt": "If the register screens change on Monday, who needs training or a notice before they use it?",
+          "placeholder": "Who: ...",
+          "guidance": "Tutors taking classes, and anyone on the service desk who will take calls.",
+          "minChars": 40
         }
       }
     ]
@@ -31217,25 +31736,23 @@
     "id": "week-10-lesson-2-main",
     "version": "0.1.0",
     "metadata": {
-      "title": "Maintenance map",
+      "title": "The maintenance map",
       "status": "available",
-      "summary": "System support, user support, bug fixing, training and updates.",
+      "summary": "Separate system support, user support, bug fixing, training and updates.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-lesson-2-main",
-      "estimatedDurationMinutes": 30,
-      "activityType": "Guided learning",
+      "estimatedDurationMinutes": 14,
+      "activityType": "Written response",
       "topics": [
         "Maintenance"
       ],
-      "detail": "System support, user support, bug fixing, training and updates."
+      "detail": "Separate system support, user support, bug fixing, training and updates."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
-        "w10-sdlc-value"
+        "w10-maintenance"
       ],
       "assignment": "os-formative",
       "questions": [],
@@ -31252,7 +31769,7 @@
         "relationships": {},
         "type": "heading",
         "content": {
-          "text": "Keeping Oakfield running",
+          "text": "Five different jobs",
           "level": 2
         }
       },
@@ -31268,8 +31785,10 @@
           "formative": true,
           "questionId": "week-10-lesson-2-main:map",
           "sourceQuestionId": "map",
-          "prompt": "For Oakfield, outline system support, user support, bug fixing, training and updates.",
-          "placeholder": "System: ... Users: ... Bugs: ... Training: ... Updates: ..."
+          "prompt": "For Oakfield, write one line each for system support, user support, bug fixing, training and updates.",
+          "placeholder": "System: ... Users: ... Bugs: ... Training: ... Updates: ...",
+          "guidance": "System: the service stays up. Users: a tutor who is stuck. Bugs: the wrong learner marked absent. Training: how to read the new confirmation. Updates: a planned later change.",
+          "minChars": 120
         }
       },
       {
@@ -31284,20 +31803,10 @@
           "formative": true,
           "questionId": "week-10-lesson-2-main:comm",
           "sourceQuestionId": "comm",
-          "prompt": "Plan one communication step if a release fails.",
-          "placeholder": "Communication: ..."
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-2-main-teacher",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "teacher-note",
-        "content": {
-          "text": "SoL Week 10: maintenance checklist. Staff who need training; users who cannot update devices quickly."
+          "prompt": "If a release fails at 18:00, what is the one message to tutors? Do not repeat a Week 9 rollback procedure in full.",
+          "placeholder": "Message: ...",
+          "guidance": "Use the paper register for this class. We have returned to the previous version.",
+          "minChars": 40
         }
       }
     ]
@@ -31308,25 +31817,23 @@
     "id": "week-10-lesson-2-formative",
     "version": "0.1.0",
     "metadata": {
-      "title": "Progress check: support is planned",
+      "title": "Where tutors go at 18:00",
       "status": "available",
-      "summary": "Check that support is planned, not improvised.",
+      "summary": "Support has to be a real route.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-lesson-2-formative",
-      "estimatedDurationMinutes": 8,
-      "activityType": "Progress check",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
       "topics": [
         "Support"
       ],
-      "detail": "Check that support is planned, not improvised."
+      "detail": "Support has to be a real route."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
-        "w10-sdlc-value"
+        "w10-maintenance"
       ],
       "assignment": "os-formative",
       "questions": [],
@@ -31334,19 +31841,6 @@
       "prerequisites": []
     },
     "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-2-formative-title",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "heading",
-        "content": {
-          "text": "Planned support",
-          "level": 2
-        }
-      },
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
@@ -31359,8 +31853,10 @@
           "formative": true,
           "questionId": "week-10-lesson-2-formative:plan",
           "sourceQuestionId": "plan",
-          "prompt": "Where do tutors go if the register fails at 18:00, according to your outline?",
-          "placeholder": "They..."
+          "prompt": "If the register fails at 18:00, where does the tutor go first, according to your outline?",
+          "placeholder": "They ...",
+          "guidance": "Name a person or a desk, and the fallback. 'Someone will notice' is not a route.",
+          "minChars": 40
         }
       }
     ]
@@ -31368,28 +31864,26 @@
   {
     "schema": "lp.content.activity",
     "schemaVersion": "0.1.0",
-    "id": "week-10-lesson-3-retrieval",
+    "id": "week-10-lesson-2-ex-04",
     "version": "0.1.0",
     "metadata": {
-      "title": "Retrieval: stages so far",
+      "title": "What kind of work",
       "status": "available",
-      "summary": "Retrieve SDLC stages already taught.",
+      "summary": "Sort four real events.",
       "href": null,
       "difficulty": "standard",
-      "familyId": "week-10-lesson-3-retrieval",
-      "estimatedDurationMinutes": 8,
-      "activityType": "Retrieval",
+      "familyId": "week-10-lesson-2-ex-04",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Classification",
       "topics": [
-        "SDLC"
+        "Maintenance"
       ],
-      "detail": "Retrieve SDLC stages already taught."
+      "detail": "Sort four real events."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
-        "w10-sdlc-value"
+        "w10-maintenance"
       ],
       "assignment": "os-formative",
       "questions": [],
@@ -31400,16 +31894,377 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-3-retrieval-title",
+        "id": "week-10-lesson-2-ex-04-kind",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "heading",
+        "type": "classification",
         "content": {
-          "text": "Stages so far",
-          "level": 2
+          "formative": true,
+          "questionId": "week-10-lesson-2-ex-04:kind",
+          "sourceQuestionId": "kind",
+          "prompt": "Classify each Oakfield event.",
+          "categories": [
+            {
+              "id": "support",
+              "label": "User support"
+            },
+            {
+              "id": "bug",
+              "label": "Bug fix"
+            },
+            {
+              "id": "train",
+              "label": "Training"
+            },
+            {
+              "id": "update",
+              "label": "Update"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "A tutor cannot remember where the confirmation sentence appears",
+              "correctCategoryId": "support"
+            },
+            {
+              "id": "item-2",
+              "label": "The register stores the wrong learner as absent",
+              "correctCategoryId": "bug"
+            },
+            {
+              "id": "item-3",
+              "label": "Show tutors the new confirmation before Monday's class",
+              "correctCategoryId": "train"
+            },
+            {
+              "id": "item-4",
+              "label": "Ship the contrast fix for the grey button as a planned change",
+              "correctCategoryId": "update"
+            }
+          ],
+          "feedback": {
+            "correct": "Support helps a person now. A bug is a fault in the product. Training prepares people. An update is a planned release.",
+            "incorrect": "Do not call every event a bug."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-2-ex-05",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "A support reply",
+      "status": "available",
+      "summary": "Write to a tutor, not to another developer.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-2-ex-05",
+      "estimatedDurationMinutes": 8,
+      "activityType": "Written response",
+      "topics": [
+        "User support"
+      ],
+      "detail": "Write to a tutor, not to another developer."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-maintenance"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-2-ex-05-reply",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-2-ex-05:reply",
+          "sourceQuestionId": "reply",
+          "prompt": "A tutor messages: 'It says request received but I do not trust it.' Write a short reply in plain language.",
+          "placeholder": "Reply: ...",
+          "guidance": "Tell them that sentence means the register saved, and who to call if the class list looks wrong. Do not paste source code.",
+          "minChars": 60
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-2-ex-06",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "One training point",
+      "status": "available",
+      "summary": "The screen changed. What must staff practise?",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-2-ex-06",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Training"
+      ],
+      "detail": "The screen changed. What must staff practise?"
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-maintenance"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-2-ex-06-train",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-2-ex-06:train",
+          "sourceQuestionId": "train",
+          "prompt": "The confirmation sentence changed. What will you ask tutors to practise, and when, before they use it with a class?",
+          "placeholder": "Practise: ... When: ...",
+          "guidance": "Find the sentence 'Request received' on a sample class, before Monday evening.",
+          "minChars": 50
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-2-ex-07",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Which test after the fix",
+      "status": "available",
+      "summary": "Link the bug fix back to Week 9.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-2-ex-07",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Regression"
+      ],
+      "detail": "Link the bug fix back to Week 9."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-maintenance"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-2-ex-07-again",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-2-ex-07:again",
+          "sourceQuestionId": "again",
+          "sourceType": "single",
+          "prompt": "You fix the bug that marked the wrong learner absent. Which test do you repeat?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The attendance test that failed, and a nearby test that a correct learner is still stored"
+            },
+            {
+              "id": "b",
+              "label": "No test, because a fix is finished when the code compiles"
+            },
+            {
+              "id": "c",
+              "label": "Only a spelling test of the college name"
+            },
+            {
+              "id": "d",
+              "label": "A survey about the logo"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Repeat the failed attendance test and a check that a correct learner is still stored.",
+            "incorrect": "A compile is not the test the bug failed."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-2-ex-08",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Working on the same file",
+      "status": "available",
+      "summary": "Two people, one register.py.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-2-ex-08",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Collaboration"
+      ],
+      "detail": "Two people, one register.py."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-maintenance"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-2-ex-08-share",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-2-ex-08:share",
+          "sourceQuestionId": "share",
+          "prompt": "Two developers need register.py today. What should they do before either commits, so they do not overwrite each other?",
+          "placeholder": "They should ...",
+          "guidance": "Agree who owns the change, use a branch, and look at the remote history before they push.",
+          "minChars": 50
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-2-ex-09",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Review the diff",
+      "status": "available",
+      "summary": "A one-line change. Comment as a reviewer.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-2-ex-09",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Code review"
+      ],
+      "detail": "A one-line change. Comment as a reviewer."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-maintenance"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-2-ex-09-intro",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Diff: the empty-submit check was removed so the form 'feels faster'."
         }
       },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-2-ex-09-comment",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-2-ex-09:comment",
+          "sourceQuestionId": "comment",
+          "prompt": "Write the review comment. Say whether you would accept the change.",
+          "placeholder": "Comment: ... Accept: ...",
+          "guidance": "Do not accept it. Empty submit must still be refused. Speed is not a reason to store a blank class.",
+          "minChars": 50
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-3-retrieval",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Stages already practised",
+      "status": "available",
+      "summary": "List stages you have used with Oakfield.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-3-retrieval",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "SDLC"
+      ],
+      "detail": "List stages you have used with Oakfield."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-sdlc-value"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
@@ -31422,8 +32277,10 @@
           "formative": true,
           "questionId": "week-10-lesson-3-retrieval:stages",
           "sourceQuestionId": "stages",
-          "prompt": "List the SDLC stages you have already practised with Oakfield.",
-          "placeholder": "Research, ..."
+          "prompt": "List the lifecycle stages you have already practised with Oakfield, in the order you met them.",
+          "placeholder": "1. ...",
+          "guidance": "Research, requirements, design, prototype, test, release and maintenance are enough. Use your own words if they are accurate.",
+          "minChars": 60
         }
       }
     ]
@@ -31434,24 +32291,22 @@
     "id": "week-10-lesson-3-main",
     "version": "0.1.0",
     "metadata": {
-      "title": "Value explanation",
+      "title": "A manager can read this",
       "status": "available",
-      "summary": "Independent application: short explanation a manager could read.",
+      "summary": "Use one artefact from earlier weeks as evidence.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-lesson-3-main",
-      "estimatedDurationMinutes": 25,
-      "activityType": "Independent application",
+      "estimatedDurationMinutes": 12,
+      "activityType": "Written response",
       "topics": [
         "SDLC"
       ],
-      "detail": "Independent application: short explanation a manager could read."
+      "detail": "Use one artefact from earlier weeks as evidence."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
         "w10-sdlc-value"
       ],
       "assignment": "os-formative",
@@ -31469,7 +32324,7 @@
         "relationships": {},
         "type": "heading",
         "content": {
-          "text": "Value to the organisation",
+          "text": "Value, with evidence",
           "level": 2
         }
       },
@@ -31482,7 +32337,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Skipping stages on a public or essential service can harm the people with least power to choose an alternative."
+          "text": "Skipping a stage on a service people must use can harm the learners with the least choice."
         }
       },
       {
@@ -31497,8 +32352,10 @@
           "formative": true,
           "questionId": "week-10-lesson-3-main:value",
           "sourceQuestionId": "value",
-          "prompt": "Explain why following the SDLC adds value for Oakfield. Use the continuing project as the example.",
-          "placeholder": "The SDLC helps Oakfield because..."
+          "prompt": "Explain why following the lifecycle adds value for Oakfield. Name one artefact you have already produced.",
+          "placeholder": "The lifecycle helps because ... Artefact: ...",
+          "guidance": "Name something real, such as the Week 7 data design, the prototype question, or the test row for a blank id.",
+          "minChars": 90
         }
       },
       {
@@ -31513,20 +32370,10 @@
           "formative": true,
           "questionId": "week-10-lesson-3-main:skip",
           "sourceQuestionId": "skip",
-          "prompt": "What would likely go wrong if they skipped user analysis or testing?",
-          "placeholder": "If skipped..."
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-3-main-teacher",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "teacher-note",
-        "content": {
-          "text": "SoL Week 10 independent: organisational value and the role of the SDLC."
+          "prompt": "What fails if Oakfield skips user analysis or testing? Name the harm and the missing artefact.",
+          "placeholder": "If user analysis is skipped: ... If testing is skipped: ...",
+          "guidance": "User analysis: the service fits the sponsor and not the tutor. Testing: a full course or a blank register is stored.",
+          "minChars": 80
         }
       }
     ]
@@ -31537,24 +32384,22 @@
     "id": "week-10-lesson-3-formative",
     "version": "0.1.0",
     "metadata": {
-      "title": "Progress check: one organisational benefit",
+      "title": "One benefit",
       "status": "available",
-      "summary": "State one organisational benefit of following the SDLC.",
+      "summary": "One sentence a manager would accept.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-lesson-3-formative",
-      "estimatedDurationMinutes": 8,
-      "activityType": "Progress check",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
       "topics": [
         "SDLC"
       ],
-      "detail": "State one organisational benefit of following the SDLC."
+      "detail": "One sentence a manager would accept."
     },
     "relationships": {
       "learningOutcomes": [
         "lo1",
-        "w10-version-control",
-        "w10-maintenance",
         "w10-sdlc-value"
       ],
       "assignment": "os-formative",
@@ -31563,19 +32408,6 @@
       "prerequisites": []
     },
     "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-10-lesson-3-formative-title",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "heading",
-        "content": {
-          "text": "Benefit",
-          "level": 2
-        }
-      },
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
@@ -31588,8 +32420,343 @@
           "formative": true,
           "questionId": "week-10-lesson-3-formative:b",
           "sourceQuestionId": "b",
-          "prompt": "One organisational benefit, in a sentence a manager would accept.",
-          "placeholder": "Benefit: ..."
+          "prompt": "State one organisational benefit of following the lifecycle, in a sentence a manager would accept.",
+          "placeholder": "Benefit: ...",
+          "guidance": "Tie it to a class that can trust the register, not to a tool brand.",
+          "minChars": 40
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-3-ex-04",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Which stage would have caught it",
+      "status": "available",
+      "summary": "A failure has a stage that should have seen it.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-3-ex-04",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "SDLC"
+      ],
+      "detail": "A failure has a stage that should have seen it."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-sdlc-value"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-3-ex-04-catch",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-3-ex-04:catch",
+          "sourceQuestionId": "catch",
+          "sourceType": "single",
+          "prompt": "The live register stores a blank class. Which earlier stage, done properly, would most directly have caught that?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Testing the empty submit, with the expected result that it is refused"
+            },
+            {
+              "id": "b",
+              "label": "Choosing a project logo"
+            },
+            {
+              "id": "c",
+              "label": "Printing the staff handbook cover"
+            },
+            {
+              "id": "d",
+              "label": "Renaming the repository"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "The empty-submit test is the check for a blank class. A logo does not catch it.",
+            "incorrect": "Point at the stage that produces the relevant evidence."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-3-ex-05",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Outputs, not slogans",
+      "status": "available",
+      "summary": "Match a stage to the thing it leaves behind.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-3-ex-05",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Classification",
+      "topics": [
+        "SDLC"
+      ],
+      "detail": "Match a stage to the thing it leaves behind."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-sdlc-value"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-3-ex-05-out",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-3-ex-05:out",
+          "sourceQuestionId": "out",
+          "prompt": "Classify each output.",
+          "categories": [
+            {
+              "id": "req",
+              "label": "Requirements"
+            },
+            {
+              "id": "test",
+              "label": "Testing"
+            },
+            {
+              "id": "rel",
+              "label": "Release"
+            },
+            {
+              "id": "maint",
+              "label": "Maintenance"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "The acceptance criterion for a saved register",
+              "correctCategoryId": "req"
+            },
+            {
+              "id": "item-2",
+              "label": "The test row whose expected result is a refused empty submit",
+              "correctCategoryId": "test"
+            },
+            {
+              "id": "item-3",
+              "label": "The note of what changed for Monday's tutors",
+              "correctCategoryId": "rel"
+            },
+            {
+              "id": "item-4",
+              "label": "The route a tutor uses when the register fails at 18:00",
+              "correctCategoryId": "maint"
+            }
+          ],
+          "feedback": {
+            "correct": "Each stage leaves evidence. The criterion is requirements. The row is testing. The Monday note is release. The 18:00 route is maintenance.",
+            "incorrect": "Do not file every output under maintenance."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-3-ex-06",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "History inside the next increment",
+      "status": "available",
+      "summary": "Version control serves the next small change. This is not a methodology choice.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-3-ex-06",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Version control"
+      ],
+      "detail": "Version control serves the next small change. This is not a methodology choice."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-sdlc-value"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-3-ex-06-next",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-3-ex-06:next",
+          "sourceQuestionId": "next",
+          "prompt": "The next increment only changes the confirmation sentence. What should the history show after that increment, and what is out of scope?",
+          "placeholder": "History should show: ... Out of scope: ...",
+          "guidance": "A commit for the confirmation sentence and the retest. A new methodology, payments, or a new product are out of scope.",
+          "minChars": 60
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-3-ex-07",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Skipped testing",
+      "status": "available",
+      "summary": "Use the Oakfield artefact.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-3-ex-07",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Testing"
+      ],
+      "detail": "Use the Oakfield artefact."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-sdlc-value"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-3-ex-07-harm",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-3-ex-07:harm",
+          "sourceQuestionId": "harm",
+          "prompt": "Oakfield skips the empty-submit test and goes live. What is the likely harm on Thursday evening?",
+          "placeholder": "Harm: ...",
+          "guidance": "A blank register can be stored and the class has no trustworthy record.",
+          "minChars": 40
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-lesson-3-ex-08",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Value without a method brand",
+      "status": "available",
+      "summary": "The benefit does not depend on naming a methodology.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-10-lesson-3-ex-08",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "SDLC"
+      ],
+      "detail": "The benefit does not depend on naming a methodology."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w10-sdlc-value"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-lesson-3-ex-08-value",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-lesson-3-ex-08:value",
+          "sourceQuestionId": "value",
+          "sourceType": "single",
+          "prompt": "Which statement best explains the value of the lifecycle to Oakfield?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The lifecycle is valuable only if the team picks a branded method this week"
+            },
+            {
+              "id": "b",
+              "label": "The lifecycle leaves checks and records so a class is not the first place a fault is found"
+            },
+            {
+              "id": "c",
+              "label": "The lifecycle means documentation can be skipped if the code runs"
+            },
+            {
+              "id": "d",
+              "label": "The lifecycle replaces the need to talk to tutors"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "The value is the checks and records. Choosing a branded method is later work, in Weeks 13 and 14.",
+            "incorrect": "Do not skip tutors or the records."
+          }
         }
       }
     ]
@@ -31602,17 +32769,17 @@
     "metadata": {
       "title": "Homework: the last update you noticed",
       "status": "available",
-      "summary": "Describe the last update you noticed on a familiar service and who had to be informed or trained.",
+      "summary": "Describe one real update, the user-facing change, and who needed to know.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-10-homework-last-update",
-      "estimatedDurationMinutes": 15,
+      "estimatedDurationMinutes": 20,
       "activityType": "Independent study",
       "topics": [
         "Updates",
         "Training"
       ],
-      "detail": "Describe the last update you noticed on a familiar service and who had to be informed or trained."
+      "detail": "Describe one real update, the user-facing change, and who needed to know."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31652,8 +32819,28 @@
           "formative": true,
           "questionId": "week-10-homework-last-update:update",
           "sourceQuestionId": "update",
-          "prompt": "What updated, what changed for users, and who needed to know?",
-          "placeholder": "Service: ... Change: ... Who: ..."
+          "prompt": "Name a service you use, what the last update changed for you, and who else needed to know.",
+          "placeholder": "Service: ... Change: ... Who: ...",
+          "guidance": "One real update. Say what a person had to do differently.",
+          "minChars": 70
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-10-homework-last-update-oak",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-10-homework-last-update:oak",
+          "sourceQuestionId": "oak",
+          "prompt": "What notice would Oakfield tutors need if the register changed in that way?",
+          "placeholder": "Notice: ...",
+          "guidance": "Name the audience and the action. A minimum of a few clear sentences.",
+          "minChars": 40
         }
       }
     ]

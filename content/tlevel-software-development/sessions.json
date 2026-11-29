@@ -1014,7 +1014,7 @@
     "metadata": {
       "title": "Lesson 1: Version control as a professional story",
       "kind": "session",
-      "summary": "A change, a commit message, why history matters, and a live bug.",
+      "summary": "Read supplied Git output, write a commit message, and resolve a printed conflict. The hub does not run Git.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -1024,7 +1024,16 @@
       "activities": [
         "week-10-lesson-1-retrieval",
         "week-10-lesson-1-main",
-        "week-10-lesson-1-formative"
+        "week-10-lesson-1-formative",
+        "week-10-lesson-1-ex-04",
+        "week-10-lesson-1-ex-05",
+        "week-10-lesson-1-ex-06",
+        "week-10-lesson-1-ex-07",
+        "week-10-lesson-1-ex-08",
+        "week-10-lesson-1-ex-09",
+        "week-10-lesson-1-ex-10",
+        "week-10-lesson-1-ex-11",
+        "week-10-lesson-1-ex-12"
       ]
     }
   },
@@ -1036,7 +1045,7 @@
     "metadata": {
       "title": "Lesson 2: Maintenance, support, training, updates",
       "kind": "session",
-      "summary": "Map maintenance activities onto the client scenario.",
+      "summary": "Map support, fixes, training and updates onto Oakfield, including the message if a release fails.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -1046,7 +1055,13 @@
       "activities": [
         "week-10-lesson-2-retrieval",
         "week-10-lesson-2-main",
-        "week-10-lesson-2-formative"
+        "week-10-lesson-2-formative",
+        "week-10-lesson-2-ex-04",
+        "week-10-lesson-2-ex-05",
+        "week-10-lesson-2-ex-06",
+        "week-10-lesson-2-ex-07",
+        "week-10-lesson-2-ex-08",
+        "week-10-lesson-2-ex-09"
       ]
     }
   },
@@ -1058,7 +1073,7 @@
     "metadata": {
       "title": "Lesson 3: Why the SDLC adds organisational value",
       "kind": "session",
-      "summary": "Explain SDLC value using the continuing project.",
+      "summary": "Explain the value to Oakfield using work the group has already done. Do not choose a methodology.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -1068,7 +1083,12 @@
       "activities": [
         "week-10-lesson-3-retrieval",
         "week-10-lesson-3-main",
-        "week-10-lesson-3-formative"
+        "week-10-lesson-3-formative",
+        "week-10-lesson-3-ex-04",
+        "week-10-lesson-3-ex-05",
+        "week-10-lesson-3-ex-06",
+        "week-10-lesson-3-ex-07",
+        "week-10-lesson-3-ex-08"
       ]
     }
   },
@@ -1080,7 +1100,7 @@
     "metadata": {
       "title": "Homework: the last update you noticed",
       "kind": "homework",
-      "summary": "Describe the last update you noticed on a familiar service and who had to be informed or trained.",
+      "summary": "Describe one real update, the user-facing change, and who needed to know.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
