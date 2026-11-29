@@ -20,12 +20,24 @@ from week7_curriculum import WEEK_7
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "tlevel-software-development"
 SCHEMA = "0.1.0"
-PACKAGE_VERSION = "0.4.31"
+# Authoring form of the live package 0.4.47 (5 November 2026).
+# 0.4.32 to 0.4.46 changed visibility only. 0.4.47 published the Week 7
+# activities. Answers and teacher notes stay in this authoring copy.
+# Do not treat a higher number as a new publication.
+PACKAGE_VERSION = "0.4.47"
 
-# Teaching weeks marked available in the bundled package.
-# Extend this set when a new week is posted for learners; Admin visibility
-# publishes remain the live override path.
-POSTED_TEACHING_WEEKS = frozenset({1, 2, 5})
+# Weeks available to learners in live package 0.4.47.
+# Admin can still override visibility without a git commit.
+POSTED_TEACHING_WEEKS = frozenset({1, 2, 3, 4, 5, 6, 7})
+
+# Sessions that stay planned inside an available week (live 0.4.47).
+HELD_SESSION_IDS = frozenset({
+    "week-1-lesson-3",
+    "week-1-homework",
+    "week-5-lesson-3",
+    "week-5-homework",
+    "week-6-lesson-3",
+})
 CLIENT = "Oakfield Adult Skills Hub"
 OAKFIELD_SCENARIO = {
     "title": "Oakfield Adult Skills Hub: Client Scenario",
@@ -218,12 +230,14 @@ def match(
 
 
 def session_release_status(week_n: int, lesson_index: int | None = None, homework: bool = False) -> str:
-    """Week 1 releases Lesson 1 only. Later weeks keep all sessions available once the week is posted."""
-    if week_n != 1:
-        return "available"
+    """Match live 0.4.47. Held sessions stay planned. Other sessions stay available."""
     if homework:
+        ident = f"week-{week_n}-homework"
+    else:
+        ident = f"week-{week_n}-lesson-{lesson_index}"
+    if ident in HELD_SESSION_IDS:
         return "planned"
-    return "available" if lesson_index == 1 else "planned"
+    return "available"
 
 
 def activity(

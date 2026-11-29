@@ -38,7 +38,7 @@ test("week catalogue activities keep interactive blocks in the bundled package",
 test("the converted T Level package keeps Foundations identity and activity ids", () => {
   assert.equal(pkg.hub.id, "tlevel-software-development");
   assert.equal(pkg.curriculum.metadata.course, "t-level-digital-software-development");
-  assert.equal(pkg.version, "0.4.31");
+  assert.equal(pkg.version, "0.4.47");
   const foundationIds = pkg.activities
     .filter((item) => String(item.id).startsWith("foundations-"))
     .map((item) => item.id);
@@ -69,7 +69,7 @@ test("Week 1 follows the SoL teaching sequence", () => {
   });
   assert.deepEqual(lessonKinds, ["session", "session", "session", "homework"]);
   assert.equal(pkg.sessions.find((item) => item.id === "week-1-lesson-1").metadata.status, "available");
-  assert.equal(pkg.sessions.find((item) => item.id === "week-1-lesson-2").metadata.status, "planned");
+  assert.equal(pkg.sessions.find((item) => item.id === "week-1-lesson-2").metadata.status, "available");
   assert.equal(pkg.sessions.find((item) => item.id === "week-1-lesson-3").metadata.status, "planned");
   assert.equal(pkg.sessions.find((item) => item.id === "week-1-homework").metadata.status, "planned");
   assert.equal(week.metadata.clientScenario.title, "Oakfield Adult Skills Hub: Client Scenario");
@@ -150,13 +150,17 @@ test("Week 5 expanded exercises stay available with unique exercise ids", () => 
   }
   const homework = pkg.sessions.find((item) => item.id === "week-5-homework");
   assert.deepEqual(homework.relationships.activities, ["week-5-homework-overruns"]);
+  assert.equal(pkg.sessions.find((item) => item.id === "week-5-lesson-1").metadata.status, "available");
+  assert.equal(pkg.sessions.find((item) => item.id === "week-5-lesson-2").metadata.status, "available");
+  assert.equal(pkg.sessions.find((item) => item.id === "week-5-lesson-3").metadata.status, "planned");
+  assert.equal(homework.metadata.status, "planned");
   total += homework.relationships.activities.length;
   assert.equal(total, 28);
 });
 
-test("Week 7 expanded exercises stay planned with 18 activities per lesson", () => {
+test("Week 7 expanded exercises stay available with 18 activities per lesson", () => {
   const week = pkg.weeks.find((item) => item.id === "week-7");
-  assert.equal(week.metadata.status, "planned");
+  assert.equal(week.metadata.status, "available");
   assert.equal(week.metadata.title, "Process Diagrams, ERDs, Interface, Algorithms and Data Design");
   let total = 0;
   for (let lesson = 1; lesson <= 3; lesson += 1) {
@@ -174,11 +178,19 @@ test("Week 7 expanded exercises stay planned with 18 activities per lesson", () 
   }
   const homework = pkg.sessions.find((item) => item.id === "week-7-homework");
   assert.deepEqual(homework.relationships.activities, ["week-7-homework-critique"]);
+  for (const id of ["week-7-lesson-1", "week-7-lesson-2", "week-7-lesson-3", "week-7-homework"]) {
+    assert.equal(pkg.sessions.find((item) => item.id === id).metadata.status, "available", id);
+  }
+  const exercise = pkg.activities.find((item) => item.id === "week-7-lesson-1-ex-16");
+  const blockIds = exercise.blocks.map((block) => block.id);
+  assert.ok(blockIds.includes("week-7-lesson-1-ex-16-brief"));
+  assert.ok(blockIds.includes("week-7-lesson-1-ex-16-plan"));
+  assert.equal(new Set(blockIds).size, blockIds.length);
   total += homework.relationships.activities.length;
   assert.equal(total, 55);
 });
 
-test("bundled week status posts Weeks 1, 2 and 5 as available", () => {
+test("bundled week status posts Weeks 1 to 7 as available", () => {
   const statuses = pkg.weeks.map((week) => [week.id, week.metadata.status, week.metadata.teachingWeek]);
   assert.equal(pkg.weeks[0].metadata.status, "available");
   assert.equal(pkg.weeks[0].id, "week-1");
@@ -187,7 +199,7 @@ test("bundled week status posts Weeks 1, 2 and 5 as available", () => {
   assert.equal(pkg.weeks.find((item) => item.id === "week-5").metadata.status, "available");
   for (const week of pkg.weeks) {
     const n = week.metadata.teachingWeek;
-    const expected = [1, 2, 5].includes(n) ? "available" : "planned";
+    const expected = n <= 7 ? "available" : "planned";
     assert.equal(week.metadata.status, expected, week.id + " status");
   }
   assert.equal(statuses.length, 22);
@@ -195,8 +207,27 @@ test("bundled week status posts Weeks 1, 2 and 5 as available", () => {
 
 test("generator marks posted teaching weeks available via POSTED_TEACHING_WEEKS", () => {
   const source = read("scripts/generate-os-curriculum.py");
-  assert.match(source, /POSTED_TEACHING_WEEKS\s*=\s*frozenset\(\{1,\s*2,\s*5\}\)/);
+  assert.match(source, /POSTED_TEACHING_WEEKS\s*=\s*frozenset\(\{1,\s*2,\s*3,\s*4,\s*5,\s*6,\s*7\}\)/);
+  assert.match(source, /HELD_SESSION_IDS/);
   assert.match(source, /available" if n in POSTED_TEACHING_WEEKS else "planned"/);
+});
+
+test("live 0.4.47 session holds stay planned and Weeks 8 to 11 stay planned", () => {
+  for (const id of [
+    "week-1-lesson-3",
+    "week-1-homework",
+    "week-5-lesson-3",
+    "week-5-homework",
+    "week-6-lesson-3"
+  ]) {
+    assert.equal(pkg.sessions.find((item) => item.id === id).metadata.status, "planned", id);
+  }
+  assert.equal(pkg.sessions.find((item) => item.id === "week-6-lesson-1").metadata.status, "available");
+  assert.equal(pkg.sessions.find((item) => item.id === "week-6-lesson-2").metadata.status, "available");
+  assert.equal(pkg.sessions.find((item) => item.id === "week-6-homework").metadata.status, "available");
+  for (let week = 8; week <= 11; week += 1) {
+    assert.equal(pkg.weeks.find((item) => item.id === `week-${week}`).metadata.status, "planned", `week-${week}`);
+  }
 });
 
 test("the 22-week SoL covers Areas 1 to 3 through revision", () => {

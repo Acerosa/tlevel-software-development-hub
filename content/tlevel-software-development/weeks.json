@@ -135,7 +135,7 @@
     "metadata": {
       "teachingWeek": 3,
       "title": "Business Requirements, Scope and Decomposition",
-      "status": "planned",
+      "status": "available",
       "phase": "analyse-problem",
       "professionalPractice": "LO1 / 1.1 — identify business requirements and scope; assess measurable value; apply decomposition, pattern recognition and abstraction",
       "route": "weeks/week-3/",
@@ -168,7 +168,7 @@
     "metadata": {
       "teachingWeek": 4,
       "title": "Functional Requirements, Non-functional Requirements and Acceptance",
-      "status": "planned",
+      "status": "available",
       "phase": "analyse-problem",
       "professionalPractice": "LO1 / 1.1 — define functional and non-functional requirements, KPIs, constraints and user acceptance criteria",
       "route": "weeks/week-4/",
@@ -234,7 +234,7 @@
     "metadata": {
       "teachingWeek": 6,
       "title": "Project Risk and User Analysis",
-      "status": "planned",
+      "status": "available",
       "phase": "analyse-problem",
       "professionalPractice": "LO1 / 1.1 and LO2 / 2.1 — identify project risks and mitigation; analyse users with stories, activity diagrams, mind maps and road maps",
       "route": "weeks/week-6/",
@@ -268,7 +268,7 @@
     "metadata": {
       "teachingWeek": 7,
       "title": "Process Diagrams, ERDs, Interface, Algorithms and Data Design",
-      "status": "planned",
+      "status": "available",
       "phase": "analyse-problem",
       "professionalPractice": "LO1 / 1.1 — model processes and data; create interface designs and plan algorithms; create data-requirement designs",
       "route": "weeks/week-7/",

@@ -29,7 +29,7 @@ function week1ActivityItemCount(activityId: string): number {
 
 function plannedWeek1ActivityCount(): number {
   return (content.sessions || [])
-    .filter((session) => session.id !== "week-1-lesson-1" && String(session.id).startsWith("week-1-"))
+    .filter((session) => String(session.id).startsWith("week-1-") && session.metadata?.status !== "available")
     .reduce((sum, session) => sum + (session.relationships?.activities || []).length, 0);
 }
 
@@ -157,7 +157,7 @@ describe("T Level presentation", () => {
     expect(screen.getByRole("link", { name: "Open Week 1" }).getAttribute("href")).toBe("./week-1/");
     expect(screen.getByRole("link", { name: "Open Week 2" }).getAttribute("href")).toBe("./week-2/");
     expect(screen.queryByRole("link", { name: "Open Week 22" })).toBeNull();
-    expect(screen.getByText("Coming soon · week commencing 14 September 2026")).toBeTruthy();
+    expect(screen.getByText("Coming soon · week commencing 2 November 2026")).toBeTruthy();
     expect(screen.getAllByText(/Coming soon/).length).toBeGreaterThan(1);
     expect(screen.getByRole("link", { name: "Open Foundations" }).getAttribute("href")).toBe("./foundations/");
     expect(screen.queryByRole("link", { name: /Task 1/i })).toBeNull();
@@ -177,12 +177,12 @@ describe("T Level presentation", () => {
 
   it("updates home after an async loadLatest package lands in React state", async () => {
     render(
-      <DeferredCurriculum live={withWeekStatus(content, { "week-3": "available" })}>
+      <DeferredCurriculum live={withWeekStatus(content, { "week-8": "available" })}>
         {(pkg) => <HomePage root="." pkg={pkg} />}
       </DeferredCurriculum>
     );
-    expect(screen.queryByRole("link", { name: "Open Week 3" })).toBeNull();
-    expect(await screen.findByRole("link", { name: "Open Week 3" })).toBeTruthy();
+    expect(screen.queryByRole("link", { name: "Open Week 8" })).toBeNull();
+    expect(await screen.findByRole("link", { name: "Open Week 8" })).toBeTruthy();
   });
 
   it("keeps bundled home weeks when a thin live package only overlays status", () => {
@@ -215,8 +215,9 @@ describe("T Level presentation", () => {
     const nav = screen.getByRole("navigation", { name: "Course sections" });
     expect(within(nav).getByRole("link", { name: /^Week 1(?!\d)/ })).toBeTruthy();
     expect(within(nav).getByRole("link", { name: /^Week 2(?!\d)/ })).toBeTruthy();
-    expect(within(nav).queryByRole("link", { name: /^Week 3(?!\d)/ })).toBeNull();
-    expect(within(nav).getByText(/^Week 3$/)).toBeTruthy();
+    expect(within(nav).getByRole("link", { name: /^Week 3(?!\d)/ })).toBeTruthy();
+    expect(within(nav).queryByRole("link", { name: /^Week 8(?!\d)/ })).toBeNull();
+    expect(within(nav).getByText(/^Week 8$/)).toBeTruthy();
     expect(within(nav).getAllByText("Coming soon").length).toBeGreaterThan(0);
   });
 
@@ -232,13 +233,13 @@ describe("T Level presentation", () => {
 
   it("updates the sidebar after an async loadLatest package lands in React state", async () => {
     render(
-      <DeferredCurriculum live={withWeekStatus(content, { "week-3": "available" })}>
+      <DeferredCurriculum live={withWeekStatus(content, { "week-8": "available" })}>
         {(pkg) => <CourseSidebar currentPage="home" root=".." pkg={pkg} />}
       </DeferredCurriculum>
     );
     const nav = () => screen.getByRole("navigation", { name: "Course sections" });
-    expect(within(nav()).queryByRole("link", { name: /^Week 3(?!\d)/ })).toBeNull();
-    expect(await screen.findByRole("link", { name: /^Week 3(?!\d)/ })).toBeTruthy();
+    expect(within(nav()).queryByRole("link", { name: /^Week 8(?!\d)/ })).toBeNull();
+    expect(await screen.findByRole("link", { name: /^Week 8(?!\d)/ })).toBeTruthy();
   });
 
   it("builds nested breadcrumbs for Foundations activities", () => {
@@ -360,16 +361,16 @@ describe("T Level presentation", () => {
   it("does not mount planned Week 1 sessions", () => {
     const { container } = render(<WeekPage weekId="week-1" root=".." pkg={content} />);
     expect(container.querySelector("[data-lp-activity='week-1-lesson-1-ex-01']")).toBeTruthy();
-    expect(container.querySelector("[data-lp-activity='week-1-lesson-2-ex-01']")).toBeNull();
+    expect(container.querySelector("[data-lp-activity='week-1-lesson-2-ex-01']")).toBeTruthy();
     expect(container.querySelector("[data-lp-activity='week-1-lesson-3-ex-01']")).toBeNull();
     expect(container.querySelector("[data-lp-activity='week-1-homework-product']")).toBeNull();
-    expect(screen.getAllByText("Not released yet").length).toBe(3);
+    expect(screen.getAllByText("Not released yet").length).toBe(2);
   });
 
   it("blocks a direct week URL when the package status is not available", () => {
-    const { container } = render(<WeekPage weekId="week-3" root=".." pkg={content} />);
+    const { container } = render(<WeekPage weekId="week-8" root=".." pkg={content} />);
     expect(screen.getByRole("heading", { name: "Coming soon" })).toBeTruthy();
-    expect(screen.getByText(/planned to commence 14 September 2026/i)).toBeTruthy();
+    expect(screen.getByText(/planned to commence 2 November 2026/i)).toBeTruthy();
     expect(screen.getByRole("link", { name: "Back to course home" })).toBeTruthy();
     expect(container.querySelector("[data-lp-activity]")).toBeNull();
     expect(container.querySelector("[data-lp-week-locked]")).toBeTruthy();
@@ -399,16 +400,16 @@ describe("T Level presentation", () => {
     expect(container.querySelector("[data-lp-week-locked]")).toBeNull();
   });
 
-  it("keeps Week 3 locked when a live package with catalogue blocks still marks it planned", () => {
-    const { container } = render(<WeekPage weekId="week-3" root=".." pkg={content} />);
+  it("keeps Week 8 locked while the bundled package marks it planned", () => {
+    const { container } = render(<WeekPage weekId="week-8" root=".." pkg={content} />);
     expect(screen.getByRole("heading", { name: "Coming soon" })).toBeTruthy();
     expect(container.querySelector("[data-lp-activity]")).toBeNull();
   });
 
   it("updates a week page after an async loadLatest package marks it available", async () => {
-    const { rerender } = render(<WeekPage weekId="week-3" root=".." pkg={null} />);
+    const { rerender } = render(<WeekPage weekId="week-8" root=".." pkg={null} />);
     expect(screen.getByRole("heading", { name: "Coming soon" })).toBeTruthy();
-    rerender(<WeekPage weekId="week-3" root=".." pkg={withWeekStatus(content, { "week-3": "available" })} />);
+    rerender(<WeekPage weekId="week-8" root=".." pkg={withWeekStatus(content, { "week-8": "available" })} />);
     expect(await screen.findByRole("heading", { name: /Lesson 1:/i })).toBeTruthy();
   });
 
@@ -439,16 +440,20 @@ describe("T Level presentation", () => {
     const dragItems = week1ActivityItemCount(dragId);
     const panel = screen.getByRole("complementary", { name: /Practice progress/ });
 
-    expect(expected).toBe(lesson1Count);
-    expect(expected).toBe(container.querySelectorAll("[data-lp-activity^='week-1-lesson-1-']").length);
+    const lesson2 = content.sessions?.find((session) => session.id === "week-1-lesson-2");
+    const lesson2Count = (lesson2?.relationships?.activities || []).length;
+    expect(expected).toBe(lesson1Count + lesson2Count);
+    expect(container.querySelectorAll("[data-lp-activity^='week-1-lesson-1-']").length).toBe(lesson1Count);
+    expect(container.querySelectorAll("[data-lp-activity^='week-1-']").length).toBe(expected);
     expect(classifyItems).toBeGreaterThan(1);
     expect(dragItems).toBeGreaterThan(1);
     expect(container.querySelector(`[data-lp-activity="${writtenId}"] [data-lp-block='short-response']`)).toBeTruthy();
     expect(within(panel).getByText(`Practice progress: 0 / ${expected} activities completed`)).toBeTruthy();
     expect(within(panel).queryByText(/of \d+ correct/)).toBeNull();
-    expect(within(panel).queryByText(new RegExp(`0 / ${classifyItems}`))).toBeNull();
+    // The count must be the whole number. "0 / 5" would otherwise match "0 / 56".
+    expect(within(panel).queryByText(new RegExp(`0 / ${classifyItems}(?!\\d)`))).toBeNull();
     expect(within(panel).queryByText(new RegExp(`0 / ${expected + plannedWeek1ActivityCount()}`))).toBeNull();
-    expect(screen.getAllByText("Not released yet").length).toBe(3);
+    expect(screen.getAllByText("Not released yet").length).toBe(2);
   });
 
   it("increments activity progress by 1 after completing one Lesson 1 exercise", async () => {
