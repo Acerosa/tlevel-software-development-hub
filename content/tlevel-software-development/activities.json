@@ -29931,16 +29931,16 @@
     "metadata": {
       "title": "User test or automated",
       "status": "available",
-      "summary": "Match the question to the method.",
+      "summary": "Sort each question to the better method.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-10",
       "estimatedDurationMinutes": 6,
-      "activityType": "Matching",
+      "activityType": "Classification",
       "topics": [
         "Test methods"
       ],
-      "detail": "Match the question to the method."
+      "detail": "Sort each question to the better method."
     },
     "relationships": {
       "learningOutcomes": [
@@ -29960,27 +29960,13 @@
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "drag-drop",
+        "type": "classification",
         "content": {
           "formative": true,
           "questionId": "week-9-lesson-2-ex-10:method",
           "sourceQuestionId": "method",
-          "prompt": "Match each question to the better method.",
-          "items": [
-            {
-              "id": "q1",
-              "label": "Is an empty register refused on every build?"
-            },
-            {
-              "id": "q2",
-              "label": "Can a tutor tell the register saved?"
-            },
-            {
-              "id": "q3",
-              "label": "Does places_left 0 stay 0 inside reserve_place?"
-            }
-          ],
-          "targets": [
+          "prompt": "Which method fits each question?",
+          "categories": [
             {
               "id": "auto",
               "label": "Automate"
@@ -29990,11 +29976,23 @@
               "label": "User test"
             }
           ],
-          "correct": {
-            "q1": "auto",
-            "q2": "user",
-            "q3": "auto"
-          },
+          "items": [
+            {
+              "id": "q1",
+              "label": "Is an empty register refused on every build?",
+              "correctCategoryId": "auto"
+            },
+            {
+              "id": "q2",
+              "label": "Can a tutor tell the register saved?",
+              "correctCategoryId": "user"
+            },
+            {
+              "id": "q3",
+              "label": "Does places_left stay 0 inside reserve_place?",
+              "correctCategoryId": "auto"
+            }
+          ],
           "feedback": {
             "correct": "Stable rules can be automated. Whether a person understands the screen needs that person.",
             "incorrect": "Do not send every question to a user test."
