@@ -28,11 +28,11 @@ SCHEMA = "0.1.0"
 # activities (5 November 2026). 0.4.48 is the Weeks 8 to 11 content
 # publication. Do not reuse 0.4.48 for a visibility-only bump.
 # Answers and teacher notes stay in this authoring copy.
-PACKAGE_VERSION = "0.4.48"
+PACKAGE_VERSION = "0.4.50"
 
 # Weeks available to learners in live package 0.4.47.
 # Admin can still override visibility without a git commit.
-POSTED_TEACHING_WEEKS = frozenset({1, 2, 3, 4, 5, 6, 7})
+POSTED_TEACHING_WEEKS = frozenset({1, 2, 3, 4, 5, 6, 7, 8})
 
 # Sessions that stay planned inside an available week (live 0.4.47).
 HELD_SESSION_IDS = frozenset({

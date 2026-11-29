@@ -2,7 +2,7 @@
   "schema": "lp.content.package",
   "schemaVersion": "0.1.0",
   "id": "tlevel-software-development-content",
-  "version": "0.4.48",
+  "version": "0.4.50",
   "hub": {
     "schema": "lp.content.hub",
     "schemaVersion": "0.1.0",
@@ -990,7 +990,7 @@
         "title": "Emerging Technologies, Solutions and Knowledge Gaps",
         "status": "available",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 — research emerging technologies; evaluate existing and potential solutions; identify regulations and personal knowledge gaps",
+        "professionalPractice": "LO1 / 1.1 \u2014 research emerging technologies; evaluate existing and potential solutions; identify regulations and personal knowledge gaps",
         "route": "weeks/week-2/",
         "weekCommencing": "2026-09-07",
         "releaseDate": null,
@@ -1023,7 +1023,7 @@
         "title": "Business Requirements, Scope and Decomposition",
         "status": "available",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 — identify business requirements and scope; assess measurable value; apply decomposition, pattern recognition and abstraction",
+        "professionalPractice": "LO1 / 1.1 \u2014 identify business requirements and scope; assess measurable value; apply decomposition, pattern recognition and abstraction",
         "route": "weeks/week-3/",
         "weekCommencing": "2026-09-14",
         "releaseDate": null,
@@ -1056,7 +1056,7 @@
         "title": "Functional Requirements, Non-functional Requirements and Acceptance",
         "status": "available",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 — define functional and non-functional requirements, KPIs, constraints and user acceptance criteria",
+        "professionalPractice": "LO1 / 1.1 \u2014 define functional and non-functional requirements, KPIs, constraints and user acceptance criteria",
         "route": "weeks/week-4/",
         "weekCommencing": "2026-09-21",
         "releaseDate": null,
@@ -1122,7 +1122,7 @@
         "title": "Project Risk and User Analysis",
         "status": "available",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 and LO2 / 2.1 — identify project risks and mitigation; analyse users with stories, activity diagrams, mind maps and road maps",
+        "professionalPractice": "LO1 / 1.1 and LO2 / 2.1 \u2014 identify project risks and mitigation; analyse users with stories, activity diagrams, mind maps and road maps",
         "route": "weeks/week-6/",
         "weekCommencing": "2026-10-05",
         "releaseDate": null,
@@ -1156,7 +1156,7 @@
         "title": "Process Diagrams, ERDs, Interface, Algorithms and Data Design",
         "status": "available",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 — model processes and data; create interface designs and plan algorithms; create data-requirement designs",
+        "professionalPractice": "LO1 / 1.1 \u2014 model processes and data; create interface designs and plan algorithms; create data-requirement designs",
         "route": "weeks/week-7/",
         "weekCommencing": "2026-10-12",
         "releaseDate": null,
@@ -1187,9 +1187,9 @@
       "metadata": {
         "teachingWeek": 8,
         "title": "Generative AI and Prototyping",
-        "status": "planned",
+        "status": "available",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 — use generative AI appropriately; review AI output against requirements; create and evaluate a prototype",
+        "professionalPractice": "LO1 / 1.1 \u2014 use generative AI appropriately; review AI output against requirements; create and evaluate a prototype",
         "route": "weeks/week-8/",
         "weekCommencing": "2026-11-02",
         "releaseDate": null,
@@ -1222,7 +1222,7 @@
         "title": "Testing Plans and Deployment",
         "status": "planned",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 — plan module, integration, automated and user testing; explain deploy, install, configure and update steps",
+        "professionalPractice": "LO1 / 1.1 \u2014 plan module, integration, automated and user testing; explain deploy, install, configure and update steps",
         "route": "weeks/week-9/",
         "weekCommencing": "2026-11-09",
         "releaseDate": null,
@@ -1255,7 +1255,7 @@
         "title": "Version Control, Maintenance and the Value of the SDLC",
         "status": "planned",
         "phase": "analyse-problem",
-        "professionalPractice": "LO1 / 1.1 — document changes and use version control; outline maintenance and support; explain organisational value of the SDLC",
+        "professionalPractice": "LO1 / 1.1 \u2014 document changes and use version control; outline maintenance and support; explain organisational value of the SDLC",
         "route": "weeks/week-10/",
         "weekCommencing": "2026-11-16",
         "releaseDate": null,
@@ -1288,7 +1288,7 @@
         "title": "Digital Team Roles, Product Owner to Designer",
         "status": "planned",
         "phase": "digital-team",
-        "professionalPractice": "LO1 / 1.2 — identify product owner, Scrum master and technical lead; explain project manager, systems analyst and UX/UI designer roles",
+        "professionalPractice": "LO1 / 1.2 \u2014 identify product owner, Scrum master and technical lead; explain project manager, systems analyst and UX/UI designer roles",
         "route": "weeks/week-11/",
         "weekCommencing": "2026-11-23",
         "releaseDate": null,
@@ -1321,7 +1321,7 @@
         "title": "Remaining Team Roles and Agile Artefacts",
         "status": "planned",
         "phase": "digital-team",
-        "professionalPractice": "LO1 / 1.2 — identify developer, operations and security roles; explain tester and QA; use Agile sprints, epics, stories and spikes",
+        "professionalPractice": "LO1 / 1.2 \u2014 identify developer, operations and security roles; explain tester and QA; use Agile sprints, epics, stories and spikes",
         "route": "weeks/week-12/",
         "weekCommencing": "2026-11-30",
         "releaseDate": null,
@@ -1354,7 +1354,7 @@
         "title": "Agile Delivery, Scaled Agile and Waterfall",
         "status": "planned",
         "phase": "methodologies",
-        "professionalPractice": "LO1 / 1.3 — explain Agile incremental delivery; outline Scaled Agile; explain Waterfall structure, documentation, costs and client interaction",
+        "professionalPractice": "LO1 / 1.3 \u2014 explain Agile incremental delivery; outline Scaled Agile; explain Waterfall structure, documentation, costs and client interaction",
         "route": "weeks/week-13/",
         "weekCommencing": "2026-12-07",
         "releaseDate": null,
@@ -1387,7 +1387,7 @@
         "title": "RAD, Lean and Methodology Selection",
         "status": "planned",
         "phase": "methodologies",
-        "professionalPractice": "LO1 / 1.3 — explain RAD and Lean; compare methodologies and select one for a project",
+        "professionalPractice": "LO1 / 1.3 \u2014 explain RAD and Lean; compare methodologies and select one for a project",
         "route": "weeks/week-14/",
         "weekCommencing": "2026-12-14",
         "releaseDate": null,
@@ -1420,7 +1420,7 @@
         "title": "User-Centred Design and Secure by Design",
         "status": "planned",
         "phase": "ucd-security",
-        "professionalPractice": "LO1 / 1.4 — explain UCD considerations and characteristics; apply UCD stages; apply secure by design to functional requirements",
+        "professionalPractice": "LO1 / 1.4 \u2014 explain UCD considerations and characteristics; apply UCD stages; apply secure by design to functional requirements",
         "route": "weeks/week-15/",
         "weekCommencing": "2027-01-04",
         "releaseDate": null,
@@ -1453,7 +1453,7 @@
         "title": "Non-functional Requirements, KPIs, Acceptance and Spike Testing",
         "status": "planned",
         "phase": "requirements-quality",
-        "professionalPractice": "LO1 / 1.5 — define NFR for security, accessibility and scalability; define KPIs and acceptance; plan spike testing",
+        "professionalPractice": "LO1 / 1.5 \u2014 define NFR for security, accessibility and scalability; define KPIs and acceptance; plan spike testing",
         "route": "weeks/week-16/",
         "weekCommencing": "2027-01-11",
         "releaseDate": null,
@@ -1486,7 +1486,7 @@
         "title": "Emerging Technologies in Depth",
         "status": "planned",
         "phase": "emerging-tech",
-        "professionalPractice": "LO1 / 1.6 — outline IoT, AI, generative AI, ML, computer vision, biometrics, robotics, cloud, data, drones, 3D printing and connectivity",
+        "professionalPractice": "LO1 / 1.6 \u2014 outline IoT, AI, generative AI, ML, computer vision, biometrics, robotics, cloud, data, drones, 3D printing and connectivity",
         "route": "weeks/week-17/",
         "weekCommencing": "2027-01-18",
         "releaseDate": null,
@@ -1519,7 +1519,7 @@
         "title": "Training Needs, Legal and Ethical Requirements, Sources and Evaluation",
         "status": "planned",
         "phase": "legal-sources",
-        "professionalPractice": "LO1 / 1.6, LO2 / 2.1–2.2 and LO3 / 3.1–3.2 — training plan; legal, regulatory, ethical and risk requirements; reliable sources and evaluation techniques",
+        "professionalPractice": "LO1 / 1.6, LO2 / 2.1\u20132.2 and LO3 / 3.1\u20133.2 \u2014 training plan; legal, regulatory, ethical and risk requirements; reliable sources and evaluation techniques",
         "route": "weeks/week-18/",
         "weekCommencing": "2027-01-25",
         "releaseDate": null,
@@ -1554,7 +1554,7 @@
         "title": "Revision 1 - SDLC and Digital Team Roles",
         "status": "planned",
         "phase": "revision",
-        "professionalPractice": "LO1 revision — SDLC research through maintenance; digital-team roles and responsibilities",
+        "professionalPractice": "LO1 revision \u2014 SDLC research through maintenance; digital-team roles and responsibilities",
         "route": "weeks/week-19/",
         "weekCommencing": "2027-02-01",
         "releaseDate": null,
@@ -1587,7 +1587,7 @@
         "title": "Revision 2 - Methodologies, Requirements, Emerging Technology and Training",
         "status": "planned",
         "phase": "revision",
-        "professionalPractice": "LO1 revision — compare methodologies; revise UCD, secure-by-design and requirements; revise emerging technologies and training needs",
+        "professionalPractice": "LO1 revision \u2014 compare methodologies; revise UCD, secure-by-design and requirements; revise emerging technologies and training needs",
         "route": "weeks/week-20/",
         "weekCommencing": "2027-02-08",
         "releaseDate": null,
@@ -1620,7 +1620,7 @@
         "title": "Revision 3 - Legal, Risk, Sources and Evaluation",
         "status": "planned",
         "phase": "revision",
-        "professionalPractice": "LO2 and LO3 revision — legal and ethical scenarios; risk, CIA, continuity; reliable sources and evaluation methods",
+        "professionalPractice": "LO2 and LO3 revision \u2014 legal and ethical scenarios; risk, CIA, continuity; reliable sources and evaluation methods",
         "route": "weeks/week-21/",
         "weekCommencing": "2027-02-22",
         "releaseDate": null,
@@ -1654,7 +1654,7 @@
         "title": "Revision 4 - Integrated Case Study, Readiness and Placement",
         "status": "planned",
         "phase": "revision",
-        "professionalPractice": "LO1–LO3 revision — timed integrated requirements and risk case study; peer-assess; assessment-readiness checklist",
+        "professionalPractice": "LO1\u2013LO3 revision \u2014 timed integrated requirements and risk case study; peer-assess; assessment-readiness checklist",
         "route": "weeks/week-22/",
         "weekCommencing": "2027-03-01",
         "releaseDate": null,
@@ -3355,7 +3355,7 @@
       "metadata": {
         "title": "Lesson 2: Vision, biometrics, robotics",
         "kind": "session",
-        "summary": "Object recognition, computer vision, biometrics, robotics — data, risk, user impact.",
+        "summary": "Object recognition, computer vision, biometrics, robotics \u2014 data, risk, user impact.",
         "sortOrder": 2,
         "defaultOpen": false,
         "status": "available"
@@ -3375,7 +3375,7 @@
       "id": "week-17-lesson-3",
       "version": "0.1.0",
       "metadata": {
-        "title": "Lesson 3: Cloud, data, drones, 3D, 5G — scoped recommendations",
+        "title": "Lesson 3: Cloud, data, drones, 3D, 5G \u2014 scoped recommendations",
         "kind": "session",
         "summary": "Recommend now, later or reject for each profiled technology.",
         "sortOrder": 3,
@@ -15974,7 +15974,7 @@
             ],
             "correctOptionId": "b",
             "feedback": {
-              "correct": "Research is how you gather evidence about fitness, risk and readiness — not how you collect slogans.",
+              "correct": "Research is how you gather evidence about fitness, risk and readiness \u2014 not how you collect slogans.",
               "incorrect": "An emerging tool is not automatically better."
             }
           }
@@ -16497,7 +16497,7 @@
               },
               {
                 "id": "p-vendor",
-                "label": "Claimed features — treat critically"
+                "label": "Claimed features \u2014 treat critically"
               }
             ],
             "correct": {
@@ -17161,7 +17161,7 @@
             ],
             "correctOptionId": "b",
             "feedback": {
-              "correct": "Evaluation under conflict means asking which option serves both access and organisational need — not taste or novelty.",
+              "correct": "Evaluation under conflict means asking which option serves both access and organisational need \u2014 not taste or novelty.",
               "incorrect": "Use named users and the jobs in the brief."
             }
           }
@@ -17860,7 +17860,7 @@
               "mis": "s-mis"
             },
             "feedback": {
-              "correct": "Strengths are conditional — still check limits and unknowns.",
+              "correct": "Strengths are conditional \u2014 still check limits and unknowns.",
               "incorrect": "Do not invent features the brief never promised."
             }
           }
@@ -18390,7 +18390,7 @@
             ],
             "correctOptionId": "b",
             "feedback": {
-              "correct": "Privacy evaluation asks who can see learner data and whether classroom practice still works — not speed or decoration.",
+              "correct": "Privacy evaluation asks who can see learner data and whether classroom practice still works \u2014 not speed or decoration.",
               "incorrect": "Shared learner data is already a risk in the current spreadsheet process."
             }
           }
@@ -20695,7 +20695,7 @@
             "formative": true,
             "questionId": "week-3-lesson-3-main:scope",
             "sourceQuestionId": "scope",
-            "prompt": "Write a first-cut scope statement for Oakfield increment 1 (8–12 lines).",
+            "prompt": "Write a first-cut scope statement for Oakfield increment 1 (8\u201312 lines).",
             "placeholder": "In scope: ... Out of scope: ... Unknowns: ..."
           }
         },
@@ -23178,7 +23178,7 @@
             "questionId": "week-5-lesson-2-ex-06:budget",
             "sourceQuestionId": "budget",
             "sourceType": "single",
-            "prompt": "A community centre has £2,000 for a first booking increment. Staff already use Microsoft 365. Which option best fits a limited first increment?",
+            "prompt": "A community centre has \u00a32,000 for a first booking increment. Staff already use Microsoft 365. Which option best fits a limited first increment?",
             "options": [
               {
                 "id": "a",
@@ -23304,7 +23304,7 @@
       "metadata": {
         "title": "Costed plan against a real budget",
         "status": "available",
-        "summary": "Allocate days, calculate totals, fit £2,500, state assumptions and a change.",
+        "summary": "Allocate days, calculate totals, fit \u00a32,500, state assumptions and a change.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-5-lesson-2-ex-08",
@@ -23315,7 +23315,7 @@
           "Resources",
           "Budget"
         ],
-        "detail": "Allocate days, calculate totals, fit £2,500, state assumptions and a change."
+        "detail": "Allocate days, calculate totals, fit \u00a32,500, state assumptions and a change."
       },
       "relationships": {
         "learningOutcomes": [
@@ -23339,7 +23339,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Greenfield Community Events wants a first online event-request form. Staff still confirm places. There are no card payments in increment 1. Budget for increment 1 is £2,500. Teaching rates (not real market quotes): Developer £180/day; Designer £150/day; Tester £140/day; cloud hosting £35; domain £15; form or software licence £40."
+            "text": "Greenfield Community Events wants a first online event-request form. Staff still confirm places. There are no card payments in increment 1. Budget for increment 1 is \u00a32,500. Teaching rates (not real market quotes): Developer \u00a3180/day; Designer \u00a3150/day; Tester \u00a3140/day; cloud hosting \u00a335; domain \u00a315; form or software licence \u00a340."
           }
         },
         {
@@ -23351,7 +23351,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "A colleague's first draft request: 10 developer days, 5 designer days, 3 tester days, plus hosting, domain and licence. That draft is over budget. Produce a revised costed plan that fits £2,500. If you think it cannot fit, say what you would tell the client."
+            "text": "A colleague's first draft request: 10 developer days, 5 designer days, 3 tester days, plus hosting, domain and licence. That draft is over budget. Produce a revised costed plan that fits \u00a32,500. If you think it cannot fit, say what you would tell the client."
           }
         },
         {
@@ -23367,8 +23367,8 @@
             "questionId": "week-5-lesson-2-ex-08:table",
             "sourceQuestionId": "table",
             "prompt": "Complete a costed table for your revised plan. Show days or quantity, unit cost and line total for people and other costs.",
-            "placeholder": "Resource | Days or qty | Unit cost | Line total\nDeveloper | ... | £180 | ...\nDesigner | ... | £150 | ...\nTester | ... | £140 | ...\nHosting | ... | £35 | ...\nDomain | ... | £15 | ...\nLicence | ... | £40 | ...\nTOTAL: ...\nBUDGET: £2,500\nUNDER or OVER by: ...",
-            "guidance": "Arithmetic must be consistent. Other costs are £90 if you keep all three fixed items.",
+            "placeholder": "Resource | Days or qty | Unit cost | Line total\nDeveloper | ... | \u00a3180 | ...\nDesigner | ... | \u00a3150 | ...\nTester | ... | \u00a3140 | ...\nHosting | ... | \u00a335 | ...\nDomain | ... | \u00a315 | ...\nLicence | ... | \u00a340 | ...\nTOTAL: ...\nBUDGET: \u00a32,500\nUNDER or OVER by: ...",
+            "guidance": "Arithmetic must be consistent. Other costs are \u00a390 if you keep all three fixed items.",
             "minChars": 150
           }
         },
@@ -23451,7 +23451,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Still Greenfield, budget £2,500. Fixed other costs £90 in both plans. Plan A: 9 developer days, 2 designer days, 1 tester day (more build, light testing). Plan B: 7 developer days, 2 designer days, 3 tester days (less build time, more dedicated testing). Both totals sit under £2,500."
+            "text": "Still Greenfield, budget \u00a32,500. Fixed other costs \u00a390 in both plans. Plan A: 9 developer days, 2 designer days, 1 tester day (more build, light testing). Plan B: 7 developer days, 2 designer days, 3 tester days (less build time, more dedicated testing). Both totals sit under \u00a32,500."
           }
         },
         {
@@ -29601,7 +29601,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-1-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "A design worth prototyping",
         "status": "available",
@@ -29675,7 +29675,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "A prototype is only a sketch used to answer one question, so it is not yet the secure live service"
+                "label": "A prototype answers one design question for Oakfield; the live service still needs further security, reliability and deployment checks"
               },
               {
                 "id": "b",
@@ -29692,8 +29692,8 @@
             ],
             "correctOptionId": "a",
             "feedback": {
-              "correct": "A prototype answers a question for the client. It is not the finished, secure service.",
-              "incorrect": "Do not treat a demonstration as go-live."
+              "correct": "A prototype is a learning and communication tool. It is not go-live until security, reliability and deployment checks are complete.",
+              "incorrect": "Do not treat a demonstration as go-live. The live Oakfield service still needs further security, reliability and deployment checks."
             }
           }
         }
@@ -29703,7 +29703,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-1-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "The prototype question",
         "status": "available",
@@ -29808,7 +29808,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-1-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Quote the requirement",
         "status": "available",
@@ -30290,7 +30290,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-2-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Why a human still reviews",
         "status": "available",
@@ -30405,7 +30405,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-2-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Keep, change or reject",
         "status": "available",
@@ -30514,7 +30514,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-2-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Still our code",
         "status": "available",
@@ -31557,7 +31557,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-3-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "A question a manager can answer",
         "status": "available",
@@ -31620,7 +31620,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-3-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Keep, change or reject",
         "status": "available",
@@ -31725,7 +31725,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-lesson-3-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Evidence, not a slogan",
         "status": "available",
@@ -32148,7 +32148,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-8-homework-ai-policy",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Homework: AI policy or AI error",
         "status": "available",
@@ -32262,7 +32262,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-1-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Before staff rely on it",
         "status": "available",
@@ -32364,7 +32364,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-1-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "One module test and one integration test",
         "status": "available",
@@ -32458,7 +32458,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-1-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Name the level",
         "status": "available",
@@ -33172,7 +33172,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-2-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Who else tries it",
         "status": "available",
@@ -33235,7 +33235,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-2-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Automated check and a 20-minute trial",
         "status": "available",
@@ -33317,7 +33317,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-2-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Where testing sits",
         "status": "available",
@@ -33920,7 +33920,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-3-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "A post-release risk",
         "status": "available",
@@ -33983,7 +33983,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-3-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Four steps and the people",
         "status": "available",
@@ -34064,7 +34064,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-lesson-3-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Configuration means the live setting",
         "status": "available",
@@ -34654,7 +34654,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-9-homework-updates",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Homework: how a familiar app updates",
         "status": "available",
@@ -34738,7 +34738,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-1-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "What a change record needs",
         "status": "available",
@@ -34840,7 +34840,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-1-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "A message and a live bug",
         "status": "available",
@@ -34921,7 +34921,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-1-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "One reason to keep history",
         "status": "available",
@@ -35526,7 +35526,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-2-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Who needs a notice",
         "status": "available",
@@ -35576,7 +35576,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-2-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "The maintenance map",
         "status": "available",
@@ -35657,7 +35657,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-2-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Where tutors go at 18:00",
         "status": "available",
@@ -36081,7 +36081,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-3-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Stages already practised",
         "status": "available",
@@ -36131,7 +36131,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-3-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "A manager can read this",
         "status": "available",
@@ -36224,7 +36224,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-lesson-3-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "One benefit",
         "status": "available",
@@ -36607,7 +36607,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-10-homework-last-update",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Homework: the last update you noticed",
         "status": "available",
@@ -36691,7 +36691,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-1-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Three roles, three jobs",
         "status": "available",
@@ -36741,7 +36741,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-1-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Who leads this decision",
         "status": "available",
@@ -36822,7 +36822,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-1-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Priority versus design",
         "status": "available",
@@ -37217,7 +37217,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-2-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "What the project manager owns",
         "status": "available",
@@ -37267,7 +37267,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-2-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "A late dependency",
         "status": "available",
@@ -37348,7 +37348,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-2-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Escalate or decide",
         "status": "available",
@@ -37723,7 +37723,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-3-retrieval",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Analyst and designer",
         "status": "available",
@@ -37774,7 +37774,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-3-main",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "A tutor cannot tell it saved",
         "status": "available",
@@ -37855,7 +37855,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-lesson-3-formative",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "One screen change",
         "status": "available",
@@ -38229,7 +38229,7 @@
       "schema": "lp.content.activity",
       "schemaVersion": "0.1.0",
       "id": "week-11-homework-job-ad",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "metadata": {
         "title": "Homework: a job advert",
         "status": "available",
@@ -38365,7 +38365,7 @@
             "formative": true,
             "questionId": "week-12-lesson-1-retrieval:three",
             "sourceQuestionId": "three",
-            "prompt": "Who tests, who writes code, and who keeps a live service running — before today's official names?",
+            "prompt": "Who tests, who writes code, and who keeps a live service running \u2014 before today's official names?",
             "placeholder": "Test: ... Code: ... Run: ..."
           }
         }
@@ -39666,7 +39666,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Waterfall: staged structure, heavier upfront documentation, different cost profile, client interaction often at stage gates. Choose from risk, regulation, client availability and uncertainty — not preference."
+            "text": "Waterfall: staged structure, heavier upfront documentation, different cost profile, client interaction often at stage gates. Choose from risk, regulation, client availability and uncertainty \u2014 not preference."
           }
         },
         {
@@ -40713,7 +40713,7 @@
               },
               {
                 "id": "b",
-                "label": "Designing with real user context, needs, and assessment — not only the sponsor's request"
+                "label": "Designing with real user context, needs, and assessment \u2014 not only the sponsor's request"
               },
               {
                 "id": "c",
@@ -40944,7 +40944,7 @@
             "formative": true,
             "questionId": "week-15-lesson-2-retrieval:four",
             "sourceQuestionId": "four",
-            "prompt": "Context, requirements, design, assessment — one Oakfield example each in a phrase.",
+            "prompt": "Context, requirements, design, assessment \u2014 one Oakfield example each in a phrase.",
             "placeholder": "Context: ..."
           }
         }
@@ -42493,7 +42493,7 @@
             "formative": true,
             "questionId": "week-17-lesson-2-main:profile",
             "sourceQuestionId": "profile",
-            "prompt": "Profile object recognition, biometrics or robotics for Oakfield. Include data, risk and user impact — not only benefits.",
+            "prompt": "Profile object recognition, biometrics or robotics for Oakfield. Include data, risk and user impact \u2014 not only benefits.",
             "placeholder": "Technology: ... Data: ... Risk: ... Users: ... Decision: ..."
           }
         },
@@ -44282,7 +44282,7 @@
             "formative": true,
             "questionId": "week-19-lesson-3-formative:tick",
             "sourceQuestionId": "tick",
-            "prompt": "Tick: testing? maintenance? PO ≠ PM? One handover?",
+            "prompt": "Tick: testing? maintenance? PO \u2260 PM? One handover?",
             "placeholder": "Ticks: ..."
           }
         }
@@ -45610,7 +45610,7 @@
             "questionId": "week-21-lesson-3-main:grid",
             "sourceQuestionId": "grid",
             "prompt": "Complete a source grid (at least four sources) with traffic lights. Then name one qualitative and one quantitative method and the decision each would support.",
-            "placeholder": "Grid: ... Qual method → decision: ... Quant method → decision: ..."
+            "placeholder": "Grid: ... Qual method \u2192 decision: ... Quant method \u2192 decision: ..."
           }
         },
         {
@@ -45854,7 +45854,7 @@
             "correctOptionId": "b",
             "feedback": {
               "correct": "The week practises the Occupational Specialism proposal process. Who benefits, and who is not included?",
-              "incorrect": "Specimen structure only — not assessed responses."
+              "incorrect": "Specimen structure only \u2014 not assessed responses."
             }
           }
         }
