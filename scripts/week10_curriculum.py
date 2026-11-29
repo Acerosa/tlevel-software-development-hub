@@ -122,7 +122,7 @@ WEEK_10 = {
                       "git add register.py then git commit -m \"Refuse an empty register submit\". These commands also work in Command Prompt.", 40),
                      outcomes=VC),
                 card("ex-07", "Read the log", "Say what changed most recently.", WR, 6, ["Git log"],
-                     ("c", "log", "Supplied output", LOG),
+                     ("c", "shown", "Supplied output", LOG),
                      ("short", "log", "Which change is the most recent, and which earlier change introduced the course choice screen?",
                       "Most recent: ... Course choice: ...",
                       "Most recent is 'Refuse an empty register submit'. The course choice screen is the oldest of these four lines.", 40),
