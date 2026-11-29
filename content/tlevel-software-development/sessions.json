@@ -792,7 +792,7 @@
     "metadata": {
       "title": "Lesson 1: What a prototype must prove",
       "kind": "session",
-      "summary": "Retrieve a Week 7 design decision and identify what a prototype would need to prove to the client.",
+      "summary": "Tie one Week 7 design to a question Oakfield can answer, and say what the prototype will not prove.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -802,7 +802,13 @@
       "activities": [
         "week-8-lesson-1-retrieval",
         "week-8-lesson-1-main",
-        "week-8-lesson-1-formative"
+        "week-8-lesson-1-formative",
+        "week-8-lesson-1-ex-04",
+        "week-8-lesson-1-ex-05",
+        "week-8-lesson-1-ex-06",
+        "week-8-lesson-1-ex-07",
+        "week-8-lesson-1-ex-08",
+        "week-8-lesson-1-ex-09"
       ]
     }
   },
@@ -814,7 +820,7 @@
     "metadata": {
       "title": "Lesson 2: Reviewing AI-generated output",
       "kind": "session",
-      "summary": "Review a supplied AI fragment for correctness, security, bias, licensing and fit to requirements.",
+      "summary": "Review a supplied fragment, then prompt, review, test and place one reserve_place function into the existing booking flow.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -824,7 +830,21 @@
       "activities": [
         "week-8-lesson-2-retrieval",
         "week-8-lesson-2-main",
-        "week-8-lesson-2-formative"
+        "week-8-lesson-2-formative",
+        "week-8-lesson-2-ex-04",
+        "week-8-lesson-2-ex-05",
+        "week-8-lesson-2-ex-06",
+        "week-8-lesson-2-ex-07",
+        "week-8-lesson-2-ex-08",
+        "week-8-lesson-2-ex-09",
+        "week-8-lesson-2-ex-10",
+        "week-8-lesson-2-ex-11",
+        "week-8-lesson-2-ex-12",
+        "week-8-lesson-2-ex-13",
+        "week-8-lesson-2-ex-14",
+        "week-8-lesson-2-ex-15",
+        "week-8-lesson-2-ex-16",
+        "week-8-lesson-2-ex-17"
       ]
     }
   },
@@ -836,7 +856,7 @@
     "metadata": {
       "title": "Lesson 3: Evaluate the prototype plan",
       "kind": "session",
-      "summary": "Record what you would keep, change or reject and state one prototype question the client could answer.",
+      "summary": "Judge a paper or click-through trial against the question, and decide the next increment.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -846,7 +866,12 @@
       "activities": [
         "week-8-lesson-3-retrieval",
         "week-8-lesson-3-main",
-        "week-8-lesson-3-formative"
+        "week-8-lesson-3-formative",
+        "week-8-lesson-3-ex-04",
+        "week-8-lesson-3-ex-05",
+        "week-8-lesson-3-ex-06",
+        "week-8-lesson-3-ex-07",
+        "week-8-lesson-3-ex-08"
       ]
     }
   },
@@ -858,7 +883,7 @@
     "metadata": {
       "title": "Homework: AI policy or AI error",
       "kind": "homework",
-      "summary": "Find an organisation's public statement on acceptable AI use, or a news example of AI error, and note one implication for software teams.",
+      "summary": "Use a public AI statement or a reported AI error, then record a three-line prompt log for one Oakfield function.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
@@ -878,7 +903,7 @@
     "metadata": {
       "title": "Lesson 1: Test levels",
       "kind": "session",
-      "summary": "Map module, integration, automated and user testing onto the lifecycle.",
+      "summary": "Choose module or integration checks, complete a test-plan row, and treat a rejected invalid input as a pass.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -888,7 +913,16 @@
       "activities": [
         "week-9-lesson-1-retrieval",
         "week-9-lesson-1-main",
-        "week-9-lesson-1-formative"
+        "week-9-lesson-1-formative",
+        "week-9-lesson-1-ex-04",
+        "week-9-lesson-1-ex-05",
+        "week-9-lesson-1-ex-06",
+        "week-9-lesson-1-ex-07",
+        "week-9-lesson-1-ex-08",
+        "week-9-lesson-1-ex-09",
+        "week-9-lesson-1-ex-10",
+        "week-9-lesson-1-ex-11",
+        "week-9-lesson-1-ex-12"
       ]
     }
   },
@@ -900,7 +934,7 @@
     "metadata": {
       "title": "Lesson 2: Automated tests, user tests and feedback",
       "kind": "session",
-      "summary": "Plan automated and user testing and how feedback would be gathered.",
+      "summary": "Plan an automated check, a short tutor trial, and what to do with a failed result.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -910,7 +944,15 @@
       "activities": [
         "week-9-lesson-2-retrieval",
         "week-9-lesson-2-main",
-        "week-9-lesson-2-formative"
+        "week-9-lesson-2-formative",
+        "week-9-lesson-2-ex-04",
+        "week-9-lesson-2-ex-05",
+        "week-9-lesson-2-ex-06",
+        "week-9-lesson-2-ex-07",
+        "week-9-lesson-2-ex-08",
+        "week-9-lesson-2-ex-09",
+        "week-9-lesson-2-ex-10",
+        "week-9-lesson-2-ex-11"
       ]
     }
   },
@@ -922,7 +964,7 @@
     "metadata": {
       "title": "Lesson 3: Deploy, install, configure, update",
       "kind": "session",
-      "summary": "Outline go-live steps including who does what.",
+      "summary": "Explain the four release steps, the risks, and what you do if a teaching-evening release fails.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -932,7 +974,15 @@
       "activities": [
         "week-9-lesson-3-retrieval",
         "week-9-lesson-3-main",
-        "week-9-lesson-3-formative"
+        "week-9-lesson-3-formative",
+        "week-9-lesson-3-ex-04",
+        "week-9-lesson-3-ex-05",
+        "week-9-lesson-3-ex-06",
+        "week-9-lesson-3-ex-07",
+        "week-9-lesson-3-ex-08",
+        "week-9-lesson-3-ex-09",
+        "week-9-lesson-3-ex-10",
+        "week-9-lesson-3-ex-11"
       ]
     }
   },
@@ -944,7 +994,7 @@
     "metadata": {
       "title": "Homework: how a familiar app updates",
       "kind": "homework",
-      "summary": "Describe how a familiar app updates and what users are asked to do, then note one support or training implication.",
+      "summary": "Describe one real update, what the user had to do, and the training consequence for Oakfield.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
@@ -964,7 +1014,7 @@
     "metadata": {
       "title": "Lesson 1: Version control as a professional story",
       "kind": "session",
-      "summary": "A change, a commit message, why history matters, and a live bug.",
+      "summary": "Read supplied Git output, write a commit message, and resolve a printed conflict. The hub does not run Git.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -974,7 +1024,16 @@
       "activities": [
         "week-10-lesson-1-retrieval",
         "week-10-lesson-1-main",
-        "week-10-lesson-1-formative"
+        "week-10-lesson-1-formative",
+        "week-10-lesson-1-ex-04",
+        "week-10-lesson-1-ex-05",
+        "week-10-lesson-1-ex-06",
+        "week-10-lesson-1-ex-07",
+        "week-10-lesson-1-ex-08",
+        "week-10-lesson-1-ex-09",
+        "week-10-lesson-1-ex-10",
+        "week-10-lesson-1-ex-11",
+        "week-10-lesson-1-ex-12"
       ]
     }
   },
@@ -986,7 +1045,7 @@
     "metadata": {
       "title": "Lesson 2: Maintenance, support, training, updates",
       "kind": "session",
-      "summary": "Map maintenance activities onto the client scenario.",
+      "summary": "Map support, fixes, training and updates onto Oakfield, including the message if a release fails.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -996,7 +1055,13 @@
       "activities": [
         "week-10-lesson-2-retrieval",
         "week-10-lesson-2-main",
-        "week-10-lesson-2-formative"
+        "week-10-lesson-2-formative",
+        "week-10-lesson-2-ex-04",
+        "week-10-lesson-2-ex-05",
+        "week-10-lesson-2-ex-06",
+        "week-10-lesson-2-ex-07",
+        "week-10-lesson-2-ex-08",
+        "week-10-lesson-2-ex-09"
       ]
     }
   },
@@ -1008,7 +1073,7 @@
     "metadata": {
       "title": "Lesson 3: Why the SDLC adds organisational value",
       "kind": "session",
-      "summary": "Explain SDLC value using the continuing project.",
+      "summary": "Explain the value to Oakfield using work the group has already done. Do not choose a methodology.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -1018,7 +1083,12 @@
       "activities": [
         "week-10-lesson-3-retrieval",
         "week-10-lesson-3-main",
-        "week-10-lesson-3-formative"
+        "week-10-lesson-3-formative",
+        "week-10-lesson-3-ex-04",
+        "week-10-lesson-3-ex-05",
+        "week-10-lesson-3-ex-06",
+        "week-10-lesson-3-ex-07",
+        "week-10-lesson-3-ex-08"
       ]
     }
   },
@@ -1030,7 +1100,7 @@
     "metadata": {
       "title": "Homework: the last update you noticed",
       "kind": "homework",
-      "summary": "Describe the last update you noticed on a familiar service and who had to be informed or trained.",
+      "summary": "Describe one real update, the user-facing change, and who needed to know.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
@@ -1048,9 +1118,9 @@
     "id": "week-11-lesson-1",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 1: Who owns each SDLC stage",
+      "title": "Lesson 1: Product owner, Scrum master, technical lead",
       "kind": "session",
-      "summary": "Retrieve SDLC stages and meet the first official role set.",
+      "summary": "Decide who leads when several people could help. Keep the decision with one role.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -1060,7 +1130,12 @@
       "activities": [
         "week-11-lesson-1-retrieval",
         "week-11-lesson-1-main",
-        "week-11-lesson-1-formative"
+        "week-11-lesson-1-formative",
+        "week-11-lesson-1-ex-04",
+        "week-11-lesson-1-ex-05",
+        "week-11-lesson-1-ex-06",
+        "week-11-lesson-1-ex-07",
+        "week-11-lesson-1-ex-08"
       ]
     }
   },
@@ -1070,9 +1145,9 @@
     "id": "week-11-lesson-2",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 2: Project manager responsibilities",
+      "title": "Lesson 2: Project manager",
       "kind": "session",
-      "summary": "Budget, scope, schedule, risk and quality.",
+      "summary": "Plan, communicate, depend, escalate and stay accountable without taking the product decision.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -1082,7 +1157,12 @@
       "activities": [
         "week-11-lesson-2-retrieval",
         "week-11-lesson-2-main",
-        "week-11-lesson-2-formative"
+        "week-11-lesson-2-formative",
+        "week-11-lesson-2-ex-04",
+        "week-11-lesson-2-ex-05",
+        "week-11-lesson-2-ex-06",
+        "week-11-lesson-2-ex-07",
+        "week-11-lesson-2-ex-08"
       ]
     }
   },
@@ -1092,9 +1172,9 @@
     "id": "week-11-lesson-3",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 3: Analyst, designer, and assigning the increment",
+      "title": "Lesson 3: Systems analyst and UX/UI designer",
       "kind": "session",
-      "summary": "Assign the first role set to one Oakfield increment.",
+      "summary": "Separate what the service must do from how a person gets through it. Include a disagreement.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -1104,7 +1184,12 @@
       "activities": [
         "week-11-lesson-3-retrieval",
         "week-11-lesson-3-main",
-        "week-11-lesson-3-formative"
+        "week-11-lesson-3-formative",
+        "week-11-lesson-3-ex-04",
+        "week-11-lesson-3-ex-05",
+        "week-11-lesson-3-ex-06",
+        "week-11-lesson-3-ex-07",
+        "week-11-lesson-3-ex-08"
       ]
     }
   },
@@ -1114,9 +1199,9 @@
     "id": "week-11-homework",
     "version": "0.1.0",
     "metadata": {
-      "title": "Homework: job advertisement",
+      "title": "Homework: a job advert",
       "kind": "homework",
-      "summary": "Research one job advertisement for a digital role from this week's set and list the responsibilities that match the specification.",
+      "summary": "Read a real digital job advert and map three responsibilities to roles from this week.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"

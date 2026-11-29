@@ -38,7 +38,7 @@ test("week catalogue activities keep interactive blocks in the bundled package",
 test("the converted T Level package keeps Foundations identity and activity ids", () => {
   assert.equal(pkg.hub.id, "tlevel-software-development");
   assert.equal(pkg.curriculum.metadata.course, "t-level-digital-software-development");
-  assert.equal(pkg.version, "0.4.47");
+  assert.equal(pkg.version, "0.4.48");
   const foundationIds = pkg.activities
     .filter((item) => String(item.id).startsWith("foundations-"))
     .map((item) => item.id);
@@ -121,9 +121,9 @@ test("Week 2 taught lessons use the curated 18-exercise activity model", () => {
   assert.equal(week2Total, 55);
 });
 
-test("Weeks 3, 4, 6 and 8 to 22 keep retrieval, main and formative activity ids", () => {
+test("Weeks 3, 4, 6 and 12 to 22 keep retrieval, main and formative activity ids", () => {
   for (let week = 3; week <= 22; week += 1) {
-    if (week === 5 || week === 7) continue;
+    if (week === 5 || week === 7 || week === 8 || week === 9 || week === 10 || week === 11) continue;
     for (let lesson = 1; lesson <= 3; lesson += 1) {
       const session = pkg.sessions.find((item) => item.id === `week-${week}-lesson-${lesson}`);
       assert.deepEqual(session.relationships.activities, [
@@ -133,6 +133,99 @@ test("Weeks 3, 4, 6 and 8 to 22 keep retrieval, main and formative activity ids"
       ]);
     }
   }
+});
+
+test("Week 8 keeps the original three activity ids and adds the prototype and AI review set", () => {
+  const week = pkg.weeks.find((item) => item.id === "week-8");
+  assert.equal(week.metadata.status, "planned");
+  assert.equal(week.metadata.title, "Generative AI and Prototyping");
+  const expected = {
+    "week-8-lesson-1": 9,
+    "week-8-lesson-2": 17,
+    "week-8-lesson-3": 8
+  };
+  let total = 0;
+  for (const [sessionId, count] of Object.entries(expected)) {
+    const session = pkg.sessions.find((item) => item.id === sessionId);
+    const ids = session.relationships.activities;
+    assert.equal(ids.length, count, sessionId);
+    assert.equal(ids[0], `${sessionId}-retrieval`);
+    assert.equal(ids[1], `${sessionId}-main`);
+    assert.equal(ids[2], `${sessionId}-formative`);
+    total += ids.length;
+  }
+  const homework = pkg.sessions.find((item) => item.id === "week-8-homework");
+  assert.deepEqual(homework.relationships.activities, ["week-8-homework-ai-policy"]);
+  assert.equal(homework.metadata.status, "available");
+  total += 1;
+  assert.equal(total, 35);
+  const banned = pkg.activities.find((item) => item.id === "week-8-lesson-2-retrieval");
+  const labels = JSON.stringify(banned);
+  assert.equal(labels.includes("never allowed"), false);
+});
+
+test("Week 9 keeps the original three activity ids and adds testing and release decisions", () => {
+  const week = pkg.weeks.find((item) => item.id === "week-9");
+  assert.equal(week.metadata.status, "planned");
+  const expected = { "week-9-lesson-1": 12, "week-9-lesson-2": 11, "week-9-lesson-3": 11 };
+  let total = 0;
+  for (const [sessionId, count] of Object.entries(expected)) {
+    const ids = pkg.sessions.find((item) => item.id === sessionId).relationships.activities;
+    assert.equal(ids.length, count, sessionId);
+    assert.equal(ids[0], `${sessionId}-retrieval`);
+    assert.equal(ids[1], `${sessionId}-main`);
+    assert.equal(ids[2], `${sessionId}-formative`);
+    total += count;
+  }
+  assert.deepEqual(
+    pkg.sessions.find((item) => item.id === "week-9-homework").relationships.activities,
+    ["week-9-homework-updates"]
+  );
+  assert.equal(total + 1, 35);
+});
+
+test("Week 10 keeps the original three activity ids and adds version-control decisions", () => {
+  const week = pkg.weeks.find((item) => item.id === "week-10");
+  assert.equal(week.metadata.status, "planned");
+  const expected = { "week-10-lesson-1": 12, "week-10-lesson-2": 9, "week-10-lesson-3": 8 };
+  let total = 0;
+  for (const [sessionId, count] of Object.entries(expected)) {
+    const ids = pkg.sessions.find((item) => item.id === sessionId).relationships.activities;
+    assert.equal(ids.length, count, sessionId);
+    assert.equal(ids[0], `${sessionId}-retrieval`);
+    assert.equal(ids[1], `${sessionId}-main`);
+    assert.equal(ids[2], `${sessionId}-formative`);
+    total += count;
+  }
+  assert.deepEqual(
+    pkg.sessions.find((item) => item.id === "week-10-homework").relationships.activities,
+    ["week-10-homework-last-update"]
+  );
+  assert.equal(total + 1, 30);
+  const blob = JSON.stringify(pkg.activities.filter((item) => String(item.id).startsWith("week-10")));
+  for (const banned of ["Waterfall", "RAD", "Lean methodology"]) {
+    assert.equal(blob.includes(banned), false, banned);
+  }
+});
+
+test("Week 11 keeps the original three activity ids and adds role decisions", () => {
+  const week = pkg.weeks.find((item) => item.id === "week-11");
+  assert.equal(week.metadata.status, "planned");
+  const expected = { "week-11-lesson-1": 8, "week-11-lesson-2": 8, "week-11-lesson-3": 8 };
+  let total = 0;
+  for (const [sessionId, count] of Object.entries(expected)) {
+    const ids = pkg.sessions.find((item) => item.id === sessionId).relationships.activities;
+    assert.equal(ids.length, count, sessionId);
+    assert.equal(ids[0], `${sessionId}-retrieval`);
+    assert.equal(ids[1], `${sessionId}-main`);
+    assert.equal(ids[2], `${sessionId}-formative`);
+    total += count;
+  }
+  assert.deepEqual(
+    pkg.sessions.find((item) => item.id === "week-11-homework").relationships.activities,
+    ["week-11-homework-job-ad"]
+  );
+  assert.equal(total + 1, 25);
 });
 
 test("Week 5 expanded exercises stay available with unique exercise ids", () => {

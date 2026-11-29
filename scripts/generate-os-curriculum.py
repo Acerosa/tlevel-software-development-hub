@@ -16,15 +16,19 @@ from week1_curriculum import WEEK_1
 from week2_curriculum import WEEK_2
 from week5_curriculum import WEEK_5
 from week7_curriculum import WEEK_7
+from week8_curriculum import WEEK_8
+from week9_curriculum import WEEK_9
+from week10_curriculum import WEEK_10
+from week11_curriculum import WEEK_11
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "tlevel-software-development"
 SCHEMA = "0.1.0"
-# Authoring form of the live package 0.4.47 (5 November 2026).
 # 0.4.32 to 0.4.46 changed visibility only. 0.4.47 published the Week 7
-# activities. Answers and teacher notes stay in this authoring copy.
-# Do not treat a higher number as a new publication.
-PACKAGE_VERSION = "0.4.47"
+# activities (5 November 2026). 0.4.48 is the Weeks 8 to 11 content
+# publication. Do not reuse 0.4.48 for a visibility-only bump.
+# Answers and teacher notes stay in this authoring copy.
+PACKAGE_VERSION = "0.4.48"
 
 # Weeks available to learners in live package 0.4.47.
 # Admin can still override visibility without a git commit.
@@ -748,251 +752,10 @@ WEEKS_REST = [
           ("short", "missing", "Who is not represented in those stories, and what harm could that cause?", "Missing: ... Harm: ..."),
       ])),
     WEEK_7,
-    w(8, "Generative AI and Prototyping", "2026-11-02", "analyse-problem",
-      "LO1 / 1.1 — use generative AI appropriately; review AI output against requirements; create and evaluate a prototype",
-      ["lo1"],
-      [("w8-ai-use", "Use generative AI to produce code sections appropriately"), ("w8-ai-review", "Review AI-generated output against requirements"), ("w8-prototype", "Create and evaluate a prototype")],
-      [
-        L("Lesson 1: What a prototype must prove", "Retrieve a Week 7 design decision and identify what a prototype would need to prove to the client.",
-          A("Retrieval: a design to prove", "Retrieve a design decision from Week 7.", "Retrieval", 8, ["Prototype"], [
-              ("h2", "Prove it to the client"),
-              ("short", "prove", "Which design decision would you prototype, and what would 'success' look like for Oakfield staff?", "Decision: ... Success: ..."),
-              ("single", "q1", "A prototype is not the live service because:",
-               [("a", "Prototypes are illegal"), ("b", "It is a learning and communication tool to test a question, not the full secure live system"), ("c", "Clients never look at prototypes"), ("d", "AI always makes it production-ready")],
-               "b", "Tie the prototype to a requirement and a question the client can answer.", "Do not confuse a demo with go-live."),
-          ]),
-          A("Plan the prototype question", "Plan a prototype for one increment.", "Guided learning", 35, ["Prototyping"], [
-              ("h2", "A prototype answers a question"),
-              ("p", "intro", "Teams may use generative AI to speed up work, but they remain accountable for requirements, security and quality. Biased or incorrect AI output can harm users if it is accepted without review."),
-              ("short", "q", "Write the prototype question, the requirement it links to, and who will try it.", "Question: ... Requirement: ... Who: ..."),
-              ("short", "not", "What will this prototype deliberately not prove?", "It will not prove..."),
-              ("t", "SoL Week 8: retrieve design; prototype must be tied to a requirement."),
-          ]),
-          A("Progress check: tied to a requirement", "Check that the prototype is tied to a requirement.", "Progress check", 8, ["Prototype"], [
-              ("h2", "Requirement link"),
-              ("short", "link", "Quote the requirement your prototype is for.", "Requirement: ..."),
-          ])),
-        L("Lesson 2: Reviewing AI-generated output", "Review a supplied AI fragment for correctness, security, bias, licensing and fit to requirements.",
-          A("Retrieval: why human review remains", "Retrieve why AI output still needs human review.", "Retrieval", 8, ["Generative AI"], [
-              ("h2", "Accountable humans"),
-              ("single", "q1", "Why must a developer still review AI-generated code?",
-               [("a", "Because AI is never allowed in T Level"), ("b", "Because the team remains accountable for correctness, security, bias, licensing and requirements"), ("c", "Because AI cannot produce any code"), ("d", "Because clients prefer longer projects")],
-               "b", "Using AI is not the same as trusting AI.", "Keep, change or reject with reasons."),
-              ("short", "harm", "Give one way unreviewed AI output could harm an Oakfield learner.", "Harm: ..."),
-          ]),
-          A("Keep, change or reject", "Review a supplied fragment against acceptance criteria.", "Guided learning", 35, ["AI review", "Security"], [
-              ("h2", "Review a supplied fragment"),
-              ("c", "frag", "Supplied AI fragment (treat as untrusted)", "Python-like sketch: a function `mark_present(name)` that appends the raw name to a public web page and emails the whole class list to whoever calls the function. No authentication. Comments say 'TODO: GDPR later'."),
-              ("short", "review", "Complete a keep / change / reject table for correctness, security, bias, licensing/attribution, and fit to Oakfield requirements.", "Keep: ... Change: ... Reject: ..."),
-              ("short", "sec", "Name one security or bias issue in the fragment.", "Issue: ..."),
-              ("t", "SoL Week 8: supervised AI demonstration and keep/change/reject table. Extension: security or bias in the fragment."),
-          ]),
-          A("Progress check: human review", "Explain why AI output still needs human review.", "Progress check", 8, ["Generative AI"], [
-              ("h2", "Still our responsibility"),
-              ("short", "why", "In two sentences, why is the Oakfield team still responsible for AI-assisted code?", "Because..."),
-          ])),
-        L("Lesson 3: Evaluate the prototype plan", "Record what you would keep, change or reject and state one prototype question the client could answer.",
-          A("Retrieval: client-answerable question", "Retrieve a question a client could answer from a prototype.", "Retrieval", 8, ["Prototype"], [
-              ("h2", "A question the client can answer"),
-              ("short", "ask", "Write one question Oakfield managers or tutors could answer after using your prototype.", "Question: ..."),
-          ]),
-          A("Record the evaluation", "Independent application: evaluation record.", "Independent application", 25, ["Prototype evaluation"], [
-              ("h2", "Evaluate before promising"),
-              ("short", "eval", "What would you keep, change or reject after a tutor trial of a paper or click-through prototype?", "Keep: ... Change: ... Reject: ..."),
-              ("short", "next", "What is the next increment if the prototype fails the question?", "If it fails..."),
-              ("t", "SoL Week 8 independent: record keep/change/reject and one client-answerable question."),
-          ]),
-          A("Progress check: one client question", "Name one prototype question the client could answer.", "Progress check", 8, ["Prototype"], [
-              ("h2", "Client question"),
-              ("short", "q", "Write the question in words a manager would recognise.", "Question: ..."),
-          ])),
-      ],
-      H("Homework: AI policy or AI error", "Find an organisation's public statement on acceptable AI use, or a news example of AI error, and note one implication for software teams.", "ai-policy", 20, ["Generative AI", "Professional practice"], [
-          ("h2", "Independent study"),
-          ("short", "find", "Name the organisation or news example and what it says or showed.", "Source: ..."),
-          ("short", "imply", "One implication for a team building Oakfield's service?", "Implication: ..."),
-      ])),
-    w(9, "Testing Plans and Deployment", "2026-11-09", "analyse-problem",
-      "LO1 / 1.1 — plan module, integration, automated and user testing; explain deploy, install, configure and update steps",
-      ["lo1"],
-      [("w9-module-integration", "Plan module and integration testing"), ("w9-automated-user", "Plan automated and user testing and gather feedback"), ("w9-deploy", "Explain deploy, install, configure and update steps")],
-      [
-        L("Lesson 1: Test levels", "Map module, integration, automated and user testing onto the lifecycle.",
-          A("Retrieval: prototype is not live", "Retrieve why a prototype is not the same as a live service.", "Retrieval", 8, ["Testing"], [
-              ("h2", "Before users rely on it"),
-              ("short", "true", "List three things that must be true before Oakfield staff rely on the solution for a real register.", "1. ..."),
-              ("single", "q1", "Module testing mainly checks:",
-               [("a", "The whole organisation including funders"), ("b", "A small unit of behaviour in isolation"), ("c", "Only the colour scheme"), ("d", "Whether the CEO likes the name")],
-               "b", "Integration testing checks that parts work together. Plan tests; do not leave them until the end.", "This week covers testing as SDLC understanding under 1.1, not the full later testing occupational area."),
-          ]),
-          A("Plan tests for one increment", "Include module and integration examples for Oakfield.", "Guided learning", 35, ["Module testing", "Integration testing"], [
-              ("h2", "Tests belong in the plan"),
-              ("p", "intro", "Supported learners sequence prepared lifecycle cards. Extension: rollback or communication if a release fails. Users who cannot update devices quickly, and staff who need training, are part of go-live risk."),
-              ("short", "mod", "Write one module test and one integration test for the register increment.", "Module: ... Integration: ..."),
-              ("short", "when", "When in the increment would these tests run?", "When: ..."),
-              ("t", "SoL Week 9: tutor maps test levels onto the lifecycle. Testing-level diagram."),
-          ]),
-          A("Progress check: name two levels", "Name one module test and one integration test.", "Progress check", 8, ["Testing"], [
-              ("h2", "Two levels"),
-              ("short", "two", "Module test: ... Integration test: ...", "Module: ... Integration: ..."),
-          ])),
-        L("Lesson 2: Automated tests, user tests and feedback", "Plan automated and user testing and how feedback would be gathered.",
-          A("Retrieval: who the testers are", "Retrieve who should try the increment besides developers.", "Retrieval", 8, ["User testing"], [
-              ("h2", "Users in testing"),
-              ("short", "who", "Who should trial the Oakfield register besides the developer, and why?", "Who: ... Why: ..."),
-          ]),
-          A("Plan feedback", "Plan automated checks plus a small user test.", "Guided learning", 30, ["Automated testing", "User testing"], [
-              ("h2", "Machines and people"),
-              ("short", "auto", "Name one check you would automate (for example, cannot submit an empty register).", "Automate: ..."),
-              ("short", "user", "Plan a 20-minute user test with a tutor: tasks, data you would collect, and one accessibility check.", "Tasks: ... Data: ... Access: ..."),
-              ("t", "SoL Week 9 guided: plan tests including how feedback is gathered."),
-          ]),
-          A("Progress check: testing is planned", "Confirm testing is not left until the end.", "Progress check", 8, ["Testing"], [
-              ("h2", "Not an afterthought"),
-              ("short", "plan", "Where does testing sit in your Week 5 milestone plan now?", "It sits..."),
-          ])),
-        L("Lesson 3: Deploy, install, configure, update", "Outline go-live steps including who does what.",
-          A("Retrieval: post-release risk", "Identify one post-release risk.", "Retrieval", 8, ["Deployment"], [
-              ("h2", "After go-live"),
-              ("short", "risk", "Name one post-release risk for Oakfield.", "Risk: ..."),
-              ("single", "q1", "Configuration in this week's sequence means:",
-               [("a", "Choosing a nice font after launch only"), ("b", "Setting up the live environment so the product works in the real venues, accounts and permissions"), ("c", "Deleting all test accounts forever with no record"), ("d", "Ignoring Microsoft 365 because it is boring")],
-               "b", "Deploy, install, configure, update — with named roles.", "Include who does what at go-live."),
-          ]),
-          A("Go-live outline", "Independent application: deployment, configuration and update steps.", "Independent application", 30, ["Deployment"], [
-              ("h2", "Who does what at go-live"),
-              ("short", "steps", "Outline deploy, install, configure and update for the register increment. Name roles.", "Deploy: ... Install: ... Configure: ... Update: ..."),
-              ("short", "fail", "What is the rollback or communication step if a release fails on a teaching evening?", "If it fails..."),
-              ("t", "SoL Week 9 independent: go-live outline. Extension: rollback/communication."),
-          ]),
-          A("Progress check: post-release risk", "Identify one post-release risk.", "Progress check", 8, ["Deployment"], [
-              ("h2", "After the evening class"),
-              ("short", "r", "One post-release risk and who notices it first.", "Risk: ... Who notices: ..."),
-          ])),
-      ],
-      H("Homework: how a familiar app updates", "Describe how a familiar app updates and what users are asked to do, then note one support or training implication.", "updates", 20, ["Updates", "Training"], [
-          ("h2", "Independent study"),
-          ("short", "how", "How does a familiar app update, and what are users asked to do?", "App: ... Users must: ..."),
-          ("short", "train", "One support or training implication for Oakfield staff if your service updates?", "Implication: ..."),
-      ])),
-    w(10, "Version Control, Maintenance and the Value of the SDLC", "2026-11-16", "analyse-problem",
-      "LO1 / 1.1 — document changes and use version control; outline maintenance and support; explain organisational value of the SDLC",
-      ["lo1"],
-      [("w10-version-control", "Document changes and use suitable version control"), ("w10-maintenance", "Outline maintenance, support, bug fixing, training and updates"), ("w10-sdlc-value", "Explain organisational value and the role of the SDLC")],
-      [
-        L("Lesson 1: Version control as a professional story", "A change, a commit message, why history matters, and a live bug.",
-          A("Retrieval: what still needs documenting", "Retrieve the deployment outline and list what still needs documenting after a change.", "Retrieval", 8, ["Documentation"], [
-              ("h2", "After a change"),
-              ("short", "doc", "List three things that should be recorded when the register behaviour changes.", "1. ..."),
-              ("single", "q1", "Version history protects a team because:",
-               [("a", "It makes the code slower"), ("b", "You can see what changed, who changed it, and you can recover or compare when a live bug appears"), ("c", "Git is only for hobbyists"), ("d", "Public sector teams are not allowed to use it")],
-               "b", "Maintenance and version control are part of understanding the SDLC under 1.1.", "Support is planned, not improvised."),
-          ]),
-          A("Commit messages and a live bug", "Walk a simple version-control story.", "Guided learning", 30, ["Version control"], [
-              ("h2", "History is a safety net"),
-              ("short", "commit", "Write a useful commit message for 'prevent empty register submit'.", "Message: ..."),
-              ("short", "bug", "A live bug marks the wrong learner absent. What does version history help you do first?", "First: ..."),
-              ("t", "SoL Week 10: tutor demonstrates change, commit, history, live bug. Commit-message examples."),
-          ]),
-          A("Progress check: why history", "Explain one reason version history protects a team.", "Progress check", 8, ["Version control"], [
-              ("h2", "Why keep history"),
-              ("short", "why", "One reason version history protects the Oakfield team.", "Because..."),
-          ])),
-        L("Lesson 2: Maintenance, support, training, updates", "Map maintenance activities onto the client scenario.",
-          A("Retrieval: who needs to know", "Retrieve who must be informed when a live service changes.", "Retrieval", 8, ["Maintenance"], [
-              ("h2", "Who is affected"),
-              ("short", "who", "If the register screens change on Monday, who needs training or a notice?", "Who: ..."),
-          ]),
-          A("Maintenance map", "System support, user support, bug fixing, training and updates.", "Guided learning", 30, ["Maintenance"], [
-              ("h2", "Keeping Oakfield running"),
-              ("short", "map", "For Oakfield, outline system support, user support, bug fixing, training and updates.", "System: ... Users: ... Bugs: ... Training: ... Updates: ..."),
-              ("short", "comm", "Plan one communication step if a release fails.", "Communication: ..."),
-              ("t", "SoL Week 10: maintenance checklist. Staff who need training; users who cannot update devices quickly."),
-          ]),
-          A("Progress check: support is planned", "Check that support is planned, not improvised.", "Progress check", 8, ["Support"], [
-              ("h2", "Planned support"),
-              ("short", "plan", "Where do tutors go if the register fails at 18:00, according to your outline?", "They..."),
-          ])),
-        L("Lesson 3: Why the SDLC adds organisational value", "Explain SDLC value using the continuing project.",
-          A("Retrieval: stages so far", "Retrieve SDLC stages already taught.", "Retrieval", 8, ["SDLC"], [
-              ("h2", "Stages so far"),
-              ("short", "stages", "List the SDLC stages you have already practised with Oakfield.", "Research, ..."),
-          ]),
-          A("Value explanation", "Independent application: short explanation a manager could read.", "Independent application", 25, ["SDLC"], [
-              ("h2", "Value to the organisation"),
-              ("p", "intro", "Skipping stages on a public or essential service can harm the people with least power to choose an alternative."),
-              ("short", "value", "Explain why following the SDLC adds value for Oakfield. Use the continuing project as the example.", "The SDLC helps Oakfield because..."),
-              ("short", "skip", "What would likely go wrong if they skipped user analysis or testing?", "If skipped..."),
-              ("t", "SoL Week 10 independent: organisational value and the role of the SDLC."),
-          ]),
-          A("Progress check: one organisational benefit", "State one organisational benefit of following the SDLC.", "Progress check", 8, ["SDLC"], [
-              ("h2", "Benefit"),
-              ("short", "b", "One organisational benefit, in a sentence a manager would accept.", "Benefit: ..."),
-          ])),
-      ],
-      H("Homework: the last update you noticed", "Describe the last update you noticed on a familiar service and who had to be informed or trained.", "last-update", 15, ["Updates", "Training"], [
-          ("h2", "Independent study"),
-          ("short", "update", "What updated, what changed for users, and who needed to know?", "Service: ... Change: ... Who: ..."),
-      ])),
-    w(11, "Digital Team Roles, Product Owner to Designer", "2026-11-23", "digital-team",
-      "LO1 / 1.2 — identify product owner, Scrum master and technical lead; explain project manager, systems analyst and UX/UI designer roles",
-      ["lo1"],
-      [("w11-po-sm-lead", "Identify product owner, Scrum master and technical lead roles"), ("w11-pm", "Explain the project manager role"), ("w11-analyst-ux", "Explain systems analyst and UX/UI designer responsibilities")],
-      [
-        L("Lesson 1: Who owns each SDLC stage", "Retrieve SDLC stages and meet the first official role set.",
-          A("Retrieval: guessed owners", "Name who you think owns each stage before seeing the official set.", "Retrieval", 8, ["Roles", "SDLC"], [
-              ("h2", "Before the role cards"),
-              ("short", "guess", "Who did you think owned requirements, design and go-live before this lesson?", "Requirements: ... Design: ... Go-live: ..."),
-              ("single", "q1", "Software is delivered by:",
-               [("a", "A single genius with no handovers"), ("b", "A team with distinct responsibilities and handovers"), ("c", "The client typing the code"), ("d", "Testers only, after everyone else has finished")],
-               "b", "Understanding roles is required to plan work, communication and quality.", "Diverse teams can reduce blind spots about users, accessibility and ethical risk."),
-          ]),
-          A("Introduce the first role set", "Product owner, Scrum master, technical lead, project manager, systems analyst, UX/UI designer.", "Guided learning", 35, ["Digital team"], [
-              ("h2", "First role set"),
-              ("p", "intro", "The tutor models who is responsible in a requirements workshop, a design review and a planning meeting. The client is not assumed to be the only user. The product owner is not the same as the project manager."),
-              ("short", "match", "In your own words, what does each of these do: product owner, Scrum master, technical lead?", "PO: ... SM: ... Tech lead: ..."),
-              ("short", "handover", "Explain one handover between systems analyst and UX/UI designer on Oakfield.", "Handover: ..."),
-              ("t", "SoL Week 11: role cards and large-team diagram. Supported: match pairs. Extension: conflict between two roles."),
-          ]),
-          A("Progress check: PO versus PM", "Distinguish product owner from project manager.", "Progress check", 8, ["Product owner", "Project manager"], [
-              ("h2", "Two different jobs"),
-              ("short", "diff", "How is the product owner different from the project manager on Oakfield?", "PO: ... PM: ..."),
-          ])),
-        L("Lesson 2: Project manager responsibilities", "Budget, scope, schedule, risk and quality.",
-          A("Retrieval: PM is not PO", "Retrieve the PO/PM distinction.", "Retrieval", 8, ["Project manager"], [
-              ("h2", "Retrieve the distinction"),
-              ("short", "pm", "Name the five PM concerns taught this week.", "Budget, ..."),
-          ]),
-          A("PM on the Oakfield increment", "Apply PM concerns to one increment.", "Guided learning", 30, ["Project manager"], [
-              ("h2", "Budget, scope, schedule, risk, quality"),
-              ("short", "apply", "For Oakfield increment 1, write one note under each PM concern.", "Budget: ... Scope: ... Schedule: ... Risk: ... Quality: ..."),
-              ("short", "conflict", "Give one conflict that could appear between PM (schedule) and PO (scope), and how it should be resolved.", "Conflict: ... Resolution: ..."),
-              ("t", "SoL Week 11: PM covers budget, scope, schedule, risk and quality."),
-          ]),
-          A("Progress check: client is not the only user", "Check that the client is not assumed to be the only user.", "Progress check", 8, ["Users"], [
-              ("h2", "Users beyond the sponsor"),
-              ("short", "users", "Name two Oakfield users who are not the paying client.", "1. ... 2. ..."),
-          ])),
-        L("Lesson 3: Analyst, designer, and assigning the increment", "Assign the first role set to one Oakfield increment.",
-          A("Retrieval: analyst versus designer", "Retrieve the handover between analyst and designer.", "Retrieval", 8, ["Systems analyst", "UX/UI"], [
-              ("h2", "Handover"),
-              ("short", "h", "What does the analyst pass to the designer on Oakfield?", "They pass..."),
-          ]),
-          A("Assign roles to the increment", "Independent application: role assignment with a PO/PM justification.", "Independent application", 25, ["Roles"], [
-              ("h2", "Assign the first set"),
-              ("short", "assign", "Assign PO, Scrum master, technical lead, PM, systems analyst and UX/UI designer to the Oakfield increment. One sentence each on what they own this sprint.", "PO: ..."),
-              ("short", "why", "Why is the product owner not the same as the project manager here?", "Because..."),
-              ("t", "SoL Week 11 independent: assign roles; justify PO vs PM."),
-          ]),
-          A("Progress check: analyst–designer handover", "Explain one handover between analyst and designer.", "Progress check", 8, ["Handovers"], [
-              ("h2", "If the handover is skipped"),
-              ("short", "skip", "What fails if the designer never sees the analyst's user stories?", "Then..."),
-          ])),
-      ],
-      H("Homework: job advertisement", "Research one job advertisement for a digital role from this week's set and list the responsibilities that match the specification.", "job-ad", 20, ["Roles", "Industry"], [
-          ("h2", "Independent study"),
-          ("short", "ad", "Role title, organisation, and three responsibilities that match this week's specification.", "Title: ... Matches: ..."),
-      ])),
+    WEEK_8,
+    WEEK_9,
+    WEEK_10,
+    WEEK_11,
     w(12, "Remaining Team Roles and Agile Artefacts", "2026-11-30", "digital-team",
       "LO1 / 1.2 — identify developer, operations and security roles; explain tester and QA; use Agile sprints, epics, stories and spikes",
       ["lo1"],
@@ -1672,7 +1435,7 @@ def build_activity(week_n: int, lo_ids: list[str], ident: str, spec: dict):
         spec["summary"],
         spec["type"],
         spec["topics"],
-        lo_ids,
+        spec.get("outcomes") or lo_ids,
         spec["minutes"],
         expand_blocks(ident, spec["blocks"]),
         spec.get("difficulty", "standard"),
