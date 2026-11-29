@@ -188,7 +188,7 @@ WEEK_7 = {
                    "b", "Two copies of the same facts drift apart. Store each fact once and link rows with keys.",
                    "A surname or a course title can repeat. Neither is a primary key, and a spreadsheet is not an ERD.")),
                 E(16, "Plan the ERD before drawing", "List entities, keys and relationships in words. You will draw the diagram in the last activity.", WR, 8, ["ERD planning"],
-                  ("p", "plan", "Use Learner, Course, Session, Booking and Attendance. A booking is one learner requesting one course. Attendance is one learner at one session."),
+                  ("p", "brief", "Use Learner, Course, Session, Booking and Attendance. A booking is one learner requesting one course. Attendance is one learner at one session."),
                   ("short", "plan", "List the five entities, the primary key of each, and three relationships in plain English. Note one foreign key.",
                    "Entities and primary keys:\n1. ...\n2. ...\n3. ...\n4. ...\n5. ...\nRelationships:\n1. ...\n2. ...\n3. ...\nForeign key: ...",
                    "Include bookingId and courseId. Say which entity the foreign key sits on and which entity it points to.", 80)),

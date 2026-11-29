@@ -65,7 +65,7 @@ describe("T Level package hydration", () => {
     expect(weeks[1].weekCommencing).toBe("2026-09-07");
     expect(weeks[21].openable).toBe(false);
     expect(weeks[21].status).toBe("planned");
-    expect(weeks.filter((week) => week.openable)).toHaveLength(3);
+    expect(weeks.filter((week) => week.openable)).toHaveLength(7);
     expect(isWeekAvailable("available")).toBe(true);
     expect(isWeekAvailable("planned")).toBe(false);
     expect(isWeekAvailable("archived")).toBe(false);
@@ -83,8 +83,11 @@ describe("T Level package hydration", () => {
     expect(week1?.week.status).toBe("available");
     expect(weekPageFromPackage(pkg, "week-2")?.week.status).toBe("available");
     expect(weekPageFromPackage(pkg, "week-5")?.week.status).toBe("available");
-    expect(weekPageFromPackage(pkg, "week-3")?.week.status).toBe("planned");
-    expect(weekPageFromPackage(pkg, "week-4")?.week.status).toBe("planned");
+    expect(weekPageFromPackage(pkg, "week-3")?.week.status).toBe("available");
+    expect(weekPageFromPackage(pkg, "week-4")?.week.status).toBe("available");
+    expect(weekPageFromPackage(pkg, "week-6")?.week.status).toBe("available");
+    expect(weekPageFromPackage(pkg, "week-7")?.week.status).toBe("available");
+    expect(weekPageFromPackage(pkg, "week-8")?.week.status).toBe("planned");
     const week2Page = weekPageFromPackage(pkg, "week-2");
     expect(week2Page?.sessions.every((session) => session.accessible === true)).toBe(true);
     expect(week2Page?.sessions.flatMap((session) => session.activities).length).toBe(55);
@@ -98,20 +101,21 @@ describe("T Level package hydration", () => {
     expect(week2Sessions.every((session) => session.metadata?.status === "available")).toBe(true);
   });
 
-  it("bundles Week 1 Lesson 1 as available and later Week 1 sessions as planned", () => {
+  it("bundles Week 1 Lessons 1 and 2 as available and later Week 1 sessions as planned", () => {
     const page = weekPageFromPackage(pkg, "week-1");
     expect(page?.week.clientScenario?.title).toBe("Oakfield Adult Skills Hub: Client Scenario");
     expect(page?.sessions.map((session) => ({ id: session.id, accessible: session.accessible }))).toEqual([
       { id: "week-1-lesson-1", accessible: true },
-      { id: "week-1-lesson-2", accessible: false },
+      { id: "week-1-lesson-2", accessible: true },
       { id: "week-1-lesson-3", accessible: false },
       { id: "week-1-homework", accessible: false }
     ]);
     expect(page?.sessions[0].activities.length).toBeGreaterThan(0);
-    expect(page?.sessions[1].activities).toEqual([]);
-    expect(page?.sessions[1].summary).toBe("Not released yet");
+    expect(page?.sessions[1].activities.length).toBeGreaterThan(0);
+    expect(page?.sessions[2].activities).toEqual([]);
+    expect(page?.sessions[2].summary).toBe("Not released yet");
     expect(pkg.sessions.find((item) => item.id === "week-1-lesson-1")?.metadata?.status).toBe("available");
-    expect(pkg.sessions.find((item) => item.id === "week-1-lesson-2")?.metadata?.status).toBe("planned");
+    expect(pkg.sessions.find((item) => item.id === "week-1-lesson-2")?.metadata?.status).toBe("available");
     expect(pkg.sessions.find((item) => item.id === "week-1-lesson-3")?.metadata?.status).toBe("planned");
     expect(pkg.sessions.find((item) => item.id === "week-1-homework")?.metadata?.status).toBe("planned");
   });
@@ -158,7 +162,7 @@ describe("T Level package hydration", () => {
     };
     const overlaid = overlayLiveWeekMetadata(pkg, liveBare);
     expect(overlaid.sessions?.find((item) => item.id === "week-1-lesson-1")?.metadata?.status).toBe("available");
-    expect(overlaid.sessions?.find((item) => item.id === "week-1-lesson-2")?.metadata?.status).toBe("planned");
+    expect(overlaid.sessions?.find((item) => item.id === "week-1-lesson-2")?.metadata?.status).toBe("available");
     expect(overlaid.sessions?.find((item) => item.id === "week-1-homework")?.metadata?.status).toBe("planned");
   });
 

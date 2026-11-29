@@ -57,7 +57,7 @@
       "summary": "Look beyond the brief: market context, problems with the current approach, and risks if nothing changes.",
       "sortOrder": 2,
       "defaultOpen": false,
-      "status": "planned"
+      "status": "available"
     },
     "relationships": {
       "week": "week-1",
@@ -530,7 +530,7 @@
       "summary": "Compare realistic stacks using the taught criteria. Justify your recommendation. Do not choose only because it is a favourite.",
       "sortOrder": 3,
       "defaultOpen": false,
-      "status": "available"
+      "status": "planned"
     },
     "relationships": {
       "week": "week-5",
@@ -558,7 +558,7 @@
       "summary": "Compare two public digital overruns and link them to schedule, cost, resource or assumption problems.",
       "sortOrder": 4,
       "defaultOpen": false,
-      "status": "available"
+      "status": "planned"
     },
     "relationships": {
       "week": "week-5",
@@ -622,7 +622,7 @@
       "summary": "Draft a mind map of the problem space and a product road map that respects scope and highest-value stories.",
       "sortOrder": 3,
       "defaultOpen": false,
-      "status": "available"
+      "status": "planned"
     },
     "relationships": {
       "week": "week-6",

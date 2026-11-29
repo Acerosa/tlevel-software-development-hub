@@ -2,7 +2,7 @@
   "schema": "lp.content.package",
   "schemaVersion": "0.1.0",
   "id": "tlevel-software-development-content",
-  "version": "0.4.31",
+  "version": "0.4.47",
   "hub": {
     "schema": "lp.content.hub",
     "schemaVersion": "0.1.0",
@@ -1021,7 +1021,7 @@
       "metadata": {
         "teachingWeek": 3,
         "title": "Business Requirements, Scope and Decomposition",
-        "status": "planned",
+        "status": "available",
         "phase": "analyse-problem",
         "professionalPractice": "LO1 / 1.1 — identify business requirements and scope; assess measurable value; apply decomposition, pattern recognition and abstraction",
         "route": "weeks/week-3/",
@@ -1054,7 +1054,7 @@
       "metadata": {
         "teachingWeek": 4,
         "title": "Functional Requirements, Non-functional Requirements and Acceptance",
-        "status": "planned",
+        "status": "available",
         "phase": "analyse-problem",
         "professionalPractice": "LO1 / 1.1 — define functional and non-functional requirements, KPIs, constraints and user acceptance criteria",
         "route": "weeks/week-4/",
@@ -1120,7 +1120,7 @@
       "metadata": {
         "teachingWeek": 6,
         "title": "Project Risk and User Analysis",
-        "status": "planned",
+        "status": "available",
         "phase": "analyse-problem",
         "professionalPractice": "LO1 / 1.1 and LO2 / 2.1 — identify project risks and mitigation; analyse users with stories, activity diagrams, mind maps and road maps",
         "route": "weeks/week-6/",
@@ -1154,7 +1154,7 @@
       "metadata": {
         "teachingWeek": 7,
         "title": "Process Diagrams, ERDs, Interface, Algorithms and Data Design",
-        "status": "planned",
+        "status": "available",
         "phase": "analyse-problem",
         "professionalPractice": "LO1 / 1.1 — model processes and data; create interface designs and plan algorithms; create data-requirement designs",
         "route": "weeks/week-7/",
@@ -1739,7 +1739,7 @@
         "summary": "Look beyond the brief: market context, problems with the current approach, and risks if nothing changes.",
         "sortOrder": 2,
         "defaultOpen": false,
-        "status": "planned"
+        "status": "available"
       },
       "relationships": {
         "week": "week-1",
@@ -2212,7 +2212,7 @@
         "summary": "Compare realistic stacks using the taught criteria. Justify your recommendation. Do not choose only because it is a favourite.",
         "sortOrder": 3,
         "defaultOpen": false,
-        "status": "available"
+        "status": "planned"
       },
       "relationships": {
         "week": "week-5",
@@ -2240,7 +2240,7 @@
         "summary": "Compare two public digital overruns and link them to schedule, cost, resource or assumption problems.",
         "sortOrder": 4,
         "defaultOpen": false,
-        "status": "available"
+        "status": "planned"
       },
       "relationships": {
         "week": "week-5",
@@ -2304,7 +2304,7 @@
         "summary": "Draft a mind map of the problem space and a product road map that respects scope and highest-value stories.",
         "sortOrder": 3,
         "defaultOpen": false,
-        "status": "available"
+        "status": "planned"
       },
       "relationships": {
         "week": "week-6",
@@ -26408,7 +26408,7 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-7-lesson-1-ex-16-plan",
+          "id": "week-7-lesson-1-ex-16-brief",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
