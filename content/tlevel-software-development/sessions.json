@@ -792,7 +792,7 @@
     "metadata": {
       "title": "Lesson 1: What a prototype must prove",
       "kind": "session",
-      "summary": "Retrieve a Week 7 design decision and identify what a prototype would need to prove to the client.",
+      "summary": "Tie one Week 7 design to a question Oakfield can answer, and say what the prototype will not prove.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -802,7 +802,13 @@
       "activities": [
         "week-8-lesson-1-retrieval",
         "week-8-lesson-1-main",
-        "week-8-lesson-1-formative"
+        "week-8-lesson-1-formative",
+        "week-8-lesson-1-ex-04",
+        "week-8-lesson-1-ex-05",
+        "week-8-lesson-1-ex-06",
+        "week-8-lesson-1-ex-07",
+        "week-8-lesson-1-ex-08",
+        "week-8-lesson-1-ex-09"
       ]
     }
   },
@@ -814,7 +820,7 @@
     "metadata": {
       "title": "Lesson 2: Reviewing AI-generated output",
       "kind": "session",
-      "summary": "Review a supplied AI fragment for correctness, security, bias, licensing and fit to requirements.",
+      "summary": "Review a supplied fragment, then prompt, review, test and place one reserve_place function into the existing booking flow.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -824,7 +830,21 @@
       "activities": [
         "week-8-lesson-2-retrieval",
         "week-8-lesson-2-main",
-        "week-8-lesson-2-formative"
+        "week-8-lesson-2-formative",
+        "week-8-lesson-2-ex-04",
+        "week-8-lesson-2-ex-05",
+        "week-8-lesson-2-ex-06",
+        "week-8-lesson-2-ex-07",
+        "week-8-lesson-2-ex-08",
+        "week-8-lesson-2-ex-09",
+        "week-8-lesson-2-ex-10",
+        "week-8-lesson-2-ex-11",
+        "week-8-lesson-2-ex-12",
+        "week-8-lesson-2-ex-13",
+        "week-8-lesson-2-ex-14",
+        "week-8-lesson-2-ex-15",
+        "week-8-lesson-2-ex-16",
+        "week-8-lesson-2-ex-17"
       ]
     }
   },
@@ -836,7 +856,7 @@
     "metadata": {
       "title": "Lesson 3: Evaluate the prototype plan",
       "kind": "session",
-      "summary": "Record what you would keep, change or reject and state one prototype question the client could answer.",
+      "summary": "Judge a paper or click-through trial against the question, and decide the next increment.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -846,7 +866,12 @@
       "activities": [
         "week-8-lesson-3-retrieval",
         "week-8-lesson-3-main",
-        "week-8-lesson-3-formative"
+        "week-8-lesson-3-formative",
+        "week-8-lesson-3-ex-04",
+        "week-8-lesson-3-ex-05",
+        "week-8-lesson-3-ex-06",
+        "week-8-lesson-3-ex-07",
+        "week-8-lesson-3-ex-08"
       ]
     }
   },
@@ -858,7 +883,7 @@
     "metadata": {
       "title": "Homework: AI policy or AI error",
       "kind": "homework",
-      "summary": "Find an organisation's public statement on acceptable AI use, or a news example of AI error, and note one implication for software teams.",
+      "summary": "Use a public AI statement or a reported AI error, then record a three-line prompt log for one Oakfield function.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"

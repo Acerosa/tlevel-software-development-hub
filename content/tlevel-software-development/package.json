@@ -2474,7 +2474,7 @@
       "metadata": {
         "title": "Lesson 1: What a prototype must prove",
         "kind": "session",
-        "summary": "Retrieve a Week 7 design decision and identify what a prototype would need to prove to the client.",
+        "summary": "Tie one Week 7 design to a question Oakfield can answer, and say what the prototype will not prove.",
         "sortOrder": 1,
         "defaultOpen": true,
         "status": "available"
@@ -2484,7 +2484,13 @@
         "activities": [
           "week-8-lesson-1-retrieval",
           "week-8-lesson-1-main",
-          "week-8-lesson-1-formative"
+          "week-8-lesson-1-formative",
+          "week-8-lesson-1-ex-04",
+          "week-8-lesson-1-ex-05",
+          "week-8-lesson-1-ex-06",
+          "week-8-lesson-1-ex-07",
+          "week-8-lesson-1-ex-08",
+          "week-8-lesson-1-ex-09"
         ]
       }
     },
@@ -2496,7 +2502,7 @@
       "metadata": {
         "title": "Lesson 2: Reviewing AI-generated output",
         "kind": "session",
-        "summary": "Review a supplied AI fragment for correctness, security, bias, licensing and fit to requirements.",
+        "summary": "Review a supplied fragment, then prompt, review, test and place one reserve_place function into the existing booking flow.",
         "sortOrder": 2,
         "defaultOpen": false,
         "status": "available"
@@ -2506,7 +2512,21 @@
         "activities": [
           "week-8-lesson-2-retrieval",
           "week-8-lesson-2-main",
-          "week-8-lesson-2-formative"
+          "week-8-lesson-2-formative",
+          "week-8-lesson-2-ex-04",
+          "week-8-lesson-2-ex-05",
+          "week-8-lesson-2-ex-06",
+          "week-8-lesson-2-ex-07",
+          "week-8-lesson-2-ex-08",
+          "week-8-lesson-2-ex-09",
+          "week-8-lesson-2-ex-10",
+          "week-8-lesson-2-ex-11",
+          "week-8-lesson-2-ex-12",
+          "week-8-lesson-2-ex-13",
+          "week-8-lesson-2-ex-14",
+          "week-8-lesson-2-ex-15",
+          "week-8-lesson-2-ex-16",
+          "week-8-lesson-2-ex-17"
         ]
       }
     },
@@ -2518,7 +2538,7 @@
       "metadata": {
         "title": "Lesson 3: Evaluate the prototype plan",
         "kind": "session",
-        "summary": "Record what you would keep, change or reject and state one prototype question the client could answer.",
+        "summary": "Judge a paper or click-through trial against the question, and decide the next increment.",
         "sortOrder": 3,
         "defaultOpen": false,
         "status": "available"
@@ -2528,7 +2548,12 @@
         "activities": [
           "week-8-lesson-3-retrieval",
           "week-8-lesson-3-main",
-          "week-8-lesson-3-formative"
+          "week-8-lesson-3-formative",
+          "week-8-lesson-3-ex-04",
+          "week-8-lesson-3-ex-05",
+          "week-8-lesson-3-ex-06",
+          "week-8-lesson-3-ex-07",
+          "week-8-lesson-3-ex-08"
         ]
       }
     },
@@ -2540,7 +2565,7 @@
       "metadata": {
         "title": "Homework: AI policy or AI error",
         "kind": "homework",
-        "summary": "Find an organisation's public statement on acceptable AI use, or a news example of AI error, and note one implication for software teams.",
+        "summary": "Use a public AI statement or a reported AI error, then record a three-line prompt log for one Oakfield function.",
         "sortOrder": 4,
         "defaultOpen": false,
         "status": "available"
@@ -29518,24 +29543,22 @@
       "id": "week-8-lesson-1-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: a design to prove",
+        "title": "A design worth prototyping",
         "status": "available",
-        "summary": "Retrieve a design decision from Week 7.",
+        "summary": "Retrieve one Week 7 decision and the question it should answer.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-1-retrieval",
         "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "activityType": "Single choice",
         "topics": [
           "Prototype"
         ],
-        "detail": "Retrieve a design decision from Week 7."
+        "detail": "Retrieve one Week 7 decision and the question it should answer."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w8-ai-use",
-          "w8-ai-review",
           "w8-prototype"
         ],
         "assignment": "os-formative",
@@ -29553,7 +29576,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Prove it to the client",
+            "text": "Prove one decision",
             "level": 2
           }
         },
@@ -29569,8 +29592,10 @@
             "formative": true,
             "questionId": "week-8-lesson-1-retrieval:prove",
             "sourceQuestionId": "prove",
-            "prompt": "Which design decision would you prototype, and what would 'success' look like for Oakfield staff?",
-            "placeholder": "Decision: ... Success: ..."
+            "prompt": "Name one Week 7 design decision you would prototype for Oakfield, and what staff would see if it succeeded.",
+            "placeholder": "Decision: ... Success would look like: ...",
+            "guidance": "Use a decision you have already made, such as the booking journey or the data fields. Do not invent a new product.",
+            "minChars": 70
           }
         },
         {
@@ -29586,29 +29611,29 @@
             "questionId": "week-8-lesson-1-retrieval:q1",
             "sourceQuestionId": "q1",
             "sourceType": "single",
-            "prompt": "A prototype is not the live service because:",
+            "prompt": "Why is a prototype not the live Oakfield service?",
             "options": [
               {
                 "id": "a",
-                "label": "Prototypes are illegal"
+                "label": "A prototype is only a sketch used to answer one question, so it is not yet the secure live service"
               },
               {
                 "id": "b",
-                "label": "It is a learning and communication tool to test a question, not the full secure live system"
+                "label": "Prototypes are banned once a client has signed a brief"
               },
               {
                 "id": "c",
-                "label": "Clients never look at prototypes"
+                "label": "Staff are not allowed to look at anything that is not finished code"
               },
               {
                 "id": "d",
-                "label": "AI always makes it production-ready"
+                "label": "A prototype automatically becomes the live system after one demonstration"
               }
             ],
-            "correctOptionId": "b",
+            "correctOptionId": "a",
             "feedback": {
-              "correct": "Tie the prototype to a requirement and a question the client can answer.",
-              "incorrect": "Do not confuse a demo with go-live."
+              "correct": "A prototype answers a question for the client. It is not the finished, secure service.",
+              "incorrect": "Do not treat a demonstration as go-live."
             }
           }
         }
@@ -29620,24 +29645,22 @@
       "id": "week-8-lesson-1-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "Plan the prototype question",
+        "title": "The prototype question",
         "status": "available",
-        "summary": "Plan a prototype for one increment.",
+        "summary": "Write the question, the requirement, who will try it, and what it will not prove.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-1-main",
-        "estimatedDurationMinutes": 35,
-        "activityType": "Guided learning",
+        "estimatedDurationMinutes": 20,
+        "activityType": "Written response",
         "topics": [
           "Prototyping"
         ],
-        "detail": "Plan a prototype for one increment."
+        "detail": "Write the question, the requirement, who will try it, and what it will not prove."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w8-ai-use",
-          "w8-ai-review",
           "w8-prototype"
         ],
         "assignment": "os-formative",
@@ -29655,7 +29678,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "A prototype answers a question",
+            "text": "One question, one requirement",
             "level": 2
           }
         },
@@ -29668,7 +29691,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Teams may use generative AI to speed up work, but they remain accountable for requirements, security and quality. Biased or incorrect AI output can harm users if it is accepted without review."
+            "text": "A useful prototype lets Oakfield answer one question about the booking service. It does not have to include payments, reports, or every screen."
           }
         },
         {
@@ -29683,8 +29706,10 @@
             "formative": true,
             "questionId": "week-8-lesson-1-main:q",
             "sourceQuestionId": "q",
-            "prompt": "Write the prototype question, the requirement it links to, and who will try it.",
-            "placeholder": "Question: ... Requirement: ... Who: ..."
+            "prompt": "Write the prototype question, the requirement it tests, and who will try it.",
+            "placeholder": "Question: ... Requirement: ... Who tries it: ...",
+            "guidance": "The question should be answerable after a short trial, for example whether a tutor can request a place without a paper form.",
+            "minChars": 90
           }
         },
         {
@@ -29700,7 +29725,9 @@
             "questionId": "week-8-lesson-1-main:not",
             "sourceQuestionId": "not",
             "prompt": "What will this prototype deliberately not prove?",
-            "placeholder": "It will not prove..."
+            "placeholder": "It will not prove...",
+            "guidance": "Name a real limit, such as security, capacity at busy times, or accessibility for every learner.",
+            "minChars": 50
           }
         },
         {
@@ -29712,7 +29739,7 @@
           "relationships": {},
           "type": "teacher-note",
           "content": {
-            "text": "SoL Week 8: retrieve design; prototype must be tied to a requirement."
+            "text": "Keep the question tied to one Week 7 decision. Do not let the class redesign the whole service."
           }
         }
       ]
@@ -29723,24 +29750,22 @@
       "id": "week-8-lesson-1-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: tied to a requirement",
+        "title": "Quote the requirement",
         "status": "available",
-        "summary": "Check that the prototype is tied to a requirement.",
+        "summary": "Check the prototype is tied to a requirement, not a vague hope.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-1-formative",
         "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "activityType": "Written response",
         "topics": [
           "Prototype"
         ],
-        "detail": "Check that the prototype is tied to a requirement."
+        "detail": "Check the prototype is tied to a requirement, not a vague hope."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w8-ai-use",
-          "w8-ai-review",
           "w8-prototype"
         ],
         "assignment": "os-formative",
@@ -29774,8 +29799,429 @@
             "formative": true,
             "questionId": "week-8-lesson-1-formative:link",
             "sourceQuestionId": "link",
-            "prompt": "Quote the requirement your prototype is for.",
-            "placeholder": "Requirement: ..."
+            "prompt": "Quote the requirement your prototype is for, and say what evidence from the trial would count as success.",
+            "placeholder": "Requirement: ... Evidence of success: ...",
+            "guidance": "Quote a requirement you could show a manager. Evidence should be something you can observe, not 'it looks modern'.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-1-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Acceptance criterion",
+        "status": "available",
+        "summary": "Turn the requirement into a check the trial can pass or fail.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-1-ex-04",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Acceptance"
+        ],
+        "detail": "Turn the requirement into a check the trial can pass or fail."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-04-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "A check, not a slogan",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-04-criterion",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-1-ex-04:criterion",
+            "sourceQuestionId": "criterion",
+            "prompt": "Write one acceptance criterion for the prototype. Say the user, the action, and the result that counts as a pass.",
+            "placeholder": "As a ... I can ... so that ... Pass looks like: ...",
+            "guidance": "Stay with one booking action. A pass must be observable in the trial.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-1-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "What the trial can and cannot show",
+        "status": "available",
+        "summary": "Sort claims into what this prototype can prove and what it cannot.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-1-ex-05",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Prototype"
+        ],
+        "detail": "Sort claims into what this prototype can prove and what it cannot."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-05-prove",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-1-ex-05:prove",
+            "sourceQuestionId": "prove",
+            "prompt": "Classify each claim for a paper or click-through booking prototype.",
+            "categories": [
+              {
+                "id": "can",
+                "label": "Can prove in this trial"
+              },
+              {
+                "id": "cannot",
+                "label": "Cannot prove in this trial"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "A tutor can find the request control and understand the next step",
+                "correctCategoryId": "can"
+              },
+              {
+                "id": "item-2",
+                "label": "The live database will stay correct when fifty tutors submit at once",
+                "correctCategoryId": "cannot"
+              },
+              {
+                "id": "item-3",
+                "label": "The wording of the success message is clear to the tutor who tries it",
+                "correctCategoryId": "can"
+              },
+              {
+                "id": "item-4",
+                "label": "Every future security update will be applied on time",
+                "correctCategoryId": "cannot"
+              },
+              {
+                "id": "item-5",
+                "label": "The screen hides the request control from a learner who should not see it",
+                "correctCategoryId": "cannot"
+              }
+            ],
+            "feedback": {
+              "correct": "A short trial can show clarity and the path a person takes. It cannot show load, future maintenance, or a control that is not in the prototype.",
+              "incorrect": "If the prototype does not include the check, it cannot prove that check."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-1-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Paper or click-through",
+        "status": "available",
+        "summary": "Choose a prototype form and name its limit.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-1-ex-06",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Single choice",
+        "topics": [
+          "Prototype"
+        ],
+        "detail": "Choose a prototype form and name its limit."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-06-form",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-1-ex-06:form",
+            "sourceQuestionId": "form",
+            "sourceType": "single",
+            "prompt": "Oakfield wants to know whether tutors understand the request steps before any code is built. Which prototype fits that question?",
+            "options": [
+              {
+                "id": "a",
+                "label": "A finished live service with real learner records"
+              },
+              {
+                "id": "b",
+                "label": "A load test of the college network"
+              },
+              {
+                "id": "c",
+                "label": "A paper or click-through sequence of the request screens, tried by two tutors"
+              },
+              {
+                "id": "d",
+                "label": "A poster of the college logo"
+              }
+            ],
+            "correctOptionId": "c",
+            "feedback": {
+              "correct": "The question is about understanding the steps. A paper or click-through sequence is enough, and it avoids live learner records.",
+              "incorrect": "Match the prototype to the question. Do not build the live service to answer a layout question."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-1-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Who tries it",
+        "status": "available",
+        "summary": "Name the people in the trial and what they are asked to do.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-1-ex-07",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "User trial"
+        ],
+        "detail": "Name the people in the trial and what they are asked to do."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-07-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "A short trial",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-07-who",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-1-ex-07:who",
+            "sourceQuestionId": "who",
+            "prompt": "Name who will try the prototype, one task you will give them, and one thing you will watch for.",
+            "placeholder": "Who: ... Task: ... Watch for: ...",
+            "guidance": "Use Oakfield tutors or learners, not 'users' in general. The task should match the prototype question.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-1-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "If the trial fails",
+        "status": "available",
+        "summary": "Say what you would change if the question is not answered.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-1-ex-08",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Increment"
+        ],
+        "detail": "Say what you would change if the question is not answered."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-08-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "The next increment",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-08-next",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-1-ex-08:next",
+            "sourceQuestionId": "next",
+            "prompt": "The tutor cannot tell whether the request was sent. What is the next increment, and what will you not add yet?",
+            "placeholder": "Next change: ... Leave out: ...",
+            "guidance": "Change the part that failed the question. Do not add payments or a new product.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-1-ex-09",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A weak prototype question",
+        "status": "available",
+        "summary": "Reject a question the trial cannot answer.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-1-ex-09",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Prototype"
+        ],
+        "detail": "Reject a question the trial cannot answer."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-1-ex-09-weak",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-1-ex-09:weak",
+            "sourceQuestionId": "weak",
+            "sourceType": "single",
+            "prompt": "Which prototype question is weak for a one-screen booking trial?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Can a tutor tell, from this screen, that the request was received?"
+              },
+              {
+                "id": "b",
+                "label": "Will this service still be the best in the country in five years?"
+              },
+              {
+                "id": "c",
+                "label": "Does the button label match the action the tutor is asked to take?"
+              },
+              {
+                "id": "d",
+                "label": "Can the tutor correct a course choice before sending the request?"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "A one-screen trial cannot answer a five-year market claim. The other questions can be observed in the trial.",
+              "incorrect": "Choose a question this prototype can actually answer."
+            }
           }
         }
       ]
@@ -29786,25 +30232,24 @@
       "id": "week-8-lesson-2-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: why human review remains",
+        "title": "Why a human still reviews",
         "status": "available",
-        "summary": "Retrieve why AI output still needs human review.",
+        "summary": "Accountability stays with the team after a tool writes a snippet.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-2-retrieval",
         "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "activityType": "Single choice",
         "topics": [
           "Generative AI"
         ],
-        "detail": "Retrieve why AI output still needs human review."
+        "detail": "Accountability stays with the team after a tool writes a snippet."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
           "w8-ai-use",
-          "w8-ai-review",
-          "w8-prototype"
+          "w8-ai-review"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -29821,8 +30266,20 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Accountable humans",
+            "text": "The team stays responsible",
             "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-retrieval-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Generative artificial intelligence (AI) may draft a short function. The Oakfield team still owns correctness, security, bias, licensing and fit to the requirement."
           }
         },
         {
@@ -29838,29 +30295,29 @@
             "questionId": "week-8-lesson-2-retrieval:q1",
             "sourceQuestionId": "q1",
             "sourceType": "single",
-            "prompt": "Why must a developer still review AI-generated code?",
+            "prompt": "Why must a developer still review code drafted by a generative AI tool?",
             "options": [
               {
                 "id": "a",
-                "label": "Because AI is never allowed in T Level"
+                "label": "Because the team remains accountable for correctness, security, bias, licensing and the requirement"
               },
               {
                 "id": "b",
-                "label": "Because the team remains accountable for correctness, security, bias, licensing and requirements"
+                "label": "Because these tools are forbidden in every T Level classroom and assessment"
               },
               {
                 "id": "c",
-                "label": "Because AI cannot produce any code"
+                "label": "Because a tool cannot produce even a single function"
               },
               {
                 "id": "d",
-                "label": "Because clients prefer longer projects"
+                "label": "Because a review is optional once the code compiles"
               }
             ],
-            "correctOptionId": "b",
+            "correctOptionId": "a",
             "feedback": {
-              "correct": "Using AI is not the same as trusting AI.",
-              "incorrect": "Keep, change or reject with reasons."
+              "correct": "Using a tool is allowed for a specific function. Trusting the output without review is not.",
+              "incorrect": "Review the snippet. Do not claim the tool is banned, and do not skip the review."
             }
           }
         },
@@ -29876,8 +30333,10 @@
             "formative": true,
             "questionId": "week-8-lesson-2-retrieval:harm",
             "sourceQuestionId": "harm",
-            "prompt": "Give one way unreviewed AI output could harm an Oakfield learner.",
-            "placeholder": "Harm: ..."
+            "prompt": "Give one way an unreviewed snippet could harm an Oakfield learner.",
+            "placeholder": "Harm: ...",
+            "guidance": "Stay with privacy, a wrong booking, or a learner who cannot use the screen.",
+            "minChars": 40
           }
         }
       ]
@@ -29890,24 +30349,23 @@
       "metadata": {
         "title": "Keep, change or reject",
         "status": "available",
-        "summary": "Review a supplied fragment against acceptance criteria.",
+        "summary": "Review the supplied mark_present fragment. Do not treat it as the booking solution.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-2-main",
-        "estimatedDurationMinutes": 35,
-        "activityType": "Guided learning",
+        "estimatedDurationMinutes": 20,
+        "activityType": "Written response",
         "topics": [
           "AI review",
           "Security"
         ],
-        "detail": "Review a supplied fragment against acceptance criteria."
+        "detail": "Review the supplied mark_present fragment. Do not treat it as the booking solution."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
           "w8-ai-use",
-          "w8-ai-review",
-          "w8-prototype"
+          "w8-ai-review"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -29924,7 +30382,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Review a supplied fragment",
+            "text": "A fragment, not the service",
             "level": 2
           }
         },
@@ -29937,8 +30395,8 @@
           "relationships": {},
           "type": "callout",
           "content": {
-            "title": "Supplied AI fragment (treat as untrusted)",
-            "text": "Python-like sketch: a function `mark_present(name)` that appends the raw name to a public web page and emails the whole class list to whoever calls the function. No authentication. Comments say 'TODO: GDPR later'.",
+            "title": "Supplied fragment, treat as untrusted",
+            "text": "A function mark_present(name) appends the raw name to a public page and emails the whole class list to the caller. There is no sign-in. A comment says 'TODO: data protection later'.",
             "tone": "info"
           }
         },
@@ -29954,8 +30412,10 @@
             "formative": true,
             "questionId": "week-8-lesson-2-main:review",
             "sourceQuestionId": "review",
-            "prompt": "Complete a keep / change / reject table for correctness, security, bias, licensing/attribution, and fit to Oakfield requirements.",
-            "placeholder": "Keep: ... Change: ... Reject: ..."
+            "prompt": "For correctness, security, and fit to Oakfield, say what you would keep, change, or reject.",
+            "placeholder": "Keep: ... Change: ... Reject: ...",
+            "guidance": "The function is a register sketch, not the booking service. Reject anything that publishes learner names.",
+            "minChars": 100
           }
         },
         {
@@ -29970,8 +30430,10 @@
             "formative": true,
             "questionId": "week-8-lesson-2-main:sec",
             "sourceQuestionId": "sec",
-            "prompt": "Name one security or bias issue in the fragment.",
-            "placeholder": "Issue: ..."
+            "prompt": "Name one security or privacy fault, and one change that would reduce it.",
+            "placeholder": "Fault: ... Change: ...",
+            "guidance": "The public page and the class email are both faults. Do not say the comment makes it safe.",
+            "minChars": 60
           }
         },
         {
@@ -29983,7 +30445,7 @@
           "relationships": {},
           "type": "teacher-note",
           "content": {
-            "text": "SoL Week 8: supervised AI demonstration and keep/change/reject table. Extension: security or bias in the fragment."
+            "text": "This fragment is the review example. The later cards use a different function, reserve_place, for the booking flow."
           }
         }
       ]
@@ -29994,25 +30456,24 @@
       "id": "week-8-lesson-2-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: human review",
+        "title": "Still our code",
         "status": "available",
-        "summary": "Explain why AI output still needs human review.",
+        "summary": "Explain responsibility after a tool has drafted a function.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-2-formative",
         "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "activityType": "Written response",
         "topics": [
           "Generative AI"
         ],
-        "detail": "Explain why AI output still needs human review."
+        "detail": "Explain responsibility after a tool has drafted a function."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
           "w8-ai-use",
-          "w8-ai-review",
-          "w8-prototype"
+          "w8-ai-review"
         ],
         "assignment": "os-formative",
         "questions": [],
@@ -30029,7 +30490,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Still our responsibility",
+            "text": "Ownership",
             "level": 2
           }
         },
@@ -30045,8 +30506,989 @@
             "formative": true,
             "questionId": "week-8-lesson-2-formative:why",
             "sourceQuestionId": "why",
-            "prompt": "In two sentences, why is the Oakfield team still responsible for AI-assisted code?",
-            "placeholder": "Because..."
+            "prompt": "A tool drafted reserve_place. In two or three sentences, why is the Oakfield team still responsible for what it does?",
+            "placeholder": "The team is responsible because...",
+            "guidance": "Mention the requirement and the people affected. Do not repeat 'AI is banned'.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A weak prompt",
+        "status": "available",
+        "summary": "Spot a prompt that asks for the whole service.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-04",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Prompts"
+        ],
+        "detail": "Spot a prompt that asks for the whole service."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-04-weak",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-04:weak",
+            "sourceQuestionId": "weak",
+            "sourceType": "single",
+            "prompt": "Which prompt is too weak for Task 1 Activity C style work on one function?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Write only reserve_place. Inputs are learner_id and course_id. Return reserved or full. Do not email other learners."
+              },
+              {
+                "id": "b",
+                "label": "Build the whole Oakfield register, website, reports and payments, and make it impressive."
+              },
+              {
+                "id": "c",
+                "label": "Return full when places_left is already 0. Do not change places_left in that case."
+              },
+              {
+                "id": "d",
+                "label": "Reject the call when learner_id or course_id is missing, and say which input was missing."
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "Activity C is a short snippet for one function. A prompt for the whole service hides the requirement and the review.",
+              "incorrect": "Ask for one function with inputs, outputs and limits."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A precise prompt",
+        "status": "available",
+        "summary": "Write a prompt for reserve_place only.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-05",
+        "estimatedDurationMinutes": 12,
+        "activityType": "Written response",
+        "topics": [
+          "Prompts"
+        ],
+        "detail": "Write a prompt for reserve_place only."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-05-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "One function",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-05-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "The booking flow already lets a learner choose a published course. You need one new function, reserve_place, not a new application."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-05-prompt",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-05:prompt",
+            "sourceQuestionId": "prompt",
+            "prompt": "Write the prompt you would give a generative AI tool. Include the function name, inputs, outputs, and two constraints.",
+            "placeholder": "Prompt: ...",
+            "guidance": "Constraints should include a check for a missing id and a ban on emailing other learners. Do not ask for the whole register.",
+            "minChars": 120
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "The requirement the function must meet",
+        "status": "available",
+        "summary": "State the functional requirement before you trust any output.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-06",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Requirements"
+        ],
+        "detail": "State the functional requirement before you trust any output."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-06-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "What the function is for",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-06-req",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-06:req",
+            "sourceQuestionId": "req",
+            "prompt": "Write the functional requirement reserve_place must meet, in one or two sentences a tutor could check.",
+            "placeholder": "Requirement: ...",
+            "guidance": "Include who it is for and the result: a place is held only when one remains, otherwise the caller is told the course is full.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Technical constraints",
+        "status": "available",
+        "summary": "Name limits the snippet must respect.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-07",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Constraints"
+        ],
+        "detail": "Name limits the snippet must respect."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-07-limits",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-07:limits",
+            "sourceQuestionId": "limits",
+            "prompt": "Classify each statement for reserve_place.",
+            "categories": [
+              {
+                "id": "must",
+                "label": "Must respect"
+              },
+              {
+                "id": "out",
+                "label": "Out of scope for this function"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "Do not email other learners",
+                "correctCategoryId": "must"
+              },
+              {
+                "id": "item-2",
+                "label": "Refuse a call with a missing learner_id or course_id",
+                "correctCategoryId": "must"
+              },
+              {
+                "id": "item-3",
+                "label": "Redesign the college public website",
+                "correctCategoryId": "out"
+              },
+              {
+                "id": "item-4",
+                "label": "Do not reserve a place when places_left is already 0",
+                "correctCategoryId": "must"
+              },
+              {
+                "id": "item-5",
+                "label": "Take card payments",
+                "correctCategoryId": "out"
+              }
+            ],
+            "feedback": {
+              "correct": "The function has a small contract. Payments and the public website are other work.",
+              "incorrect": "Keep the constraints on this function."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Read the supplied output",
+        "status": "available",
+        "summary": "Interpret the generated function before judging it.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-08",
+        "estimatedDurationMinutes": 10,
+        "activityType": "Written response",
+        "topics": [
+          "Code interpretation"
+        ],
+        "detail": "Interpret the generated function before judging it."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-08-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Read it first",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-08-out",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "callout",
+          "content": {
+            "title": "Supplied output",
+            "text": "Supplied output, treat as untrusted. Function reserve_place(learner_id, course_id): look up the course; if places_left is greater than 0, subtract 1 and return 'reserved'; otherwise email every learner on the course the caller's learner_id and return 'full'. No check that the course exists, that the learner is allowed to book, or that the ids are present.",
+            "tone": "info"
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-08-read",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-08:read",
+            "sourceQuestionId": "read",
+            "prompt": "In your own words, what does this output do when places_left is greater than 0, and what does it do when it is not?",
+            "placeholder": "When places remain: ... When they do not: ...",
+            "guidance": "Describe the behaviour. Do not say it is fine yet.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-09",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A logical fault",
+        "status": "available",
+        "summary": "Find a case the output handles wrongly.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-09",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Single choice",
+        "topics": [
+          "Logical errors"
+        ],
+        "detail": "Find a case the output handles wrongly."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-09-logic",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-09:logic",
+            "sourceQuestionId": "logic",
+            "sourceType": "single",
+            "prompt": "A caller passes a course_id that does not exist. What is wrong with the supplied reserve_place?",
+            "options": [
+              {
+                "id": "a",
+                "label": "It still tries to use places_left on a missing course, so the result is not a reliable reserved or full"
+              },
+              {
+                "id": "b",
+                "label": "It correctly returns a clear 'course not found' message and stores nothing"
+              },
+              {
+                "id": "c",
+                "label": "A missing course is the same as a full course, so emailing the class is the right result"
+              },
+              {
+                "id": "d",
+                "label": "The function is fine because the prompt asked for any booking system"
+              }
+            ],
+            "correctOptionId": "a",
+            "feedback": {
+              "correct": "The output never checks that the course exists. A missing course is not a successful reserve and not a reason to email the class.",
+              "incorrect": "Name the missing check. Do not invent a success path the code does not have."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-10",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Security and validation",
+        "status": "available",
+        "summary": "Name the privacy fault and the missing validation.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-10",
+        "estimatedDurationMinutes": 10,
+        "activityType": "Written response",
+        "topics": [
+          "Security"
+        ],
+        "detail": "Name the privacy fault and the missing validation."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-10-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Do not spread the learner id",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-10-sec",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-10:sec",
+            "sourceQuestionId": "sec",
+            "prompt": "State one security or privacy fault in the supplied output, and one validation check that is missing.",
+            "placeholder": "Fault: ... Missing check: ...",
+            "guidance": "The email of learner_id to the whole course is the privacy fault. A missing id or a missing course is a validation gap.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-11",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Two outputs",
+        "status": "available",
+        "summary": "Choose the snippet that fits the requirement.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-11",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Single choice",
+        "topics": [
+          "Comparison"
+        ],
+        "detail": "Choose the snippet that fits the requirement."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-11-which",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-11:which",
+            "sourceQuestionId": "which",
+            "sourceType": "single",
+            "prompt": "Output A emails every learner when the course is full. Output B returns 'full', changes nothing, and returns 'missing input' when an id is blank. Which should Oakfield keep, and why is that the better fit?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Output A, because telling the whole class makes the booking feel social"
+              },
+              {
+                "id": "b",
+                "label": "Output B, because a full course stays unchanged and a missing id is rejected without sharing the learner id"
+              },
+              {
+                "id": "c",
+                "label": "Either, because both mention places_left"
+              },
+              {
+                "id": "d",
+                "label": "Output A, because a longer side effect means a more complete system"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "Output B matches the requirement: reserve only when a place remains, and do not expose the learner to the class.",
+              "incorrect": "Choose the output that meets the constraints, not the one with more actions."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-12",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Refine after failure",
+        "status": "available",
+        "summary": "Rewrite the prompt now that you have seen the fault.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-12",
+        "estimatedDurationMinutes": 10,
+        "activityType": "Written response",
+        "topics": [
+          "Prompt refinement"
+        ],
+        "detail": "Rewrite the prompt now that you have seen the fault."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-12-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Ask again, more tightly",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-12-refine",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-12:refine",
+            "sourceQuestionId": "refine",
+            "prompt": "The first output emailed the class. Write the revised prompt. Say what failed and what the next output must not do.",
+            "placeholder": "The output failed because ... Revised prompt: ...",
+            "guidance": "Keep the same function. Add the ban on emailing other learners and the missing-course check.",
+            "minChars": 110
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-13",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Test the function",
+        "status": "available",
+        "summary": "Predict results for three calls.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-13",
+        "estimatedDurationMinutes": 10,
+        "activityType": "Written response",
+        "topics": [
+          "Testing"
+        ],
+        "detail": "Predict results for three calls."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-13-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Before anyone relies on it",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-13-tests",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-13:tests",
+            "sourceQuestionId": "tests",
+            "prompt": "For reserve_place, give the expected result when places_left is 2, when it is 0, and when course_id is blank.",
+            "placeholder": "places_left 2: ... places_left 0: ... blank course_id: ...",
+            "guidance": "Expected results: reserved (and places_left becomes 1); full with no change; missing input and no save. Rejecting a blank id is a pass for that test.",
+            "minChars": 100
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-14",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Place it in the existing flow",
+        "status": "available",
+        "summary": "Say where the function sits. Do not replace the booking application.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-14",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Integration"
+        ],
+        "detail": "Say where the function sits. Do not replace the booking application."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-14-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "One call in a flow that already exists",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-14-fit",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-14:fit",
+            "sourceQuestionId": "fit",
+            "prompt": "The learner has already chosen a published course. Where should reserve_place be called, and what must stay outside this function?",
+            "placeholder": "Call it when: ... Leave outside: ...",
+            "guidance": "Call it after the course is chosen and before the confirmation is shown. Leave payments, the public site, and the class list outside it.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-15",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Record the trail",
+        "status": "available",
+        "summary": "Document the prompt, the output, and the change.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-15",
+        "estimatedDurationMinutes": 10,
+        "activityType": "Written response",
+        "topics": [
+          "Documentation"
+        ],
+        "detail": "Document the prompt, the output, and the change."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-15-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Show the review",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-15-log",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-15:log",
+            "sourceQuestionId": "log",
+            "prompt": "Write three short lines: the prompt you used, what the output did wrong, and what you changed.",
+            "placeholder": "Prompt: ... Output fault: ... Change: ...",
+            "guidance": "This is the record a reviewer would expect for one function. Do not paste a whole application.",
+            "minChars": 90
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-16",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Suitable or not",
+        "status": "available",
+        "summary": "Decide whether the revised function is fit to keep.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-16",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Evaluation"
+        ],
+        "detail": "Decide whether the revised function is fit to keep."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-16-fit",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-16:fit",
+            "sourceQuestionId": "fit",
+            "sourceType": "single",
+            "prompt": "The revised function checks the course exists, rejects a blank id, reserves a place only when one remains, and does not email other learners. What should the team do?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Reject it because any AI-drafted function must be thrown away"
+              },
+              {
+                "id": "b",
+                "label": "Replace the whole booking service with this one function"
+              },
+              {
+                "id": "c",
+                "label": "Keep it as the reserve_place section, with the tests from this lesson, and review it again if the requirement changes"
+              },
+              {
+                "id": "d",
+                "label": "Publish learner names on the college home page so the function is easier to see"
+              }
+            ],
+            "correctOptionId": "c",
+            "feedback": {
+              "correct": "The revised function matches the requirement. Keep that section and the tests. Do not expand it into the whole service.",
+              "incorrect": "Judge the snippet against the requirement."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-2-ex-17",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Licensing and attribution",
+        "status": "available",
+        "summary": "Say what you still need to check before the snippet is kept.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-2-ex-17",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Licensing"
+        ],
+        "detail": "Say what you still need to check before the snippet is kept."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-ai-use",
+          "w8-ai-review"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-17-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Not only behaviour",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-2-ex-17-licence",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-2-ex-17:licence",
+            "sourceQuestionId": "licence",
+            "prompt": "The behaviour now fits. What should the team still record about the tool and the snippet before it is kept in the project?",
+            "placeholder": "Record: ...",
+            "guidance": "Name the tool, the date, and that the team reviewed the output. Do not claim a licence you have not checked.",
+            "minChars": 60
           }
         }
       ]
@@ -30057,24 +31499,22 @@
       "id": "week-8-lesson-3-retrieval",
       "version": "0.1.0",
       "metadata": {
-        "title": "Retrieval: client-answerable question",
+        "title": "A question a manager can answer",
         "status": "available",
-        "summary": "Retrieve a question a client could answer from a prototype.",
+        "summary": "Write one question the trial can settle.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-3-retrieval",
         "estimatedDurationMinutes": 8,
-        "activityType": "Retrieval",
+        "activityType": "Written response",
         "topics": [
           "Prototype"
         ],
-        "detail": "Retrieve a question a client could answer from a prototype."
+        "detail": "Write one question the trial can settle."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w8-ai-use",
-          "w8-ai-review",
           "w8-prototype"
         ],
         "assignment": "os-formative",
@@ -30092,7 +31532,7 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "A question the client can answer",
+            "text": "After the trial",
             "level": 2
           }
         },
@@ -30108,8 +31548,10 @@
             "formative": true,
             "questionId": "week-8-lesson-3-retrieval:ask",
             "sourceQuestionId": "ask",
-            "prompt": "Write one question Oakfield managers or tutors could answer after using your prototype.",
-            "placeholder": "Question: ..."
+            "prompt": "Write one question Oakfield managers or tutors could answer after using your prototype. Make it specific to the booking request.",
+            "placeholder": "Question: ...",
+            "guidance": "Example shape: could a tutor tell that the request had been received? Do not ask whether the college should exist.",
+            "minChars": 50
           }
         }
       ]
@@ -30120,24 +31562,22 @@
       "id": "week-8-lesson-3-main",
       "version": "0.1.0",
       "metadata": {
-        "title": "Record the evaluation",
+        "title": "Keep, change or reject",
         "status": "available",
-        "summary": "Independent application: evaluation record.",
+        "summary": "Use the trial result, not a second copy of the question.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-3-main",
-        "estimatedDurationMinutes": 25,
-        "activityType": "Independent application",
+        "estimatedDurationMinutes": 16,
+        "activityType": "Written response",
         "topics": [
-          "Prototype evaluation"
+          "Evaluation"
         ],
-        "detail": "Independent application: evaluation record."
+        "detail": "Use the trial result, not a second copy of the question."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w8-ai-use",
-          "w8-ai-review",
           "w8-prototype"
         ],
         "assignment": "os-formative",
@@ -30155,8 +31595,20 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Evaluate before promising",
+            "text": "What the trial showed",
             "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-main-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Two tutors tried a click-through of the request. Both found the course. Neither could tell whether the request had been sent. One tutor could not read the grey button text on a white screen."
           }
         },
         {
@@ -30171,8 +31623,10 @@
             "formative": true,
             "questionId": "week-8-lesson-3-main:eval",
             "sourceQuestionId": "eval",
-            "prompt": "What would you keep, change or reject after a tutor trial of a paper or click-through prototype?",
-            "placeholder": "Keep: ... Change: ... Reject: ..."
+            "prompt": "What would you keep, change, or reject after that trial?",
+            "placeholder": "Keep: ... Change: ... Reject: ...",
+            "guidance": "Keep the course choice if it worked. Change the confirmation. The grey-on-white text is a change, not a reason to scrap the whole prototype.",
+            "minChars": 100
           }
         },
         {
@@ -30187,8 +31641,10 @@
             "formative": true,
             "questionId": "week-8-lesson-3-main:next",
             "sourceQuestionId": "next",
-            "prompt": "What is the next increment if the prototype fails the question?",
-            "placeholder": "If it fails..."
+            "prompt": "What is the next increment if the confirmation failed, and what will you leave out?",
+            "placeholder": "Next: ... Leave out: ...",
+            "guidance": "The next increment is a clear confirmation. Leave payments and a new brand out.",
+            "minChars": 60
           }
         },
         {
@@ -30200,7 +31656,7 @@
           "relationships": {},
           "type": "teacher-note",
           "content": {
-            "text": "SoL Week 8 independent: record keep/change/reject and one client-answerable question."
+            "text": "The client question was Lesson 3 retrieval. This card uses the trial evidence."
           }
         }
       ]
@@ -30211,24 +31667,22 @@
       "id": "week-8-lesson-3-formative",
       "version": "0.1.0",
       "metadata": {
-        "title": "Progress check: one client question",
+        "title": "Evidence, not a slogan",
         "status": "available",
-        "summary": "Name one prototype question the client could answer.",
+        "summary": "Say what you observed.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-lesson-3-formative",
         "estimatedDurationMinutes": 8,
-        "activityType": "Progress check",
+        "activityType": "Written response",
         "topics": [
-          "Prototype"
+          "Evaluation"
         ],
-        "detail": "Name one prototype question the client could answer."
+        "detail": "Say what you observed."
       },
       "relationships": {
         "learningOutcomes": [
           "lo1",
-          "w8-ai-use",
-          "w8-ai-review",
           "w8-prototype"
         ],
         "assignment": "os-formative",
@@ -30246,24 +31700,386 @@
           "relationships": {},
           "type": "heading",
           "content": {
-            "text": "Client question",
+            "text": "Observed result",
             "level": 2
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-8-lesson-3-formative-q",
+          "id": "week-8-lesson-3-formative-saw",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-8-lesson-3-formative:q",
-            "sourceQuestionId": "q",
-            "prompt": "Write the question in words a manager would recognise.",
-            "placeholder": "Question: ..."
+            "questionId": "week-8-lesson-3-formative:saw",
+            "sourceQuestionId": "saw",
+            "prompt": "State what you expected the tutors to notice, and what they actually did, using the trial above.",
+            "placeholder": "Expected: ... Observed: ...",
+            "guidance": "Expected: they could tell the request was sent. Observed: they could not, and one could not read the button.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-3-ex-04",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Pass or change",
+        "status": "available",
+        "summary": "Decide the confirmation from the evidence.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-3-ex-04",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Evaluation"
+        ],
+        "detail": "Decide the confirmation from the evidence."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-ex-04-decide",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-3-ex-04:decide",
+            "sourceQuestionId": "decide",
+            "sourceType": "single",
+            "prompt": "Both tutors missed the confirmation. What is the justified decision?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Keep the confirmation as it is, because the course list worked"
+              },
+              {
+                "id": "b",
+                "label": "Reject the whole booking idea"
+              },
+              {
+                "id": "c",
+                "label": "Change the confirmation so the result of the request is obvious, and retest that step"
+              },
+              {
+                "id": "d",
+                "label": "Add card payments so the screen looks more finished"
+              }
+            ],
+            "correctOptionId": "c",
+            "feedback": {
+              "correct": "The failed step is the confirmation. Change that and test it again. Do not add payments to hide a failed question.",
+              "incorrect": "Change the part the trial failed."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-3-ex-05",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Accessibility in the trial",
+        "status": "available",
+        "summary": "Treat the unreadable button as a finding.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-3-ex-05",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Accessibility"
+        ],
+        "detail": "Treat the unreadable button as a finding."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-ex-05-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "One tutor could not read it",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-ex-05-access",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-3-ex-05:access",
+            "sourceQuestionId": "access",
+            "prompt": "The grey button on white failed for one tutor. What will you change, and how will you check the change?",
+            "placeholder": "Change: ... Check: ...",
+            "guidance": "Increase contrast and ask that tutor, or another person who needs higher contrast, to read the label.",
+            "minChars": 70
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-3-ex-06",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "Sort the trial notes",
+        "status": "available",
+        "summary": "Classify notes from the trial.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-3-ex-06",
+        "estimatedDurationMinutes": 6,
+        "activityType": "Classification",
+        "topics": [
+          "Evaluation"
+        ],
+        "detail": "Classify notes from the trial."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-ex-06-notes",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "classification",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-3-ex-06:notes",
+            "sourceQuestionId": "notes",
+            "prompt": "Classify each note from the Oakfield trial.",
+            "categories": [
+              {
+                "id": "keep",
+                "label": "Keep"
+              },
+              {
+                "id": "change",
+                "label": "Change"
+              },
+              {
+                "id": "later",
+                "label": "Leave for a later increment"
+              }
+            ],
+            "items": [
+              {
+                "id": "item-1",
+                "label": "Tutors found the course they wanted",
+                "correctCategoryId": "keep"
+              },
+              {
+                "id": "item-2",
+                "label": "Tutors could not tell the request had been sent",
+                "correctCategoryId": "change"
+              },
+              {
+                "id": "item-3",
+                "label": "Button text was grey on white",
+                "correctCategoryId": "change"
+              },
+              {
+                "id": "item-4",
+                "label": "A manager asked about taking card payments",
+                "correctCategoryId": "later"
+              },
+              {
+                "id": "item-5",
+                "label": "The course name on the screen matched the published course",
+                "correctCategoryId": "keep"
+              }
+            ],
+            "feedback": {
+              "correct": "Keep what the trial showed working. Change what blocked the question. Payments were not the question.",
+              "incorrect": "Do not put every note in 'change'."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-3-ex-07",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "A sentence for the manager",
+        "status": "available",
+        "summary": "Write a finding a manager can use.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-3-ex-07",
+        "estimatedDurationMinutes": 8,
+        "activityType": "Written response",
+        "topics": [
+          "Communication"
+        ],
+        "detail": "Write a finding a manager can use."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-ex-07-title",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "heading",
+          "content": {
+            "text": "Plain and specific",
+            "level": 2
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-ex-07-manager",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-3-ex-07:manager",
+            "sourceQuestionId": "manager",
+            "prompt": "Write two or three sentences a manager could read. Name the question, the result, and the next increment.",
+            "placeholder": "We asked ... The trial showed ... Next we will ...",
+            "guidance": "Use the confirmation failure. Do not promise the live service.",
+            "minChars": 80
+          }
+        }
+      ]
+    },
+    {
+      "schema": "lp.content.activity",
+      "schemaVersion": "0.1.0",
+      "id": "week-8-lesson-3-ex-08",
+      "version": "0.1.0",
+      "metadata": {
+        "title": "What failure means",
+        "status": "available",
+        "summary": "A failed question is information, not a ruined project.",
+        "href": null,
+        "difficulty": "standard",
+        "familyId": "week-8-lesson-3-ex-08",
+        "estimatedDurationMinutes": 5,
+        "activityType": "Single choice",
+        "topics": [
+          "Evaluation"
+        ],
+        "detail": "A failed question is information, not a ruined project."
+      },
+      "relationships": {
+        "learningOutcomes": [
+          "lo1",
+          "w8-prototype"
+        ],
+        "assignment": "os-formative",
+        "questions": [],
+        "assets": [],
+        "prerequisites": []
+      },
+      "blocks": [
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-lesson-3-ex-08-fail",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "single-choice",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-lesson-3-ex-08:fail",
+            "sourceQuestionId": "fail",
+            "sourceType": "single",
+            "prompt": "The prototype failed its question. What is the professional response?",
+            "options": [
+              {
+                "id": "a",
+                "label": "Hide the result so the client keeps confidence in the team"
+              },
+              {
+                "id": "b",
+                "label": "Record the result, change the failed part, and test that part again"
+              },
+              {
+                "id": "c",
+                "label": "Scrap every Week 7 design decision"
+              },
+              {
+                "id": "d",
+                "label": "Publish the prototype to learners the same evening"
+              }
+            ],
+            "correctOptionId": "b",
+            "feedback": {
+              "correct": "A prototype is there to find this. Record it, change the failed part, and retest.",
+              "incorrect": "Do not hide a failed question, and do not go live on the strength of a failed trial."
+            }
           }
         }
       ]
@@ -30276,17 +32092,17 @@
       "metadata": {
         "title": "Homework: AI policy or AI error",
         "status": "available",
-        "summary": "Find an organisation's public statement on acceptable AI use, or a news example of AI error, and note one implication for software teams.",
+        "summary": "Use a public AI statement or a reported AI error, then record a three-line prompt log for one Oakfield function.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-8-homework-ai-policy",
-        "estimatedDurationMinutes": 20,
+        "estimatedDurationMinutes": 25,
         "activityType": "Independent study",
         "topics": [
           "Generative AI",
           "Professional practice"
         ],
-        "detail": "Find an organisation's public statement on acceptable AI use, or a news example of AI error, and note one implication for software teams."
+        "detail": "Use a public AI statement or a reported AI error, then record a three-line prompt log for one Oakfield function."
       },
       "relationships": {
         "learningOutcomes": [
@@ -30317,6 +32133,18 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
+          "id": "week-8-homework-ai-policy-intro",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "paragraph",
+          "content": {
+            "text": "Find one organisation's public statement on acceptable generative AI use, or one reported case where an AI output caused harm. Then write a prompt log for a single Oakfield function, not a whole system."
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
           "id": "week-8-homework-ai-policy-find",
           "version": "0.1.0",
           "metadata": {},
@@ -30326,8 +32154,10 @@
             "formative": true,
             "questionId": "week-8-homework-ai-policy:find",
             "sourceQuestionId": "find",
-            "prompt": "Name the organisation or news example and what it says or showed.",
-            "placeholder": "Source: ..."
+            "prompt": "Name the source and what it shows about review, limits, or harm.",
+            "placeholder": "Source: ... What it shows: ...",
+            "guidance": "Use a real organisation or a real report. One clear point is enough.",
+            "minChars": 70
           }
         },
         {
@@ -30342,8 +32172,28 @@
             "formative": true,
             "questionId": "week-8-homework-ai-policy:imply",
             "sourceQuestionId": "imply",
-            "prompt": "One implication for a team building Oakfield's service?",
-            "placeholder": "Implication: ..."
+            "prompt": "One implication for the Oakfield booking team.",
+            "placeholder": "Implication: ...",
+            "guidance": "Link the source to review, privacy, or keeping a human responsible.",
+            "minChars": 40
+          }
+        },
+        {
+          "schema": "lp.content.block",
+          "schemaVersion": "0.1.0",
+          "id": "week-8-homework-ai-policy-log",
+          "version": "0.1.0",
+          "metadata": {},
+          "relationships": {},
+          "type": "short-response",
+          "content": {
+            "formative": true,
+            "questionId": "week-8-homework-ai-policy:log",
+            "sourceQuestionId": "log",
+            "prompt": "Three lines for one function you might ask a tool to draft: the prompt, the kind of fault you would look for, and what you would not ask the tool to build.",
+            "placeholder": "Prompt: ... Fault to look for: ... Do not ask for: ...",
+            "guidance": "One function, such as reserve_place. Do not ask for the whole service.",
+            "minChars": 90
           }
         }
       ]

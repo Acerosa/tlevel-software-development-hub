@@ -121,9 +121,9 @@ test("Week 2 taught lessons use the curated 18-exercise activity model", () => {
   assert.equal(week2Total, 55);
 });
 
-test("Weeks 3, 4, 6 and 8 to 22 keep retrieval, main and formative activity ids", () => {
+test("Weeks 3, 4, 6 and 9 to 22 keep retrieval, main and formative activity ids", () => {
   for (let week = 3; week <= 22; week += 1) {
-    if (week === 5 || week === 7) continue;
+    if (week === 5 || week === 7 || week === 8) continue;
     for (let lesson = 1; lesson <= 3; lesson += 1) {
       const session = pkg.sessions.find((item) => item.id === `week-${week}-lesson-${lesson}`);
       assert.deepEqual(session.relationships.activities, [
@@ -133,6 +133,35 @@ test("Weeks 3, 4, 6 and 8 to 22 keep retrieval, main and formative activity ids"
       ]);
     }
   }
+});
+
+test("Week 8 keeps the original three activity ids and adds the prototype and AI review set", () => {
+  const week = pkg.weeks.find((item) => item.id === "week-8");
+  assert.equal(week.metadata.status, "planned");
+  assert.equal(week.metadata.title, "Generative AI and Prototyping");
+  const expected = {
+    "week-8-lesson-1": 9,
+    "week-8-lesson-2": 17,
+    "week-8-lesson-3": 8
+  };
+  let total = 0;
+  for (const [sessionId, count] of Object.entries(expected)) {
+    const session = pkg.sessions.find((item) => item.id === sessionId);
+    const ids = session.relationships.activities;
+    assert.equal(ids.length, count, sessionId);
+    assert.equal(ids[0], `${sessionId}-retrieval`);
+    assert.equal(ids[1], `${sessionId}-main`);
+    assert.equal(ids[2], `${sessionId}-formative`);
+    total += ids.length;
+  }
+  const homework = pkg.sessions.find((item) => item.id === "week-8-homework");
+  assert.deepEqual(homework.relationships.activities, ["week-8-homework-ai-policy"]);
+  assert.equal(homework.metadata.status, "available");
+  total += 1;
+  assert.equal(total, 35);
+  const banned = pkg.activities.find((item) => item.id === "week-8-lesson-2-retrieval");
+  const labels = JSON.stringify(banned);
+  assert.equal(labels.includes("never allowed"), false);
 });
 
 test("Week 5 expanded exercises stay available with unique exercise ids", () => {

@@ -16,6 +16,7 @@ from week1_curriculum import WEEK_1
 from week2_curriculum import WEEK_2
 from week5_curriculum import WEEK_5
 from week7_curriculum import WEEK_7
+from week8_curriculum import WEEK_8
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "tlevel-software-development"
@@ -748,70 +749,7 @@ WEEKS_REST = [
           ("short", "missing", "Who is not represented in those stories, and what harm could that cause?", "Missing: ... Harm: ..."),
       ])),
     WEEK_7,
-    w(8, "Generative AI and Prototyping", "2026-11-02", "analyse-problem",
-      "LO1 / 1.1 — use generative AI appropriately; review AI output against requirements; create and evaluate a prototype",
-      ["lo1"],
-      [("w8-ai-use", "Use generative AI to produce code sections appropriately"), ("w8-ai-review", "Review AI-generated output against requirements"), ("w8-prototype", "Create and evaluate a prototype")],
-      [
-        L("Lesson 1: What a prototype must prove", "Retrieve a Week 7 design decision and identify what a prototype would need to prove to the client.",
-          A("Retrieval: a design to prove", "Retrieve a design decision from Week 7.", "Retrieval", 8, ["Prototype"], [
-              ("h2", "Prove it to the client"),
-              ("short", "prove", "Which design decision would you prototype, and what would 'success' look like for Oakfield staff?", "Decision: ... Success: ..."),
-              ("single", "q1", "A prototype is not the live service because:",
-               [("a", "Prototypes are illegal"), ("b", "It is a learning and communication tool to test a question, not the full secure live system"), ("c", "Clients never look at prototypes"), ("d", "AI always makes it production-ready")],
-               "b", "Tie the prototype to a requirement and a question the client can answer.", "Do not confuse a demo with go-live."),
-          ]),
-          A("Plan the prototype question", "Plan a prototype for one increment.", "Guided learning", 35, ["Prototyping"], [
-              ("h2", "A prototype answers a question"),
-              ("p", "intro", "Teams may use generative AI to speed up work, but they remain accountable for requirements, security and quality. Biased or incorrect AI output can harm users if it is accepted without review."),
-              ("short", "q", "Write the prototype question, the requirement it links to, and who will try it.", "Question: ... Requirement: ... Who: ..."),
-              ("short", "not", "What will this prototype deliberately not prove?", "It will not prove..."),
-              ("t", "SoL Week 8: retrieve design; prototype must be tied to a requirement."),
-          ]),
-          A("Progress check: tied to a requirement", "Check that the prototype is tied to a requirement.", "Progress check", 8, ["Prototype"], [
-              ("h2", "Requirement link"),
-              ("short", "link", "Quote the requirement your prototype is for.", "Requirement: ..."),
-          ])),
-        L("Lesson 2: Reviewing AI-generated output", "Review a supplied AI fragment for correctness, security, bias, licensing and fit to requirements.",
-          A("Retrieval: why human review remains", "Retrieve why AI output still needs human review.", "Retrieval", 8, ["Generative AI"], [
-              ("h2", "Accountable humans"),
-              ("single", "q1", "Why must a developer still review AI-generated code?",
-               [("a", "Because AI is never allowed in T Level"), ("b", "Because the team remains accountable for correctness, security, bias, licensing and requirements"), ("c", "Because AI cannot produce any code"), ("d", "Because clients prefer longer projects")],
-               "b", "Using AI is not the same as trusting AI.", "Keep, change or reject with reasons."),
-              ("short", "harm", "Give one way unreviewed AI output could harm an Oakfield learner.", "Harm: ..."),
-          ]),
-          A("Keep, change or reject", "Review a supplied fragment against acceptance criteria.", "Guided learning", 35, ["AI review", "Security"], [
-              ("h2", "Review a supplied fragment"),
-              ("c", "frag", "Supplied AI fragment (treat as untrusted)", "Python-like sketch: a function `mark_present(name)` that appends the raw name to a public web page and emails the whole class list to whoever calls the function. No authentication. Comments say 'TODO: GDPR later'."),
-              ("short", "review", "Complete a keep / change / reject table for correctness, security, bias, licensing/attribution, and fit to Oakfield requirements.", "Keep: ... Change: ... Reject: ..."),
-              ("short", "sec", "Name one security or bias issue in the fragment.", "Issue: ..."),
-              ("t", "SoL Week 8: supervised AI demonstration and keep/change/reject table. Extension: security or bias in the fragment."),
-          ]),
-          A("Progress check: human review", "Explain why AI output still needs human review.", "Progress check", 8, ["Generative AI"], [
-              ("h2", "Still our responsibility"),
-              ("short", "why", "In two sentences, why is the Oakfield team still responsible for AI-assisted code?", "Because..."),
-          ])),
-        L("Lesson 3: Evaluate the prototype plan", "Record what you would keep, change or reject and state one prototype question the client could answer.",
-          A("Retrieval: client-answerable question", "Retrieve a question a client could answer from a prototype.", "Retrieval", 8, ["Prototype"], [
-              ("h2", "A question the client can answer"),
-              ("short", "ask", "Write one question Oakfield managers or tutors could answer after using your prototype.", "Question: ..."),
-          ]),
-          A("Record the evaluation", "Independent application: evaluation record.", "Independent application", 25, ["Prototype evaluation"], [
-              ("h2", "Evaluate before promising"),
-              ("short", "eval", "What would you keep, change or reject after a tutor trial of a paper or click-through prototype?", "Keep: ... Change: ... Reject: ..."),
-              ("short", "next", "What is the next increment if the prototype fails the question?", "If it fails..."),
-              ("t", "SoL Week 8 independent: record keep/change/reject and one client-answerable question."),
-          ]),
-          A("Progress check: one client question", "Name one prototype question the client could answer.", "Progress check", 8, ["Prototype"], [
-              ("h2", "Client question"),
-              ("short", "q", "Write the question in words a manager would recognise.", "Question: ..."),
-          ])),
-      ],
-      H("Homework: AI policy or AI error", "Find an organisation's public statement on acceptable AI use, or a news example of AI error, and note one implication for software teams.", "ai-policy", 20, ["Generative AI", "Professional practice"], [
-          ("h2", "Independent study"),
-          ("short", "find", "Name the organisation or news example and what it says or showed.", "Source: ..."),
-          ("short", "imply", "One implication for a team building Oakfield's service?", "Implication: ..."),
-      ])),
+    WEEK_8,
     w(9, "Testing Plans and Deployment", "2026-11-09", "analyse-problem",
       "LO1 / 1.1 — plan module, integration, automated and user testing; explain deploy, install, configure and update steps",
       ["lo1"],
@@ -1672,7 +1610,7 @@ def build_activity(week_n: int, lo_ids: list[str], ident: str, spec: dict):
         spec["summary"],
         spec["type"],
         spec["topics"],
-        lo_ids,
+        spec.get("outcomes") or lo_ids,
         spec["minutes"],
         expand_blocks(ident, spec["blocks"]),
         spec.get("difficulty", "standard"),
