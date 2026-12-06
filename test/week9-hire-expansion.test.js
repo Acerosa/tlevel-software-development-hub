@@ -141,7 +141,7 @@ test("Lesson 2 additive set covers TDD and BDD topics", () => {
     "then",
     "behaviour-driven development",
     "fizzbuzz",
-    "does not run your code"
+    "does not execute"
   ]) {
     assert.ok(blob.includes(needle), `missing ${needle}`);
   }
@@ -151,6 +151,10 @@ test("Lesson 2 additive set covers TDD and BDD topics", () => {
   assert.ok(lesson2New.includes("week-9-lesson-2-ex-21"));
   assert.ok(lesson2New.includes("week-9-lesson-2-ex-22"));
   assert.ok(lesson2New.includes("week-9-lesson-2-ex-29"));
+  const ex29 = byId.get("week-9-lesson-2-ex-29");
+  const ex29Sc = ex29.blocks.find((block) => block.type === "single-choice");
+  assert.ok(ex29Sc, "ex-29 uses accepted-answer single-choice, not a length-gated short");
+  assert.equal(ex29Sc.content.correctOptionId, "b");
 });
 
 test("Week 9 additive coding snippets stay honest about non-execution", () => {

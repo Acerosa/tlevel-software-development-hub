@@ -8,6 +8,9 @@ const pkg = JSON.parse(
   fs.readFileSync(path.join(root, "content/tlevel-software-development/package.json"), "utf8")
 );
 
+// Keep catalogue metadata checks here; submit-path coverage lives in
+// test/activity-submit-validation.test.js (mirrors TextResponse + markBlock).
+
 function looksLikeClosedShortAnswer(text) {
   if (!text) return false;
   const trimmed = text.trim();
@@ -22,86 +25,59 @@ function looksLikeCodeModelAnswer(text) {
   if (!trimmed) return false;
   if (/^(if\b|assert\b|def\b|return\b|with\b|expect\s*\()/i.test(trimmed)) return true;
   if (/\breturn\s+['"]/.test(trimmed) && /%|==|!=/.test(trimmed)) return true;
-  if (/^assert\s+\w+/i.test(trimmed)) return true;
   return false;
 }
 
 function expandAnswerVariants(answer) {
   const base = String(answer || "").trim();
   const variants = new Set();
-  if (!base) return [];
   const add = (value) => {
     const next = String(value || "").trim();
     if (next) variants.add(next);
   };
+  if (!base) return [];
   add(base);
   add(base.replace(/\s+/g, " "));
   add(base.replace(/'/g, "\""));
   add(base.replace(/"/g, "'"));
-  // Compact Python comparison / modulo spacing learners often type.
   add(
     base
       .replace(/\s*%\s*/g, "%")
       .replace(/\s*==\s*/g, "==")
-      .replace(/\s*!=\s*/g, "!=")
       .replace(/\s*:\s*/g, ": ")
       .replace(/\s+/g, " ")
   );
-  add(base.replace(/\s*%\s*/g, " % ").replace(/\s+/g, " "));
   return [...variants];
 }
 
 function extractModelAnswers(content) {
   const guidance = String(content.guidance || "").trim();
-  const placeholder = String(content.placeholder || "").trim();
   const answers = [];
-
-  if (!guidance && !placeholder) return answers;
-
-  if (guidance) {
-    // Primary model before parenthetical alternatives: "... (or equivalent...)"
-    const primary = guidance.split(/\s*\(\s*or\b/i)[0].trim();
-    // Also support "Accepted forms include: a; b; c."
-    const acceptedList = guidance.match(/Accepted forms include:\s*(.+?)(?:\. Place|\.\s+[A-Z]|$)/i);
-    if (acceptedList) {
-      for (const part of acceptedList[1].split(/\s*;\s*/)) {
-        const cleaned = part.replace(/^or\s+/i, "").trim();
-        if (cleaned) answers.push(cleaned);
-      }
-    }
-    if (looksLikeCodeModelAnswer(primary) || looksLikeClosedShortAnswer(primary)) {
-      answers.push(primary);
-    }
-    if (looksLikeClosedShortAnswer(guidance) || looksLikeCodeModelAnswer(guidance)) {
-      answers.push(guidance);
-    }
-    // Only treat a bare number as the whole model answer when guidance is that number alone.
-    if (/^\d+(\.\d+)?$/.test(guidance)) {
-      answers.push(guidance);
-    }
+  if (!guidance) return answers;
+  const primary = guidance.split(/\s*\(\s*or\b/i)[0].trim();
+  if (looksLikeCodeModelAnswer(primary) || looksLikeClosedShortAnswer(primary)) {
+    answers.push(primary);
   }
-
-  const blankHint = placeholder.match(/^(?:Blank|Return|Expected):\s*(.+)$/i);
-  if (blankHint) {
-    const hint = blankHint[1].trim();
-    if (hint && !/^\.+$/.test(hint)) answers.push(hint);
+  if (looksLikeClosedShortAnswer(guidance) || looksLikeCodeModelAnswer(guidance)) {
+    answers.push(guidance);
   }
-
-  // Deduplicate while preserving order.
+  if (/^\d+(\.\d+)?$/.test(guidance)) answers.push(guidance);
   return [...new Set(answers.map((item) => item.trim()).filter(Boolean))];
 }
 
-test("short-response minChars never blocks documented model answers or accepted variants", () => {
+function resolveMinChars(content, fallback = 200) {
+  const configured = Number(content?.minChars || content?.minimumCharacters || 0);
+  return configured > 0 ? configured : fallback;
+}
+
+test("short-response minChars never blocks documented closed or code model answers", () => {
   const problems = [];
   for (const activity of pkg.activities) {
     for (const block of activity.blocks || []) {
       if (block.type !== "short-response" && block.type !== "reflection") continue;
       const content = block.content || {};
-      const minChars = Number(content.minChars || content.minimumCharacters || 0);
-      if (!(minChars > 0)) continue;
-
+      const minChars = resolveMinChars(content, block.type === "reflection" ? 500 : 200);
       for (const model of extractModelAnswers(content)) {
-        // Skip long teaching-hint paragraphs that are not themselves submitable answers.
         if (
           !looksLikeClosedShortAnswer(model)
           && !looksLikeCodeModelAnswer(model)
@@ -125,7 +101,7 @@ test("short-response minChars never blocks documented model answers or accepted 
   assert.deepEqual(problems, []);
 });
 
-test("Week 9 hire additive shorts keep usable minChars for numeric, code and short technical answers", () => {
+test("Week 9 hire additive shorts keep usable minChars for numeric and short technical answers", () => {
   const hireIds = pkg.sessions
     .filter((session) => /^week-9-lesson-[123]$/.test(session.id))
     .flatMap((session) => session.relationships.activities)
@@ -137,10 +113,8 @@ test("Week 9 hire additive shorts keep usable minChars for numeric, code and sho
     for (const block of activity.blocks || []) {
       if (block.type !== "short-response") continue;
       const content = block.content || {};
-      const minChars = Number(content.minChars || 0);
-      if (!(minChars > 0)) continue;
-      const models = extractModelAnswers(content);
-      for (const model of models) {
+      const minChars = resolveMinChars(content, 200);
+      for (const model of extractModelAnswers(content)) {
         for (const variant of expandAnswerVariants(model)) {
           if (
             (looksLikeClosedShortAnswer(variant) || looksLikeCodeModelAnswer(variant))
@@ -149,31 +123,11 @@ test("Week 9 hire additive shorts keep usable minChars for numeric, code and sho
             problems.push(`${id}: ${JSON.stringify(variant)} vs minChars ${minChars}`);
           }
         }
-      }
-      const guidance = String(content.guidance || "").trim();
-      if (/^\d+(\.\d+)?$/.test(guidance) && minChars > guidance.length) {
-        problems.push(`${id}: numeric guidance ${guidance} blocked by minChars ${minChars}`);
+        if (looksLikeCodeModelAnswer(model)) {
+          problems.push(`${id}: closed code model remains on short-response`);
+        }
       }
     }
   }
   assert.deepEqual(problems, []);
-});
-
-test("regression: FizzBuzz written model answers are not blocked by minChars", () => {
-  const activity = pkg.activities.find((item) => item.id === "week-9-lesson-2-ex-29");
-  assert.ok(activity);
-  const block = activity.blocks.find((item) => item.type === "short-response");
-  const minChars = Number(block.content.minChars || 0);
-  const variants = [
-    "if n % 15 == 0: return 'FizzBuzz'",
-    'if n % 15 == 0: return "FizzBuzz"',
-    "if n%15==0: return 'FizzBuzz'",
-    "if n % 3 == 0 and n % 5 == 0: return 'FizzBuzz'"
-  ];
-  for (const variant of variants) {
-    assert.ok(
-      variant.length >= minChars,
-      `${JSON.stringify(variant)} length ${variant.length} < minChars ${minChars}`
-    );
-  }
 });

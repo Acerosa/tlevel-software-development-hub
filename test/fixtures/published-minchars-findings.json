@@ -1,0 +1,81 @@
+{
+  "auditedPublishedActivities": 493,
+  "highMediumCount": 2,
+  "findings": [
+    {
+      "severity": "medium",
+      "id": "week-10-lesson-1-ex-05",
+      "blockId": "week-10-lesson-1-ex-05-read",
+      "issue": "closed-answer style prompt with minChars 50",
+      "min": 50,
+      "prompt": "What does this status tell you, and what command would you run next in PowerShell to stage register.py?"
+    },
+    {
+      "severity": "medium",
+      "id": "week-10-lesson-1-ex-09",
+      "blockId": "week-10-lesson-1-ex-09-branch",
+      "issue": "closed-answer style prompt with minChars 60",
+      "min": 60,
+      "prompt": "You will change the confirmation text while a teammate fixes empty submit on main. Why create a branch, and what command starts one called fix-confirmation?"
+    }
+  ],
+  "lowRiskNotes": [
+    {
+      "severity": "low",
+      "id": "week-6-lesson-1-retrieval",
+      "blockId": "week-6-lesson-1-retrieval-facts",
+      "issue": "\"Name one...\" prompt inherits default minChars 200",
+      "min": 200,
+      "prompt": "Name one constraint, one in-scope need and one milestone that could slip."
+    },
+    {
+      "severity": "low",
+      "id": "week-12-lesson-2-formative",
+      "blockId": "week-12-lesson-2-formative-place",
+      "issue": "\"Name one...\" prompt inherits default minChars 200",
+      "min": 200,
+      "prompt": "Name one QA activity that belongs before coding finishes."
+    },
+    {
+      "severity": "low",
+      "id": "week-13-lesson-1-formative",
+      "blockId": "week-13-lesson-1-formative-char",
+      "issue": "\"Name one...\" prompt inherits default minChars 200",
+      "min": 200,
+      "prompt": "Name one Agile characteristic besides 'working software', that still produces evidence for Task 1."
+    },
+    {
+      "severity": "low",
+      "id": "week-14-lesson-2-retrieval",
+      "blockId": "week-14-lesson-2-retrieval-waste",
+      "issue": "\"Name one...\" prompt inherits default minChars 200",
+      "min": 200,
+      "prompt": "Name one waste in Oakfield's current process (for example retyping registers)."
+    },
+    {
+      "severity": "low",
+      "id": "week-18-lesson-1-formative",
+      "blockId": "week-18-lesson-1-formative-m",
+      "issue": "\"Name one...\" prompt inherits default minChars 200",
+      "min": 200,
+      "prompt": "Name one method you will actually use this week."
+    },
+    {
+      "severity": "low",
+      "id": "week-18-lesson-2-retrieval",
+      "blockId": "week-18-lesson-2-retrieval-duty",
+      "issue": "\"Name one...\" prompt inherits default minChars 200",
+      "min": 200,
+      "prompt": "Name one legal and one ethical issue already in the Oakfield file."
+    },
+    {
+      "severity": "low",
+      "id": "week-19-lesson-2-formative",
+      "blockId": "week-19-lesson-2-formative-fail",
+      "issue": "\"Name one...\" prompt inherits default minChars 200",
+      "min": 200,
+      "prompt": "Name one handover that would fail if skipped, and who is harmed."
+    }
+  ],
+  "note": "Read-only audit. High/medium = likely length-gate defects. Low = inherited default gates on brief naming prompts; not modified."
+}

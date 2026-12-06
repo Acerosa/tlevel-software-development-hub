@@ -32611,20 +32611,20 @@
     "id": "week-9-lesson-2-ex-29",
     "version": "0.1.0",
     "metadata": {
-      "title": "Write the missing FizzBuzz behaviour",
+      "title": "Choose the missing FizzBuzz behaviour",
       "status": "available",
-      "summary": "Implement the missing case in writing. Not executed here.",
+      "summary": "Select a correct combined check. Interpretation only.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-29",
       "estimatedDurationMinutes": 7,
-      "activityType": "Written response",
+      "activityType": "Single choice",
       "topics": [
         "TDD",
         "FizzBuzz",
         "Code interpretation"
       ],
-      "detail": "Implement the missing case in writing. Not executed here."
+      "detail": "Select a correct combined check. Interpretation only."
     },
     "relationships": {
       "learningOutcomes": [
@@ -32646,7 +32646,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Python FizzBuzz (written answer only; this week page does not run your code). Current body handles multiples of 3 as Fizz and multiples of 5 as Buzz, but 15 still returns Fizz. Tests expect 15 to return FizzBuzz."
+          "text": "Python FizzBuzz (interpretation only; this week page does not execute code). Current body handles multiples of 3 as Fizz and multiples of 5 as Buzz, but 15 still returns Fizz. Tests expect 15 to return FizzBuzz. Equivalent correct forms include n % 15 == 0 or n % 3 == 0 and n % 5 == 0, with either quote style, placed before the separate branches."
         }
       },
       {
@@ -32656,15 +32656,36 @@
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "short-response",
+        "type": "single-choice",
         "content": {
           "formative": true,
           "questionId": "week-9-lesson-2-ex-29:impl",
           "sourceQuestionId": "impl",
-          "prompt": "Write the missing condition and return that should come before the Fizz-only and Buzz-only branches.",
-          "placeholder": "if ...: return ...",
-          "guidance": "Accepted forms include: if n % 15 == 0: return 'FizzBuzz'; if n % 15 == 0: return \"FizzBuzz\"; if n%15==0: return 'FizzBuzz'; or if n % 3 == 0 and n % 5 == 0: return 'FizzBuzz'. Place the combined check before the separate Fizz and Buzz branches.",
-          "minChars": 20
+          "sourceType": "single",
+          "prompt": "Which missing line correctly implements the combined case before the Fizz-only and Buzz-only branches?",
+          "options": [
+            {
+              "id": "a",
+              "label": "if n % 3 == 0: return 'Fizz'"
+            },
+            {
+              "id": "b",
+              "label": "if n % 15 == 0: return 'FizzBuzz'"
+            },
+            {
+              "id": "c",
+              "label": "if n % 5 == 0: return 'Buzz'"
+            },
+            {
+              "id": "d",
+              "label": "return 'FizzBuzz' with no condition"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "A combined check such as n % 15 == 0 (equally valid: n % 3 == 0 and n % 5 == 0), returning FizzBuzz, must come before the separate Fizz and Buzz branches. Spacing and quote style may vary; the combined rule is what matters.",
+            "incorrect": "A Fizz-only or Buzz-only branch, or an unconditional return, leaves 15 failing."
+          }
         }
       }
     ]
