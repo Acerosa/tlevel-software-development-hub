@@ -752,7 +752,7 @@ L2_EXTRA = [
         ["TDD"],
         (
             "p",
-            "lib",
+            "ctx",
             "Small library system: fine is 0.20 per overdue day, maximum fine 5.00. No Equipment Hire rules apply here.",
         ),
         (
