@@ -52,8 +52,8 @@ const PRESERVED_BUMPED = [
   "week-11-homework-job-ad"
 ];
 
-test("package 0.4.50 bumps revised Weeks 8 to 11 activities to 0.2.0", () => {
-  assert.equal(pkg.version, "0.4.50");
+test("package 0.4.54 keeps revised Weeks 8 to 11 activities on 0.2.0", () => {
+  assert.equal(pkg.version, "0.4.54");
   const byId = new Map(pkg.activities.map((item) => [item.id, item]));
   for (const id of PRESERVED_BUMPED) {
     const activity = byId.get(id);

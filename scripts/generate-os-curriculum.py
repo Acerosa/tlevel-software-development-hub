@@ -27,12 +27,16 @@ SCHEMA = "0.1.0"
 # 0.4.32 to 0.4.46 changed visibility only. 0.4.47 published the Week 7
 # activities (5 November 2026). 0.4.48 is the Weeks 8 to 11 content
 # publication. Do not reuse 0.4.48 for a visibility-only bump.
+# 0.4.50 remounted Weeks 8 to 11 marking. Live catalogue reached 0.4.53 with
+# Weeks 8 to 11 available. 0.4.54 adds Week 9 Equipment Hire activities.
 # Answers and teacher notes stay in this authoring copy.
-PACKAGE_VERSION = "0.4.50"
+PACKAGE_VERSION = "0.4.54"
 
-# Weeks available to learners in live package 0.4.47.
+# Reconciled with live publication 0.4.53 (Weeks 8 to 11 available).
+# Visibility still lives in the published package metadata that the hub
+# overlays at runtime. This set must not hide weeks that are already live.
 # Admin can still override visibility without a git commit.
-POSTED_TEACHING_WEEKS = frozenset({1, 2, 3, 4, 5, 6, 7, 8})
+POSTED_TEACHING_WEEKS = frozenset({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11})
 
 # Sessions that stay planned inside an available week (live 0.4.47).
 HELD_SESSION_IDS = frozenset({
@@ -1407,6 +1411,44 @@ def foundations_from_existing():
     return kept
 
 
+def week9_hire_refresh_ids() -> set[str]:
+    """Additive Week 9 ids that are owned by week9_hire_extension.py source."""
+    from week9_hire_extension import L1_EXTRA, L2_EXTRA, L3_EXTRA
+
+    ids: set[str] = set()
+    for lesson, extras in ((1, L1_EXTRA), (2, L2_EXTRA), (3, L3_EXTRA)):
+        for spec in extras:
+            ids.add(f"week-9-lesson-{lesson}-{spec['id']}")
+    return ids
+
+
+def preserve_existing_activities(activities: list) -> list:
+    """Keep published activity documents for existing ids (additive packages only).
+
+    Existing published ids keep their committed blocks, marking definitions,
+    feedback and versions. Additive Week 9 hire-extension ids are always
+    regenerated from source so authoring fixes can land without a version bump
+    before first publication.
+    """
+    path = CONTENT / "activities.json"
+    if not path.exists():
+        return activities
+    previous = {
+        str(item.get("id")): item
+        for item in json.loads(path.read_text(encoding="utf-8"))
+    }
+    refresh = week9_hire_refresh_ids()
+    merged = []
+    for activity in activities:
+        ident = str(activity.get("id"))
+        prior = previous.get(ident)
+        if prior is not None and ident not in refresh:
+            merged.append(prior)
+        else:
+            merged.append(activity)
+    return merged
+
+
 def week_html(n: int, title: str) -> str:
     return f"""<!DOCTYPE html>
 <html lang="en-GB">
@@ -1573,6 +1615,7 @@ def build_content():
     package_index["version"] = PACKAGE_VERSION
     # Keep full catalogue blocks in the bundled package so week pages can render
     # InteractiveActivity inline (L2E pattern). Do not slim week activities to metadata.
+    activities = preserve_existing_activities(activities)
     package = {
         "schema": "lp.content.package",
         "schemaVersion": SCHEMA,
