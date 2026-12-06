@@ -1411,12 +1411,24 @@ def foundations_from_existing():
     return kept
 
 
+def week9_hire_refresh_ids() -> set[str]:
+    """Additive Week 9 ids that are owned by week9_hire_extension.py source."""
+    from week9_hire_extension import L1_EXTRA, L2_EXTRA, L3_EXTRA
+
+    ids: set[str] = set()
+    for lesson, extras in ((1, L1_EXTRA), (2, L2_EXTRA), (3, L3_EXTRA)):
+        for spec in extras:
+            ids.add(f"week-9-lesson-{lesson}-{spec['id']}")
+    return ids
+
+
 def preserve_existing_activities(activities: list) -> list:
     """Keep published activity documents for existing ids (additive packages only).
 
-    New ids come from the generator. Existing ids keep their committed blocks,
-    marking definitions, feedback and versions so regeneration cannot silently
-    rewrite live catalogue content.
+    Existing published ids keep their committed blocks, marking definitions,
+    feedback and versions. Additive Week 9 hire-extension ids are always
+    regenerated from source so authoring fixes can land without a version bump
+    before first publication.
     """
     path = CONTENT / "activities.json"
     if not path.exists():
@@ -1425,10 +1437,15 @@ def preserve_existing_activities(activities: list) -> list:
         str(item.get("id")): item
         for item in json.loads(path.read_text(encoding="utf-8"))
     }
+    refresh = week9_hire_refresh_ids()
     merged = []
     for activity in activities:
-        prior = previous.get(str(activity.get("id")))
-        merged.append(prior if prior is not None else activity)
+        ident = str(activity.get("id"))
+        prior = previous.get(ident)
+        if prior is not None and ident not in refresh:
+            merged.append(prior)
+        else:
+            merged.append(activity)
     return merged
 
 

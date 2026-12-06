@@ -121,3 +121,57 @@ test("catalogue totals and Week 9 progress-unit growth are explicit", () => {
   assert.equal(week9.length, 91);
   assert.equal(progressUnits, 96);
 });
+
+test("Lesson 2 additive set covers TDD and BDD topics", () => {
+  const byId = new Map(pkg.activities.map((item) => [item.id, item]));
+  const lesson2New = pkg.sessions
+    .find((item) => item.id === "week-9-lesson-2")
+    .relationships.activities
+    .filter((id) => !EXISTING_WEEK9.includes(id));
+  const blob = JSON.stringify(lesson2New.map((id) => byId.get(id))).toLowerCase();
+  for (const needle of [
+    "test-driven development",
+    "red",
+    "green",
+    "refactor",
+    "pytest.raises",
+    "given",
+    "when",
+    "then",
+    "behaviour-driven development",
+    "fizzbuzz"
+  ]) {
+    assert.ok(blob.includes(needle), `missing ${needle}`);
+  }
+  assert.ok(lesson2New.includes("week-9-lesson-2-ex-13"));
+  assert.ok(lesson2New.includes("week-9-lesson-2-ex-21"));
+  assert.ok(lesson2New.includes("week-9-lesson-2-ex-22"));
+});
+
+test("Week 9 additive coding snippets stay honest about non-execution", () => {
+  const byId = new Map(pkg.activities.map((item) => [item.id, item]));
+  const newIds = pkg.sessions
+    .filter((session) => /^week-9-lesson-[123]$/.test(session.id))
+    .flatMap((session) => session.relationships.activities)
+    .filter((id) => !EXISTING_WEEK9.includes(id));
+  const withSnippet = newIds.filter((id) => {
+    const text = JSON.stringify(byId.get(id)).toLowerCase();
+    return (
+      text.includes("interpretation only")
+      || text.includes("pytest.raises")
+      || text.includes("expect(apply")
+      || text.includes("assert calc_")
+      || text.includes("def calc_hire_cost")
+      || text.includes("function applydurationdiscount")
+    );
+  });
+  assert.ok(withSnippet.length >= 4);
+  for (const id of withSnippet) {
+    const text = JSON.stringify(byId.get(id)).toLowerCase();
+    const honest =
+      text.includes("interpretation only")
+      || text.includes("does not execute")
+      || text.includes("not executed");
+    assert.ok(honest, `${id} must not imply live browser execution`);
+  }
+});

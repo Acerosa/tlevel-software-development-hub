@@ -29383,7 +29383,7 @@
           "prompt": "Give two reasons to test the booking and deposit logic throughout development, not only at the end.",
           "placeholder": "1. ... 2. ...",
           "guidance": "Defects found early cost less to fix. Integration between availability and booking is harder to diagnose late.",
-          "minChars": 70
+          "minChars": 60
         }
       }
     ]
@@ -29522,11 +29522,11 @@
           "options": [
             {
               "id": "a",
-              "label": "Whether the shop floor looks tidy before opening"
+              "label": "Whether create_booking, the till printer and the confirmation email all agree after a full hire"
             },
             {
               "id": "b",
-              "label": "Whether the customer, till printer and email all agree after a booking"
+              "label": "Whether calc_deposit still works after the shop changes its opening hours in the rota spreadsheet"
             },
             {
               "id": "c",
@@ -29534,13 +29534,13 @@
             },
             {
               "id": "d",
-              "label": "Whether the managing director likes the brand colour"
+              "label": "Whether staff prefer the wording on the deposit confirmation screen"
             }
           ],
           "correctOptionId": "c",
           "feedback": {
-            "correct": "A module test checks one function's behaviour with a known input and expected output.",
-            "incorrect": "Avoid checks that need the whole shop workflow."
+            "correct": "A module test checks one function with a known input and expected output, without the whole workflow.",
+            "incorrect": "End-to-end paths and opinions are not module tests of calc_deposit."
           }
         }
       }
@@ -29586,7 +29586,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Python (interpretation only; this hub page does not execute the snippet): def calc_hire_cost(days, daily_rate): return days * daily_rate"
+          "text": "Python (interpretation only; this week page does not execute code): def calc_hire_cost(days, daily_rate): return days * daily_rate"
         }
       },
       {
@@ -29604,7 +29604,7 @@
           "prompt": "What should calc_hire_cost(4, 25) return, and what should happen to daily_rate?",
           "placeholder": "Return: ... daily_rate: ...",
           "guidance": "100. daily_rate stays 25.",
-          "minChars": 40
+          "minChars": 20
         }
       }
     ]
@@ -29652,29 +29652,29 @@
           "questionId": "week-9-lesson-1-ex-17:int",
           "sourceQuestionId": "int",
           "sourceType": "single",
-          "prompt": "calc_hire_cost returns an integer. create_booking expects hire_cost as a string with two decimal places. Both unit tests pass with their own fixtures. What risk remains?",
+          "prompt": "calc_hire_cost returns an integer. create_booking expects hire_cost as a string with two decimal places. Both unit suites pass with their own fixtures. What risk remains?",
           "options": [
             {
               "id": "a",
-              "label": "No risk, because each unit test passed"
-            },
-            {
-              "id": "b",
               "label": "An integration failure when the integer is passed into create_booking without formatting"
             },
             {
+              "id": "b",
+              "label": "No risk remains, because green unit suites prove the joined product"
+            },
+            {
               "id": "c",
-              "label": "Only a branding risk on the receipt paper"
+              "label": "Only a presentation risk that currency symbols look different on screen"
             },
             {
               "id": "d",
-              "label": "A risk that the kettle in the staff room will boil dry"
+              "label": "A risk that unit tests will start failing for unrelated arithmetic"
             }
           ],
-          "correctOptionId": "b",
+          "correctOptionId": "a",
           "feedback": {
             "correct": "Modules can pass alone and still disagree on data shape when joined.",
-            "incorrect": "Integration looks for incompatible contracts between components."
+            "incorrect": "Green unit tests do not prove contracts between components."
           }
         }
       }
@@ -29725,7 +29725,7 @@
           "prompt": "Booking create_booking calls is_available(equipment_id, start, end). Write one dependency-caused failure and one module test that would still pass.",
           "placeholder": "Integration failure: ... Module still green: ...",
           "guidance": "Failure: create_booking saves even when is_available is false because the return value is ignored. Module: is_available itself still returns false correctly.",
-          "minChars": 80
+          "minChars": 70
         }
       }
     ]
@@ -29777,25 +29777,25 @@
           "options": [
             {
               "id": "a",
-              "label": "A pure module failure inside is_available"
-            },
-            {
-              "id": "b",
               "label": "An integration failure in how create_booking uses is_available"
             },
             {
+              "id": "b",
+              "label": "A pure module failure inside is_available's date comparison"
+            },
+            {
               "id": "c",
-              "label": "A printer toner problem"
+              "label": "A configuration-only failure in network settings"
             },
             {
               "id": "d",
               "label": "A pass, because each separate suite was green"
             }
           ],
-          "correctOptionId": "b",
+          "correctOptionId": "a",
           "feedback": {
             "correct": "The modules look fine in isolation. The join is wrong.",
-            "incorrect": "Do not blame the printer for a booking logic fault."
+            "incorrect": "Do not treat separate green suites as proof of the combined path."
           }
         }
       }
@@ -29940,22 +29940,22 @@
           "options": [
             {
               "id": "a",
-              "label": "Whether the shop plays music"
+              "label": "hire_days=10, because larger discounts always need a separate test"
             },
             {
               "id": "b",
-              "label": "The colour of the deposit receipt"
+              "label": "hire_days=6, the last day with no duration discount"
             },
             {
               "id": "c",
-              "label": "The founder's favourite equipment brand"
+              "label": "hire_days=2, because every even day must be listed"
             },
             {
               "id": "d",
-              "label": "hire_days=6, the last day with no duration discount"
+              "label": "hire_days=100, because invalid extremes replace nearby boundaries"
             }
           ],
-          "correctOptionId": "d",
+          "correctOptionId": "b",
           "feedback": {
             "correct": "6 is the edge just below the discount threshold and often hides off-by-one faults.",
             "incorrect": "Boundaries sit next to the rule change, not only on the happy day."
@@ -30009,7 +30009,7 @@
           "prompt": "Write one test case for booking equipment that is already hired on the requested dates: purpose, input, expected result.",
           "placeholder": "Purpose: ... Input: ... Expected: ...",
           "guidance": "Purpose: refuse overlapping hire. Input: equipment already booked for those dates. Expected: booking rejected and availability unchanged.",
-          "minChars": 80
+          "minChars": 70
         }
       }
     ]
@@ -30148,7 +30148,7 @@
             },
             {
               "id": "b",
-              "label": "Checking the shop's holiday rota font"
+              "label": "Checking that hire_days=0 is rejected"
             },
             {
               "id": "c",
@@ -30156,12 +30156,12 @@
             },
             {
               "id": "d",
-              "label": "Asking whether the logo uses serif type"
+              "label": "Checking that the equipment name field accepts letters"
             }
           ],
           "correctOptionId": "c",
           "feedback": {
-            "correct": "Time-to-complete is a non-functional performance need. Deposit arithmetic is functional.",
+            "correct": "Time-to-complete is a non-functional performance need. The others check functional rules.",
             "incorrect": "Match the test to the kind of requirement."
           }
         }
@@ -30225,7 +30225,7 @@
           "prompt": "Write the missing expected result and the outcome for this actual result.",
           "placeholder": "Expected: ... Outcome: ...",
           "guidance": "Expected: 126 after 10 percent discount on 140. Outcome: fail.",
-          "minChars": 60
+          "minChars": 40
         }
       }
     ]
@@ -30277,15 +30277,15 @@
           "options": [
             {
               "id": "a",
-              "label": "The phrase 'try a few bookings until it feels right'"
+              "label": "A note to try a few bookings until the result feels right"
             },
             {
               "id": "b",
-              "label": "A note that the tester was hungry"
+              "label": "A reminder to use whichever equipment is nearest the counter"
             },
             {
               "id": "c",
-              "label": "A reminder to use whichever equipment is nearest the door"
+              "label": "A comment that the tester was interrupted once"
             },
             {
               "id": "d",
@@ -30295,7 +30295,7 @@
           "correctOptionId": "d",
           "feedback": {
             "correct": "Reproducible plans name precise inputs and expected stored results.",
-            "incorrect": "Vague 'feelings' are not a plan."
+            "incorrect": "Vague feelings and unstated equipment choices are not a plan."
           }
         }
       }
@@ -30348,7 +30348,7 @@
           "options": [
             {
               "id": "a",
-              "label": "Fail, because no booking was created"
+              "label": "Fail, because no booking was created for the customer"
             },
             {
               "id": "b",
@@ -30430,7 +30430,7 @@
           "prompt": "The rule is 10 percent off when hire_days is 7 or more. What is wrong, and which boundary input exposes it?",
           "placeholder": "Fault: ... Exposing input: ...",
           "guidance": "Uses > 7 instead of >= 7. hire_days=7 still pays full price.",
-          "minChars": 70
+          "minChars": 50
         }
       }
     ]
@@ -30563,7 +30563,7 @@
           "prompt": "In four short lines, name one module test, one integration test, one boundary input, and one expected result for refusing an overlapping hire.",
           "placeholder": "Module: ... Integration: ... Boundary: ... Expected: ...",
           "guidance": "Keep each line specific to Equipment Hire, not a slogan.",
-          "minChars": 90
+          "minChars": 70
         }
       }
     ]
@@ -31324,7 +31324,7 @@
     "metadata": {
       "title": "Manual versus automated for hire checks",
       "status": "available",
-      "summary": "Choose when automation fits.",
+      "summary": "Choose when automation fits a stable hire rule.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-12",
@@ -31333,7 +31333,7 @@
       "topics": [
         "Manual vs automated"
       ],
-      "detail": "Choose when automation fits."
+      "detail": "Choose when automation fits a stable hire rule."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31377,24 +31377,24 @@
           "options": [
             {
               "id": "a",
-              "label": "Whether a new counter assistant feels welcomed on day one"
-            },
-            {
-              "id": "b",
               "label": "Whether calc_deposit(hire_cost) returns 20 percent on every build"
             },
             {
+              "id": "b",
+              "label": "Whether a new starter finds the booking screens intuitive on first use"
+            },
+            {
               "id": "c",
-              "label": "Whether the shop window display looks seasonal"
+              "label": "Whether counter staff prefer the new receipt layout aesthetically"
             },
             {
               "id": "d",
-              "label": "Whether a customer enjoyed the conversation"
+              "label": "Whether a customer felt welcomed during the handover conversation"
             }
           ],
-          "correctOptionId": "b",
+          "correctOptionId": "a",
           "feedback": {
-            "correct": "Stable calculation rules are strong automation candidates. Feelings and window dressing are not.",
+            "correct": "Stable calculation rules are strong automation candidates. First impressions and taste need people.",
             "incorrect": "Automate repeatable rules; keep human judgement for experience."
           }
         }
@@ -31407,18 +31407,18 @@
     "id": "week-9-lesson-2-ex-13",
     "version": "0.1.0",
     "metadata": {
-      "title": "Pros and cons of automated hire tests",
+      "title": "TDD cycle: Red, Green, Refactor",
       "status": "available",
-      "summary": "Balance speed with what automation misses.",
+      "summary": "Order the Test-Driven Development (TDD) steps.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-13",
       "estimatedDurationMinutes": 6,
-      "activityType": "Written response",
+      "activityType": "Matching",
       "topics": [
-        "Manual vs automated"
+        "TDD"
       ],
-      "detail": "Balance speed with what automation misses."
+      "detail": "Order the Test-Driven Development (TDD) steps."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31434,19 +31434,53 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-13-pros",
+        "id": "week-9-lesson-2-ex-13-tdd",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "short-response",
+        "type": "drag-drop",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-13:pros",
-          "sourceQuestionId": "pros",
-          "prompt": "Give one advantage and one limitation of automating Equipment Hire deposit checks.",
-          "placeholder": "Advantage: ... Limitation: ...",
-          "guidance": "Advantage: fast repeat after each change. Limitation: it will not notice unclear wording on the deposit screen.",
-          "minChars": 70
+          "questionId": "week-9-lesson-2-ex-13:tdd",
+          "sourceQuestionId": "tdd",
+          "prompt": "Match each Test-Driven Development (TDD) step to its place in the cycle.",
+          "items": [
+            {
+              "id": "s1",
+              "label": "Write a failing test for the next small behaviour"
+            },
+            {
+              "id": "s2",
+              "label": "Write the minimum code that makes the test pass"
+            },
+            {
+              "id": "s3",
+              "label": "Clean the design without changing behaviour"
+            }
+          ],
+          "targets": [
+            {
+              "id": "red",
+              "label": "Red"
+            },
+            {
+              "id": "green",
+              "label": "Green"
+            },
+            {
+              "id": "refactor",
+              "label": "Refactor"
+            }
+          ],
+          "correct": {
+            "s1": "red",
+            "s2": "green",
+            "s3": "refactor"
+          },
+          "feedback": {
+            "correct": "Red is a failing test first. Green is the smallest pass. Refactor improves structure with tests still green.",
+            "incorrect": "Do not start by rewriting production code with no failing test."
+          }
         }
       }
     ]
@@ -31457,18 +31491,18 @@
     "id": "week-9-lesson-2-ex-14",
     "version": "0.1.0",
     "metadata": {
-      "title": "Name a suitable tool family",
+      "title": "Write the test before the hire discount code",
       "status": "available",
-      "summary": "Match language to a common test runner.",
+      "summary": "Choose the TDD-first move.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-14",
       "estimatedDurationMinutes": 5,
       "activityType": "Single choice",
       "topics": [
-        "Automated testing tools"
+        "TDD"
       ],
-      "detail": "Match language to a common test runner."
+      "detail": "Choose the TDD-first move."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31484,39 +31518,39 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-14-tool",
+        "id": "week-9-lesson-2-ex-14-first",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
         "type": "single-choice",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-14:tool",
-          "sourceQuestionId": "tool",
+          "questionId": "week-9-lesson-2-ex-14:first",
+          "sourceQuestionId": "first",
           "sourceType": "single",
-          "prompt": "The hire cost module is written in Python. Which tool family is the most direct fit for automated unit tests?",
+          "prompt": "You need apply_duration_discount for Equipment Hire. Using Test-Driven Development (TDD), what do you do first?",
           "options": [
             {
               "id": "a",
-              "label": "A paper till roll alone"
+              "label": "Write a failing automated test for hire_days=7 expecting 10 percent off, then implement just enough to pass"
             },
             {
               "id": "b",
-              "label": "A paint program"
+              "label": "Write the full discount function, then invent tests that already pass"
             },
             {
               "id": "c",
-              "label": "pytest"
+              "label": "Deploy to production, then write tests if customers complain"
             },
             {
               "id": "d",
-              "label": "A social media scheduler"
+              "label": "Skip tests because the discount formula looks obvious"
             }
           ],
-          "correctOptionId": "c",
+          "correctOptionId": "a",
           "feedback": {
-            "correct": "pytest is a common Python unit-test runner. The others are not test frameworks for this code.",
-            "incorrect": "Pick the tool that matches the language and job."
+            "correct": "TDD starts with a failing test that describes the next behaviour, then the minimum implementation.",
+            "incorrect": "Writing code first and decorating it with passing tests is not TDD."
           }
         }
       }
@@ -31528,18 +31562,19 @@
     "id": "week-9-lesson-2-ex-15",
     "version": "0.1.0",
     "metadata": {
-      "title": "Vitest and xUnit roles",
+      "title": "Next TDD step for FizzBuzz",
       "status": "available",
-      "summary": "Classify runners by typical language.",
+      "summary": "Identify the next Red step. Interpretation only.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-15",
       "estimatedDurationMinutes": 5,
-      "activityType": "Classification",
+      "activityType": "Single choice",
       "topics": [
-        "Automated testing tools"
+        "TDD",
+        "FizzBuzz"
       ],
-      "detail": "Classify runners by typical language."
+      "detail": "Identify the next Red step. Interpretation only."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31555,50 +31590,51 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-15-runner",
+        "id": "week-9-lesson-2-ex-15-ctx",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "classification",
+        "type": "paragraph",
+        "content": {
+          "text": "FizzBuzz (interpretation only): return Fizz for multiples of 3, Buzz for multiples of 5, FizzBuzz for both, otherwise the number as text. Tests already pass for 1 and 2 returning '1' and '2'."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-15-next",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-15:runner",
-          "sourceQuestionId": "runner",
-          "prompt": "Classify each runner by the language it is most often used with in this course.",
-          "categories": [
+          "questionId": "week-9-lesson-2-ex-15:next",
+          "sourceQuestionId": "next",
+          "sourceType": "single",
+          "prompt": "What is the best next Test-Driven Development (TDD) step?",
+          "options": [
             {
-              "id": "py",
-              "label": "Python"
+              "id": "a",
+              "label": "Add a failing test that 3 returns 'Fizz', then write the smallest code to pass"
             },
             {
-              "id": "js",
-              "label": "JavaScript"
+              "id": "b",
+              "label": "Rewrite the whole function for every rule before adding any new test"
             },
             {
-              "id": "cs",
-              "label": "C#"
+              "id": "c",
+              "label": "Delete the tests for 1 and 2 so the suite stays short"
+            },
+            {
+              "id": "d",
+              "label": "Mark the feature done because two cases already pass"
             }
           ],
-          "items": [
-            {
-              "id": "item-1",
-              "label": "pytest",
-              "correctCategoryId": "py"
-            },
-            {
-              "id": "item-2",
-              "label": "Vitest",
-              "correctCategoryId": "js"
-            },
-            {
-              "id": "item-3",
-              "label": "xUnit",
-              "correctCategoryId": "cs"
-            }
-          ],
+          "correctOptionId": "a",
           "feedback": {
-            "correct": "pytest with Python, Vitest with JavaScript, xUnit with C#.",
-            "incorrect": "Do not mix the runners at random."
+            "correct": "TDD grows one failing behaviour at a time. Multiples of 3 are the next clear rule.",
+            "incorrect": "Do not implement every rule before the next failing test exists."
           }
         }
       }
@@ -31610,16 +31646,17 @@
     "id": "week-9-lesson-2-ex-16",
     "version": "0.1.0",
     "metadata": {
-      "title": "Complete a pytest-style assertion",
+      "title": "Complete a pytest assertion for deposit",
       "status": "available",
       "summary": "Fill the expected value. Interpretation only.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-16",
-      "estimatedDurationMinutes": 6,
-      "activityType": "Written response",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
       "topics": [
-        "Writing automated tests"
+        "Writing automated tests",
+        "pytest"
       ],
       "detail": "Fill the expected value. Interpretation only."
     },
@@ -31643,7 +31680,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Python (interpretation only): assert calc_deposit(200) == ____"
+          "text": "Python pytest style (interpretation only; not executed here): assert calc_deposit(200) == ?"
         }
       },
       {
@@ -31653,15 +31690,36 @@
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "short-response",
+        "type": "single-choice",
         "content": {
           "formative": true,
           "questionId": "week-9-lesson-2-ex-16:fill",
           "sourceQuestionId": "fill",
-          "prompt": "What value belongs in the blank if the deposit is 20 percent?",
-          "placeholder": "Blank: ...",
-          "guidance": "40",
-          "minChars": 20
+          "sourceType": "single",
+          "prompt": "If the deposit is 20 percent of hire cost before discount, which value belongs in the assertion?",
+          "options": [
+            {
+              "id": "a",
+              "label": "20"
+            },
+            {
+              "id": "b",
+              "label": "200"
+            },
+            {
+              "id": "c",
+              "label": "40"
+            },
+            {
+              "id": "d",
+              "label": "160"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "20 percent of 200 is 40.",
+            "incorrect": "Do not assert the original hire cost or an unrelated remainder."
+          }
         }
       }
     ]
@@ -31672,18 +31730,19 @@
     "id": "week-9-lesson-2-ex-17",
     "version": "0.1.0",
     "metadata": {
-      "title": "Spot the incorrect Vitest assertion",
+      "title": "pytest.raises for invalid hire days",
       "status": "available",
-      "summary": "Find the wrong expectation.",
+      "summary": "Choose the assertion that expects an exception.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-17",
       "estimatedDurationMinutes": 5,
       "activityType": "Single choice",
       "topics": [
-        "Writing automated tests"
+        "Writing automated tests",
+        "pytest"
       ],
-      "detail": "Find the wrong expectation."
+      "detail": "Choose the assertion that expects an exception."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31699,14 +31758,109 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-17-bad",
+        "id": "week-9-lesson-2-ex-17-code",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Python (interpretation only). create_booking should raise ValueError when hire_days is 0."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-17-raises",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
         "type": "single-choice",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-17:bad",
+          "questionId": "week-9-lesson-2-ex-17:raises",
+          "sourceQuestionId": "raises",
+          "sourceType": "single",
+          "prompt": "Which pytest form correctly tests that expected exception?",
+          "options": [
+            {
+              "id": "a",
+              "label": "assert create_booking(...) == ValueError"
+            },
+            {
+              "id": "b",
+              "label": "with pytest.raises(ValueError): create_booking(..., hire_days=0)"
+            },
+            {
+              "id": "c",
+              "label": "pytest.expect_error(create_booking)"
+            },
+            {
+              "id": "d",
+              "label": "assert create_booking(..., hire_days=0) is True"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "pytest.raises is the context manager used to assert that a call raises a given exception.",
+            "incorrect": "Comparing the function result to the exception type is not the pytest pattern."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-18",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Spot the incorrect Vitest assertion",
+      "status": "available",
+      "summary": "Find the wrong expectation for the discount rule.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-18",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Writing automated tests"
+      ],
+      "detail": "Find the wrong expectation for the discount rule."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-18-note",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "JavaScript Vitest examples below are interpretation only; this week page does not execute them."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-18-bad",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-18:bad",
           "sourceQuestionId": "bad",
           "sourceType": "single",
           "prompt": "Rule: 10 percent duration discount when hire_days >= 7. Which assertion is incorrect?",
@@ -31740,21 +31894,22 @@
   {
     "schema": "lp.content.activity",
     "schemaVersion": "0.1.0",
-    "id": "week-9-lesson-2-ex-18",
+    "id": "week-9-lesson-2-ex-19",
     "version": "0.1.0",
     "metadata": {
-      "title": "Predict pass or fail for an xUnit-style case",
+      "title": "Refactor without changing behaviour",
       "status": "available",
-      "summary": "Judge the case without running it.",
+      "summary": "Choose the safe refactoring move under TDD.",
       "href": null,
       "difficulty": "standard",
-      "familyId": "week-9-lesson-2-ex-18",
+      "familyId": "week-9-lesson-2-ex-19",
       "estimatedDurationMinutes": 5,
       "activityType": "Single choice",
       "topics": [
-        "Writing automated tests"
+        "TDD",
+        "Refactoring"
       ],
-      "detail": "Judge the case without running it."
+      "detail": "Choose the safe refactoring move under TDD."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31770,90 +31925,40 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-18-pf",
+        "id": "week-9-lesson-2-ex-19-ref",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
         "type": "single-choice",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-18:pf",
-          "sourceQuestionId": "pf",
+          "questionId": "week-9-lesson-2-ex-19:ref",
+          "sourceQuestionId": "ref",
           "sourceType": "single",
-          "prompt": "C# style case (interpretation only): Assert.Equal(20, CalcDeposit(100)); production CalcDeposit wrongly returns 25. What is the result?",
+          "prompt": "All FizzBuzz tests are green. You rename a local variable for clarity. What must stay true?",
           "options": [
             {
               "id": "a",
-              "label": "Pass"
+              "label": "You may change return values if the new names look cleaner"
             },
             {
               "id": "b",
-              "label": "Fail"
+              "label": "You should delete failing tests so refactoring stays easy"
             },
             {
               "id": "c",
-              "label": "The test is skipped because C# cannot assert numbers"
+              "label": "You can skip re-running tests because renames never break logic"
             },
             {
               "id": "d",
-              "label": "Pass, because any deposit above zero is fine"
+              "label": "Behaviour stays the same: the existing tests must still pass after the rename"
             }
           ],
-          "correctOptionId": "b",
+          "correctOptionId": "d",
           "feedback": {
-            "correct": "Expected 20, actual 25. That is a fail.",
-            "incorrect": "Compare expected with actual."
+            "correct": "Refactor improves structure without changing behaviour. The suite is the safety net.",
+            "incorrect": "Changing outcomes or discarding tests is not refactoring."
           }
-        }
-      }
-    ]
-  },
-  {
-    "schema": "lp.content.activity",
-    "schemaVersion": "0.1.0",
-    "id": "week-9-lesson-2-ex-19",
-    "version": "0.1.0",
-    "metadata": {
-      "title": "Suite versus case",
-      "status": "available",
-      "summary": "Separate the collection from one check.",
-      "href": null,
-      "difficulty": "standard",
-      "familyId": "week-9-lesson-2-ex-19",
-      "estimatedDurationMinutes": 5,
-      "activityType": "Written response",
-      "topics": [
-        "Writing automated tests"
-      ],
-      "detail": "Separate the collection from one check."
-    },
-    "relationships": {
-      "learningOutcomes": [
-        "lo1",
-        "w9-automated-user"
-      ],
-      "assignment": "os-formative",
-      "questions": [],
-      "assets": [],
-      "prerequisites": []
-    },
-    "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-19-suite",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "formative": true,
-          "questionId": "week-9-lesson-2-ex-19:suite",
-          "sourceQuestionId": "suite",
-          "prompt": "In one sentence each, what is a test case and what is a test suite for Equipment Hire?",
-          "placeholder": "Case: ... Suite: ...",
-          "guidance": "Case: one expected check such as deposit for 100. Suite: the grouped set of hire calculation tests run together.",
-          "minChars": 60
         }
       }
     ]
@@ -31864,18 +31969,19 @@
     "id": "week-9-lesson-2-ex-20",
     "version": "0.1.0",
     "metadata": {
-      "title": "Interpret a failed suite summary",
+      "title": "Regression after a FizzBuzz change",
       "status": "available",
-      "summary": "Read the output and name the broken behaviour.",
+      "summary": "Select what to re-run after a fix.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-20",
-      "estimatedDurationMinutes": 7,
-      "activityType": "Written response",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
       "topics": [
-        "Interpreting results"
+        "Regression testing",
+        "TDD"
       ],
-      "detail": "Read the output and name the broken behaviour."
+      "detail": "Select what to re-run after a fix."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31891,31 +31997,40 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-20-out",
+        "id": "week-9-lesson-2-ex-20-reg",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Suite HireCosts: 5 passed, 1 failed. Failed: apply_duration_discount_at_seven_days Expected 126 Actual 140"
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-20-read",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
+        "type": "single-choice",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-20:read",
-          "sourceQuestionId": "read",
-          "prompt": "What behaviour failed, and what should you check in the code first?",
-          "placeholder": "Failed behaviour: ... Check first: ...",
-          "guidance": "Seven-day discount not applied. Check the comparison that decides when the discount starts.",
-          "minChars": 70
+          "questionId": "week-9-lesson-2-ex-20:reg",
+          "sourceQuestionId": "reg",
+          "sourceType": "single",
+          "prompt": "You change FizzBuzz so 15 returns 'FizzBuzz'. Which earlier automated checks should you run again?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only a brand-new test for 15; older cases cannot break"
+            },
+            {
+              "id": "b",
+              "label": "The tests for 3 and 5, in case the new branch broke those paths"
+            },
+            {
+              "id": "c",
+              "label": "No tests, because a wording change in one branch is always safe"
+            },
+            {
+              "id": "d",
+              "label": "Only a manual look at the console without assertions"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Regression re-runs nearby behaviour that should still pass after a change.",
+            "incorrect": "New green tests do not replace the older suite."
+          }
         }
       }
     ]
@@ -31926,18 +32041,18 @@
     "id": "week-9-lesson-2-ex-21",
     "version": "0.1.0",
     "metadata": {
-      "title": "Regression after a deposit fix",
+      "title": "BDD Given, When, Then for overlapping hire",
       "status": "available",
-      "summary": "Choose what to re-run.",
+      "summary": "Complete a Behaviour-Driven Development scenario.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-21",
-      "estimatedDurationMinutes": 5,
-      "activityType": "Single choice",
+      "estimatedDurationMinutes": 7,
+      "activityType": "Written response",
       "topics": [
-        "Regression testing"
+        "BDD"
       ],
-      "detail": "Choose what to re-run."
+      "detail": "Complete a Behaviour-Driven Development scenario."
     },
     "relationships": {
       "learningOutcomes": [
@@ -31953,40 +32068,31 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-21-reg",
+        "id": "week-9-lesson-2-ex-21-intro",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "single-choice",
+        "type": "paragraph",
+        "content": {
+          "text": "Behaviour-Driven Development (BDD) often uses Given / When / Then so technical and non-technical people share the behaviour."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-21-gwt",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-21:reg",
-          "sourceQuestionId": "reg",
-          "sourceType": "single",
-          "prompt": "You fix calc_deposit so 100 returns 20. Which earlier automated check should you run again?",
-          "options": [
-            {
-              "id": "a",
-              "label": "Only a survey about the staff-room biscuits"
-            },
-            {
-              "id": "b",
-              "label": "No tests, because deposit cannot affect booking"
-            },
-            {
-              "id": "c",
-              "label": "A brand-new test for the shop's playlist"
-            },
-            {
-              "id": "d",
-              "label": "The overlapping-booking rejection test, in case shared validation helpers changed"
-            }
-          ],
-          "correctOptionId": "d",
-          "feedback": {
-            "correct": "Regression re-runs nearby behaviour that should still pass after a fix.",
-            "incorrect": "Do not assume a local fix is isolated without evidence."
-          }
+          "questionId": "week-9-lesson-2-ex-21:gwt",
+          "sourceQuestionId": "gwt",
+          "prompt": "Write Given, When and Then for refusing an overlapping Equipment Hire booking.",
+          "placeholder": "Given: ... When: ... Then: ...",
+          "guidance": "Given equipment is already booked for those dates. When staff try to create another booking for the same equipment and dates. Then the system refuses and availability stays blocked.",
+          "minChars": 70
         }
       }
     ]
@@ -31997,18 +32103,19 @@
     "id": "week-9-lesson-2-ex-22",
     "version": "0.1.0",
     "metadata": {
-      "title": "Select regression tests after a price-list change",
+      "title": "TDD versus BDD",
       "status": "available",
-      "summary": "Protect stored booking costs.",
+      "summary": "Distinguish the two approaches.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-22",
-      "estimatedDurationMinutes": 6,
-      "activityType": "Written response",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
       "topics": [
-        "Regression testing"
+        "TDD",
+        "BDD"
       ],
-      "detail": "Protect stored booking costs."
+      "detail": "Distinguish the two approaches."
     },
     "relationships": {
       "learningOutcomes": [
@@ -32024,19 +32131,40 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-22-sel",
+        "id": "week-9-lesson-2-ex-22-vs",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
-        "type": "short-response",
+        "type": "single-choice",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-22:sel",
-          "sourceQuestionId": "sel",
-          "prompt": "Daily rates change next month. Name two regression checks that protect already confirmed bookings.",
-          "placeholder": "1. ... 2. ...",
-          "guidance": "Confirmed booking still shows its original hire_cost. Recalculating a historic booking must not rewrite stored cost.",
-          "minChars": 70
+          "questionId": "week-9-lesson-2-ex-22:vs",
+          "sourceQuestionId": "vs",
+          "sourceType": "single",
+          "prompt": "Which statement best separates Test-Driven Development (TDD) from Behaviour-Driven Development (BDD)?",
+          "options": [
+            {
+              "id": "a",
+              "label": "TDD and BDD are identical names for writing UI mock-ups first"
+            },
+            {
+              "id": "b",
+              "label": "TDD is only for manual UAT; BDD is only for database backups"
+            },
+            {
+              "id": "c",
+              "label": "TDD drives design with failing developer tests; BDD describes behaviour in a shared language such as Given/When/Then"
+            },
+            {
+              "id": "d",
+              "label": "BDD replaces all automated tests with customer interviews alone"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "TDD is a developer micro-cycle with Red/Green/Refactor. BDD focuses on shared behaviour examples, often in Given/When/Then form.",
+            "incorrect": "They can work together; they are not the same practice."
+          }
         }
       }
     ]
@@ -32047,12 +32175,158 @@
     "id": "week-9-lesson-2-ex-23",
     "version": "0.1.0",
     "metadata": {
-      "title": "Functional testing versus UAT",
+      "title": "Interpret a failed FizzBuzz pytest summary",
+      "status": "available",
+      "summary": "Read the suite output and name the broken behaviour.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-23",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Interpreting results",
+        "pytest"
+      ],
+      "detail": "Read the suite output and name the broken behaviour."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-23-out",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Suite FizzBuzz: 4 passed, 1 failed. Failed: test_fifteen Expected 'FizzBuzz' Actual 'Fizz'"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-23-read",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-23:read",
+          "sourceQuestionId": "read",
+          "prompt": "What behaviour failed, and what should you check in the code first?",
+          "placeholder": "Failed behaviour: ... Check first: ...",
+          "guidance": "Multiples of both 3 and 5 are not returning FizzBuzz. Check the order of the combined condition versus the Fizz-only branch.",
+          "minChars": 60
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-24",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Library fines: small separate TDD scenario",
+      "status": "available",
+      "summary": "Apply TDD thinking away from hire and FizzBuzz.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-24",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "TDD"
+      ],
+      "detail": "Apply TDD thinking away from hire and FizzBuzz."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-24-lib",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Small library system: fine is 0.20 per overdue day, maximum fine 5.00. No Equipment Hire rules apply here."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-24-lib",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-24:lib",
+          "sourceQuestionId": "lib",
+          "sourceType": "single",
+          "prompt": "Using Test-Driven Development (TDD), which failing test is the best next step after overdue_days=0 returning 0 already passes?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A test that overdue_days=3 returns 0.60"
+            },
+            {
+              "id": "b",
+              "label": "A test that the library website colour scheme matches the brand guide"
+            },
+            {
+              "id": "c",
+              "label": "A test that removes the overdue_days=0 case so the suite stays empty"
+            },
+            {
+              "id": "d",
+              "label": "A production deploy before any further tests"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Grow the next clear behaviour with a failing test: a small positive overdue amount.",
+            "incorrect": "Brand checks and deleting green tests are not the next TDD step."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-25",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Functional testing versus user acceptance testing",
       "status": "available",
       "summary": "Classify the purpose of each activity.",
       "href": null,
       "difficulty": "standard",
-      "familyId": "week-9-lesson-2-ex-23",
+      "familyId": "week-9-lesson-2-ex-25",
       "estimatedDurationMinutes": 6,
       "activityType": "Classification",
       "topics": [
@@ -32074,16 +32348,16 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-23-uat",
+        "id": "week-9-lesson-2-ex-25-uat",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
         "type": "classification",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-23:uat",
+          "questionId": "week-9-lesson-2-ex-25:uat",
           "sourceQuestionId": "uat",
-          "prompt": "Classify each activity.",
+          "prompt": "Classify each activity. Continuous integration (CI) means automated checks run on each change.",
           "categories": [
             {
               "id": "func",
@@ -32097,7 +32371,7 @@
           "items": [
             {
               "id": "item-1",
-              "label": "Assert calc_hire_cost(2, 30) equals 60 in CI",
+              "label": "Automated check that calc_hire_cost(2, 30) equals 60 in continuous integration (CI)",
               "correctCategoryId": "func"
             },
             {
@@ -32117,129 +32391,8 @@
             }
           ],
           "feedback": {
-            "correct": "UAT asks whether real users accept the product against agreed criteria. Automated functional checks prove coded rules.",
+            "correct": "User acceptance testing (UAT) asks whether real users accept the product against agreed criteria. Automated functional checks prove coded rules.",
             "incorrect": "Do not rename every check as UAT."
-          }
-        }
-      }
-    ]
-  },
-  {
-    "schema": "lp.content.activity",
-    "schemaVersion": "0.1.0",
-    "id": "week-9-lesson-2-ex-24",
-    "version": "0.1.0",
-    "metadata": {
-      "title": "Plan UAT against acceptance criteria",
-      "status": "available",
-      "summary": "Write a short UAT task for Equipment Hire.",
-      "href": null,
-      "difficulty": "standard",
-      "familyId": "week-9-lesson-2-ex-24",
-      "estimatedDurationMinutes": 7,
-      "activityType": "Written response",
-      "topics": [
-        "User acceptance testing"
-      ],
-      "detail": "Write a short UAT task for Equipment Hire."
-    },
-    "relationships": {
-      "learningOutcomes": [
-        "lo1",
-        "w9-automated-user"
-      ],
-      "assignment": "os-formative",
-      "questions": [],
-      "assets": [],
-      "prerequisites": []
-    },
-    "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-24-plan",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "short-response",
-        "content": {
-          "formative": true,
-          "questionId": "week-9-lesson-2-ex-24:plan",
-          "sourceQuestionId": "plan",
-          "prompt": "Write one UAT task linked to the criterion 'staff can refuse an overlapping hire without help from a developer'. Include the actor and the evidence you will keep.",
-          "placeholder": "Actor: ... Task: ... Evidence: ...",
-          "guidance": "Actor: counter supervisor. Task: attempt an overlapping booking. Evidence: screenshot or note that the refusal appeared and stock stayed blocked.",
-          "minChars": 80
-        }
-      }
-    ]
-  },
-  {
-    "schema": "lp.content.activity",
-    "schemaVersion": "0.1.0",
-    "id": "week-9-lesson-2-ex-25",
-    "version": "0.1.0",
-    "metadata": {
-      "title": "Technical versus non-technical feedback",
-      "status": "available",
-      "summary": "Choose the better audience match.",
-      "href": null,
-      "difficulty": "standard",
-      "familyId": "week-9-lesson-2-ex-25",
-      "estimatedDurationMinutes": 5,
-      "activityType": "Single choice",
-      "topics": [
-        "Feedback"
-      ],
-      "detail": "Choose the better audience match."
-    },
-    "relationships": {
-      "learningOutcomes": [
-        "lo1",
-        "w9-automated-user"
-      ],
-      "assignment": "os-formative",
-      "questions": [],
-      "assets": [],
-      "prerequisites": []
-    },
-    "blocks": [
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-25-aud",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "single-choice",
-        "content": {
-          "formative": true,
-          "questionId": "week-9-lesson-2-ex-25:aud",
-          "sourceQuestionId": "aud",
-          "sourceType": "single",
-          "prompt": "You need feedback on whether the deposit explanation makes sense to customers. Who is the better audience?",
-          "options": [
-            {
-              "id": "a",
-              "label": "Only the database administrator"
-            },
-            {
-              "id": "b",
-              "label": "Counter staff and a small set of customers who are not developers"
-            },
-            {
-              "id": "c",
-              "label": "Only the compiler"
-            },
-            {
-              "id": "d",
-              "label": "Only the package-lock.json file"
-            }
-          ],
-          "correctOptionId": "b",
-          "feedback": {
-            "correct": "Clarity for customers needs non-technical users and the staff who speak to them.",
-            "incorrect": "Match the audience to the question."
           }
         }
       }
@@ -32251,18 +32404,18 @@
     "id": "week-9-lesson-2-ex-26",
     "version": "0.1.0",
     "metadata": {
-      "title": "Open, closed, and leading questions",
+      "title": "Plan UAT against acceptance criteria",
       "status": "available",
-      "summary": "Improve a poor feedback question.",
+      "summary": "Write a short user acceptance testing task for Equipment Hire.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-26",
-      "estimatedDurationMinutes": 6,
+      "estimatedDurationMinutes": 7,
       "activityType": "Written response",
       "topics": [
-        "Feedback"
+        "User acceptance testing"
       ],
-      "detail": "Improve a poor feedback question."
+      "detail": "Write a short user acceptance testing task for Equipment Hire."
     },
     "relationships": {
       "learningOutcomes": [
@@ -32278,31 +32431,19 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-26-bad",
-        "version": "0.1.0",
-        "metadata": {},
-        "relationships": {},
-        "type": "paragraph",
-        "content": {
-          "text": "Poor question asked of counter staff: 'You love the new overlapping-hire warning, don't you?'"
-        }
-      },
-      {
-        "schema": "lp.content.block",
-        "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-26-fix",
+        "id": "week-9-lesson-2-ex-26-plan",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
         "type": "short-response",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-26:fix",
-          "sourceQuestionId": "fix",
-          "prompt": "Rewrite it as one closed question and one open question that are not leading.",
-          "placeholder": "Closed: ... Open: ...",
-          "guidance": "Closed: Did the overlapping-hire warning appear when you expected? Open: What, if anything, was unclear about the warning?",
-          "minChars": 80
+          "questionId": "week-9-lesson-2-ex-26:plan",
+          "sourceQuestionId": "plan",
+          "prompt": "Write one user acceptance testing (UAT) task linked to the criterion 'staff can refuse an overlapping hire without help from a developer'. Include the actor and the evidence you will keep.",
+          "placeholder": "Actor: ... Task: ... Evidence: ...",
+          "guidance": "Actor: counter supervisor. Task: attempt an overlapping booking. Evidence: note or screenshot that the refusal appeared and stock stayed blocked.",
+          "minChars": 70
         }
       }
     ]
@@ -32437,7 +32578,7 @@
           "options": [
             {
               "id": "a",
-              "label": "The logo colour"
+              "label": "The logo colour preference"
             },
             {
               "id": "b",
@@ -32467,18 +32608,18 @@
     "id": "week-9-lesson-2-ex-29",
     "version": "0.1.0",
     "metadata": {
-      "title": "Analyse realistic hire feedback",
+      "title": "Improve a leading feedback question",
       "status": "available",
-      "summary": "Turn notes into actions and retests.",
+      "summary": "Rewrite biased wording.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-29",
-      "estimatedDurationMinutes": 7,
+      "estimatedDurationMinutes": 6,
       "activityType": "Written response",
       "topics": [
-        "Interpreting feedback"
+        "Feedback"
       ],
-      "detail": "Turn notes into actions and retests."
+      "detail": "Rewrite biased wording."
     },
     "relationships": {
       "learningOutcomes": [
@@ -32494,31 +32635,31 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-29-notes",
+        "id": "week-9-lesson-2-ex-29-bad",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Trial notes: 'Booking saved but availability grid still showed the equipment as free until refresh. Happened on two tills. Deposit math looked right.'"
+          "text": "Poor question asked of counter staff: 'You love the new overlapping-hire warning, don't you?'"
         }
       },
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-29-act",
+        "id": "week-9-lesson-2-ex-29-fix",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},
         "type": "short-response",
         "content": {
           "formative": true,
-          "questionId": "week-9-lesson-2-ex-29:act",
-          "sourceQuestionId": "act",
-          "prompt": "State the defect, one likely area to inspect, and one retest after a fix.",
-          "placeholder": "Defect: ... Inspect: ... Retest: ...",
-          "guidance": "Defect: availability not updating with booking. Inspect: events or cache between booking and grid. Retest: book then confirm grid without a manual refresh, plus deposit still correct.",
-          "minChars": 90
+          "questionId": "week-9-lesson-2-ex-29:fix",
+          "sourceQuestionId": "fix",
+          "prompt": "Rewrite it as one closed question and one open question that are not leading.",
+          "placeholder": "Closed: ... Open: ...",
+          "guidance": "Closed: Did the overlapping-hire warning appear when you expected? Open: What, if anything, was unclear about the warning?",
+          "minChars": 70
         }
       }
     ]
@@ -32529,18 +32670,20 @@
     "id": "week-9-lesson-2-ex-30",
     "version": "0.1.0",
     "metadata": {
-      "title": "Consolidation: automated check and UAT evidence",
+      "title": "Consolidation: TDD, BDD and UAT evidence",
       "status": "available",
-      "summary": "Close the lesson with both strands.",
+      "summary": "Close the lesson with all three strands.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-2-ex-30",
       "estimatedDurationMinutes": 8,
       "activityType": "Written response",
       "topics": [
-        "Consolidation"
+        "Consolidation",
+        "TDD",
+        "BDD"
       ],
-      "detail": "Close the lesson with both strands."
+      "detail": "Close the lesson with all three strands."
     },
     "relationships": {
       "learningOutcomes": [
@@ -32565,9 +32708,9 @@
           "formative": true,
           "questionId": "week-9-lesson-2-ex-30:both",
           "sourceQuestionId": "both",
-          "prompt": "Write one automated assertion you would keep for deposit, and one UAT evidence note for refusing an overlapping hire.",
-          "placeholder": "Automated: ... UAT evidence: ...",
-          "guidance": "Be specific to Equipment Hire. Do not invent Pearson mark-scheme wording.",
+          "prompt": "Write one Red-stage Test-Driven Development (TDD) test idea for deposit, one Behaviour-Driven Development (BDD) Given/When/Then line for overlapping hire, and one user acceptance testing (UAT) evidence note.",
+          "placeholder": "TDD: ... BDD: ... UAT evidence: ...",
+          "guidance": "Be specific. Do not invent awarding-organisation mark schemes.",
           "minChars": 80
         }
       }
@@ -33368,22 +33511,22 @@
           "options": [
             {
               "id": "a",
-              "label": "Only writing unit tests on a laptop"
-            },
-            {
-              "id": "b",
               "label": "Making a specific version available to run in a target environment with its configuration"
             },
             {
+              "id": "b",
+              "label": "Only writing unit tests on a developer laptop"
+            },
+            {
               "id": "c",
-              "label": "Choosing a playlist for the shop floor"
+              "label": "Editing the receipt template font before any build exists"
             },
             {
               "id": "d",
-              "label": "Deleting the source repository after the first commit"
+              "label": "Removing the source repository once the first local build succeeds"
             }
           ],
-          "correctOptionId": "b",
+          "correctOptionId": "a",
           "feedback": {
             "correct": "Deployment places a version where it will run, with the settings that environment needs.",
             "incorrect": "Tests alone are not deployment."
@@ -33530,7 +33673,7 @@
           "prompt": "Give one setting that should differ between staging and production for Equipment Hire, and why.",
           "placeholder": "Setting: ... Why: ...",
           "guidance": "Example: production customer personal data must not be copied into staging without controls. Or payment keys differ.",
-          "minChars": 70
+          "minChars": 60
         }
       }
     ]
@@ -33582,25 +33725,25 @@
           "options": [
             {
               "id": "a",
-              "label": "Format the hard drive"
-            },
-            {
-              "id": "b",
-              "label": "Delete package.json"
-            },
-            {
-              "id": "c",
               "label": "npm install"
             },
             {
+              "id": "b",
+              "label": "Remove express from package.json so the error disappears"
+            },
+            {
+              "id": "c",
+              "label": "Change the project folder name so Node looks elsewhere for modules"
+            },
+            {
               "id": "d",
-              "label": "Rename the project to avoid Express"
+              "label": "Copy node_modules from another developer's laptop without checking versions"
             }
           ],
-          "correctOptionId": "c",
+          "correctOptionId": "a",
           "feedback": {
             "correct": "npm install reads package.json and restores node_modules.",
-            "incorrect": "Do not destroy the manifest to silence the error."
+            "incorrect": "Removing the dependency or copying unchecked modules is not the fix."
           }
         }
       }
@@ -33614,7 +33757,7 @@
     "metadata": {
       "title": "npm install versus npm ci",
       "status": "available",
-      "summary": "Choose the safer CI install.",
+      "summary": "Choose the safer continuous integration install.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-9-lesson-3-ex-16",
@@ -33623,7 +33766,7 @@
       "topics": [
         "Package managers"
       ],
-      "detail": "Choose the safer CI install."
+      "detail": "Choose the safer continuous integration install."
     },
     "relationships": {
       "learningOutcomes": [
@@ -33649,26 +33792,26 @@
           "questionId": "week-9-lesson-3-ex-16:ci",
           "sourceQuestionId": "ci",
           "sourceType": "single",
-          "prompt": "The hire pipeline must install exact versions from package-lock.json in a clean environment. Which command is the better fit?",
+          "prompt": "The hire pipeline must install exact versions from package-lock.json in a clean continuous integration (CI) environment. Which command is the better fit?",
           "options": [
             {
               "id": "a",
-              "label": "npm install with whatever versions feel lucky"
+              "label": "npm ci"
             },
             {
               "id": "b",
-              "label": "Skipping install because a laptop once worked"
+              "label": "npm install with whatever versions resolve today"
             },
             {
               "id": "c",
-              "label": "Copying node_modules from a USB stick of unknown origin"
+              "label": "Skipping install because a laptop once worked"
             },
             {
               "id": "d",
-              "label": "npm ci"
+              "label": "Copying node_modules from an unknown machine image"
             }
           ],
-          "correctOptionId": "d",
+          "correctOptionId": "a",
           "feedback": {
             "correct": "npm ci installs from the lockfile in clean CI environments.",
             "incorrect": "Guesswork versions are not reproducible."
@@ -33806,11 +33949,11 @@
           "options": [
             {
               "id": "a",
-              "label": "source .venv/bin/activate only, with no Windows alternative"
+              "label": "source .venv/bin/activate with no Windows alternative offered"
             },
             {
               "id": "b",
-              "label": "Format-Volume C"
+              "label": "pip uninstall python to clear the environment"
             },
             {
               "id": "c",
@@ -33818,7 +33961,7 @@
             },
             {
               "id": "d",
-              "label": "pip uninstall python"
+              "label": "npm ci inside the venv folder"
             }
           ],
           "correctOptionId": "c",
@@ -33958,7 +34101,7 @@
           "prompt": "What should operations set for production, and what should remain out of the git repo?",
           "placeholder": "Production: ... Keep out of git: ...",
           "guidance": "Production needs HIRE_DB set in the host or secret store to the live database. Real secrets and .env values stay out of git.",
-          "minChars": 70
+          "minChars": 60
         }
       }
     ]
@@ -34178,7 +34321,7 @@
             },
             {
               "id": "b",
-              "label": "That tests were deleted"
+              "label": "That automated tests were deleted on purpose"
             },
             {
               "id": "c",
@@ -34314,7 +34457,7 @@
           "prompt": "List two checks before applying a booking-table migration to production.",
           "placeholder": "1. ... 2. ...",
           "guidance": "Backup or restore point taken. Migration rehearsed on staging with a copy of the schema.",
-          "minChars": 60
+          "minChars": 40
         }
       }
     ]
@@ -34366,11 +34509,11 @@
           "options": [
             {
               "id": "a",
-              "label": "Leave the broken version live because the release notes looked nice"
+              "label": "Leave the broken version live because the release notes looked polished"
             },
             {
               "id": "b",
-              "label": "Delete the backup so nobody can compare"
+              "label": "Delete the backup so nobody can compare versions"
             },
             {
               "id": "c",
@@ -34435,7 +34578,7 @@
           "prompt": "List three smoke checks to run immediately after deploying Equipment Hire.",
           "placeholder": "1. ... 2. ... 3. ...",
           "guidance": "Sign-in or health endpoint. Create a harmless test booking on free equipment. Confirm deposit calculation on a known price.",
-          "minChars": 70
+          "minChars": 60
         }
       }
     ]
@@ -34446,7 +34589,7 @@
     "id": "week-9-lesson-3-ex-28",
     "version": "0.1.0",
     "metadata": {
-      "title": "CI pipeline stages",
+      "title": "Continuous integration pipeline stages",
       "status": "available",
       "summary": "Interpret a simple pipeline result.",
       "href": null,
@@ -34556,7 +34699,7 @@
           "prompt": "In one sentence each, how does continuous delivery differ from continuous deployment for the hire API?",
           "placeholder": "Delivery: ... Deployment: ...",
           "guidance": "Delivery keeps every green build releasable, often with a human go-live decision. Deployment releases every green build to production automatically.",
-          "minChars": 80
+          "minChars": 70
         }
       }
     ]
@@ -34606,7 +34749,7 @@
           "prompt": "Write a four-line go or no-go note: environment checked, secret handling, version identity, and one smoke check.",
           "placeholder": "Environment: ... Secrets: ... Version: ... Smoke: ...",
           "guidance": "Be specific to Equipment Hire. Do not claim a live deploy from this activity.",
-          "minChars": 90
+          "minChars": 70
         }
       }
     ]
