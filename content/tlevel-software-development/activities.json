@@ -12130,7 +12130,7 @@
           ],
           "correctOptionId": "b",
           "feedback": {
-            "correct": "Research is how you gather evidence about fitness, risk and readiness \u2014 not how you collect slogans.",
+            "correct": "Research is how you gather evidence about fitness, risk and readiness — not how you collect slogans.",
             "incorrect": "An emerging tool is not automatically better."
           }
         }
@@ -12653,7 +12653,7 @@
             },
             {
               "id": "p-vendor",
-              "label": "Claimed features \u2014 treat critically"
+              "label": "Claimed features — treat critically"
             }
           ],
           "correct": {
@@ -13317,7 +13317,7 @@
           ],
           "correctOptionId": "b",
           "feedback": {
-            "correct": "Evaluation under conflict means asking which option serves both access and organisational need \u2014 not taste or novelty.",
+            "correct": "Evaluation under conflict means asking which option serves both access and organisational need — not taste or novelty.",
             "incorrect": "Use named users and the jobs in the brief."
           }
         }
@@ -14016,7 +14016,7 @@
             "mis": "s-mis"
           },
           "feedback": {
-            "correct": "Strengths are conditional \u2014 still check limits and unknowns.",
+            "correct": "Strengths are conditional — still check limits and unknowns.",
             "incorrect": "Do not invent features the brief never promised."
           }
         }
@@ -14546,7 +14546,7 @@
           ],
           "correctOptionId": "b",
           "feedback": {
-            "correct": "Privacy evaluation asks who can see learner data and whether classroom practice still works \u2014 not speed or decoration.",
+            "correct": "Privacy evaluation asks who can see learner data and whether classroom practice still works — not speed or decoration.",
             "incorrect": "Shared learner data is already a risk in the current spreadsheet process."
           }
         }
@@ -16851,7 +16851,7 @@
           "formative": true,
           "questionId": "week-3-lesson-3-main:scope",
           "sourceQuestionId": "scope",
-          "prompt": "Write a first-cut scope statement for Oakfield increment 1 (8\u201312 lines).",
+          "prompt": "Write a first-cut scope statement for Oakfield increment 1 (8–12 lines).",
           "placeholder": "In scope: ... Out of scope: ... Unknowns: ..."
         }
       },
@@ -19334,7 +19334,7 @@
           "questionId": "week-5-lesson-2-ex-06:budget",
           "sourceQuestionId": "budget",
           "sourceType": "single",
-          "prompt": "A community centre has \u00a32,000 for a first booking increment. Staff already use Microsoft 365. Which option best fits a limited first increment?",
+          "prompt": "A community centre has £2,000 for a first booking increment. Staff already use Microsoft 365. Which option best fits a limited first increment?",
           "options": [
             {
               "id": "a",
@@ -19460,7 +19460,7 @@
     "metadata": {
       "title": "Costed plan against a real budget",
       "status": "available",
-      "summary": "Allocate days, calculate totals, fit \u00a32,500, state assumptions and a change.",
+      "summary": "Allocate days, calculate totals, fit £2,500, state assumptions and a change.",
       "href": null,
       "difficulty": "standard",
       "familyId": "week-5-lesson-2-ex-08",
@@ -19471,7 +19471,7 @@
         "Resources",
         "Budget"
       ],
-      "detail": "Allocate days, calculate totals, fit \u00a32,500, state assumptions and a change."
+      "detail": "Allocate days, calculate totals, fit £2,500, state assumptions and a change."
     },
     "relationships": {
       "learningOutcomes": [
@@ -19495,7 +19495,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Greenfield Community Events wants a first online event-request form. Staff still confirm places. There are no card payments in increment 1. Budget for increment 1 is \u00a32,500. Teaching rates (not real market quotes): Developer \u00a3180/day; Designer \u00a3150/day; Tester \u00a3140/day; cloud hosting \u00a335; domain \u00a315; form or software licence \u00a340."
+          "text": "Greenfield Community Events wants a first online event-request form. Staff still confirm places. There are no card payments in increment 1. Budget for increment 1 is £2,500. Teaching rates (not real market quotes): Developer £180/day; Designer £150/day; Tester £140/day; cloud hosting £35; domain £15; form or software licence £40."
         }
       },
       {
@@ -19507,7 +19507,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "A colleague's first draft request: 10 developer days, 5 designer days, 3 tester days, plus hosting, domain and licence. That draft is over budget. Produce a revised costed plan that fits \u00a32,500. If you think it cannot fit, say what you would tell the client."
+          "text": "A colleague's first draft request: 10 developer days, 5 designer days, 3 tester days, plus hosting, domain and licence. That draft is over budget. Produce a revised costed plan that fits £2,500. If you think it cannot fit, say what you would tell the client."
         }
       },
       {
@@ -19523,8 +19523,8 @@
           "questionId": "week-5-lesson-2-ex-08:table",
           "sourceQuestionId": "table",
           "prompt": "Complete a costed table for your revised plan. Show days or quantity, unit cost and line total for people and other costs.",
-          "placeholder": "Resource | Days or qty | Unit cost | Line total\nDeveloper | ... | \u00a3180 | ...\nDesigner | ... | \u00a3150 | ...\nTester | ... | \u00a3140 | ...\nHosting | ... | \u00a335 | ...\nDomain | ... | \u00a315 | ...\nLicence | ... | \u00a340 | ...\nTOTAL: ...\nBUDGET: \u00a32,500\nUNDER or OVER by: ...",
-          "guidance": "Arithmetic must be consistent. Other costs are \u00a390 if you keep all three fixed items.",
+          "placeholder": "Resource | Days or qty | Unit cost | Line total\nDeveloper | ... | £180 | ...\nDesigner | ... | £150 | ...\nTester | ... | £140 | ...\nHosting | ... | £35 | ...\nDomain | ... | £15 | ...\nLicence | ... | £40 | ...\nTOTAL: ...\nBUDGET: £2,500\nUNDER or OVER by: ...",
+          "guidance": "Arithmetic must be consistent. Other costs are £90 if you keep all three fixed items.",
           "minChars": 150
         }
       },
@@ -19607,7 +19607,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Still Greenfield, budget \u00a32,500. Fixed other costs \u00a390 in both plans. Plan A: 9 developer days, 2 designer days, 1 tester day (more build, light testing). Plan B: 7 developer days, 2 designer days, 3 tester days (less build time, more dedicated testing). Both totals sit under \u00a32,500."
+          "text": "Still Greenfield, budget £2,500. Fixed other costs £90 in both plans. Plan A: 9 developer days, 2 designer days, 1 tester day (more build, light testing). Plan B: 7 developer days, 2 designer days, 3 tester days (less build time, more dedicated testing). Both totals sit under £2,500."
         }
       },
       {
@@ -29327,6 +29327,1250 @@
   {
     "schema": "lp.content.activity",
     "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-13",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Why test throughout hire development",
+      "status": "available",
+      "summary": "Name risks of leaving testing until the week before go-live.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-13",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Purpose of testing"
+      ],
+      "detail": "Name risks of leaving testing until the week before go-live."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-13-scenario",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "title": "Equipment Hire Management System",
+          "text": "Equipment Hire Management System rules used in these activities: equipment that is already booked cannot be hired again for an overlapping period; hire duration has a minimum of 1 day and a maximum of 14 days; a duration discount of 10 percent applies only when hire_days is 7 or more; a deposit is 20 percent of the hire cost before discount; cancelling a booking restores availability; a later price change must not rewrite the cost already stored on a confirmed booking.",
+          "tone": "info"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-13-why",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-13:why",
+          "sourceQuestionId": "why",
+          "prompt": "Give two reasons to test the booking and deposit logic throughout development, not only at the end.",
+          "placeholder": "1. ... 2. ...",
+          "guidance": "Defects found early cost less to fix. Integration between availability and booking is harder to diagnose late.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-14",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Module, unit, integration or system",
+      "status": "available",
+      "summary": "Classify four hire checks by test level.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-14",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Classification",
+      "topics": [
+        "Test levels"
+      ],
+      "detail": "Classify four hire checks by test level."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-14-level",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-14:level",
+          "sourceQuestionId": "level",
+          "prompt": "Classify each Equipment Hire check.",
+          "categories": [
+            {
+              "id": "module",
+              "label": "Module or unit"
+            },
+            {
+              "id": "integration",
+              "label": "Integration"
+            },
+            {
+              "id": "system",
+              "label": "System"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "calc_hire_cost(days, daily_rate) returns the correct total for days=3",
+              "correctCategoryId": "module"
+            },
+            {
+              "id": "item-2",
+              "label": "After create_booking, the availability calendar and the booking confirmation show the same dates",
+              "correctCategoryId": "integration"
+            },
+            {
+              "id": "item-3",
+              "label": "A counter staff member completes a full hire from search to deposit receipt on the live-like stack",
+              "correctCategoryId": "system"
+            },
+            {
+              "id": "item-4",
+              "label": "apply_duration_discount rejects days=0 without changing the price",
+              "correctCategoryId": "module"
+            }
+          ],
+          "feedback": {
+            "correct": "One function is module or unit. Crossing booking and availability is integration. An end-to-end hire path is system.",
+            "incorrect": "Do not call every check a system test."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-15",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Independent module test for deposit",
+      "status": "available",
+      "summary": "Choose the check that isolates deposit calculation.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-15",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Module testing"
+      ],
+      "detail": "Choose the check that isolates deposit calculation."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-15-mod",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-15:mod",
+          "sourceQuestionId": "mod",
+          "sourceType": "single",
+          "prompt": "Which check is the best module test for calc_deposit(hire_cost)?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Whether the shop floor looks tidy before opening"
+            },
+            {
+              "id": "b",
+              "label": "Whether the customer, till printer and email all agree after a booking"
+            },
+            {
+              "id": "c",
+              "label": "Whether calc_deposit(100) returns 20 and leaves hire_cost unchanged"
+            },
+            {
+              "id": "d",
+              "label": "Whether the managing director likes the brand colour"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "A module test checks one function's behaviour with a known input and expected output.",
+            "incorrect": "Avoid checks that need the whole shop workflow."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-16",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Predict calc_hire_cost output",
+      "status": "available",
+      "summary": "Predict the result before any run. Code interpretation only.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-16",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Module testing",
+        "Code interpretation"
+      ],
+      "detail": "Predict the result before any run. Code interpretation only."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-16-code",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Python (interpretation only; this hub page does not execute the snippet): def calc_hire_cost(days, daily_rate): return days * daily_rate"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-16-pred",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-16:pred",
+          "sourceQuestionId": "pred",
+          "prompt": "What should calc_hire_cost(4, 25) return, and what should happen to daily_rate?",
+          "placeholder": "Return: ... daily_rate: ...",
+          "guidance": "100. daily_rate stays 25.",
+          "minChars": 40
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-17",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Integration failure despite passing modules",
+      "status": "available",
+      "summary": "Spot why two green modules can still fail together.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-17",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Integration testing"
+      ],
+      "detail": "Spot why two green modules can still fail together."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-17-int",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-17:int",
+          "sourceQuestionId": "int",
+          "sourceType": "single",
+          "prompt": "calc_hire_cost returns an integer. create_booking expects hire_cost as a string with two decimal places. Both unit tests pass with their own fixtures. What risk remains?",
+          "options": [
+            {
+              "id": "a",
+              "label": "No risk, because each unit test passed"
+            },
+            {
+              "id": "b",
+              "label": "An integration failure when the integer is passed into create_booking without formatting"
+            },
+            {
+              "id": "c",
+              "label": "Only a branding risk on the receipt paper"
+            },
+            {
+              "id": "d",
+              "label": "A risk that the kettle in the staff room will boil dry"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Modules can pass alone and still disagree on data shape when joined.",
+            "incorrect": "Integration looks for incompatible contracts between components."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-18",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Dependency between availability and booking",
+      "status": "available",
+      "summary": "Identify the dependency that can break a hire.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-18",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Dependencies"
+      ],
+      "detail": "Identify the dependency that can break a hire."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-18-dep",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-18:dep",
+          "sourceQuestionId": "dep",
+          "prompt": "Booking create_booking calls is_available(equipment_id, start, end). Write one dependency-caused failure and one module test that would still pass.",
+          "placeholder": "Integration failure: ... Module still green: ...",
+          "guidance": "Failure: create_booking saves even when is_available is false because the return value is ignored. Module: is_available itself still returns false correctly.",
+          "minChars": 80
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-19",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Works alone, fails combined",
+      "status": "available",
+      "summary": "Choose the accurate diagnosis.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-19",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Integration testing"
+      ],
+      "detail": "Choose the accurate diagnosis."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-19-diag",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-19:diag",
+          "sourceQuestionId": "diag",
+          "sourceType": "single",
+          "prompt": "is_available passes all its tests. create_booking passes when availability is stubbed to True. In the joined build, overlapping hires are accepted. What is the best label?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A pure module failure inside is_available"
+            },
+            {
+              "id": "b",
+              "label": "An integration failure in how create_booking uses is_available"
+            },
+            {
+              "id": "c",
+              "label": "A printer toner problem"
+            },
+            {
+              "id": "d",
+              "label": "A pass, because each separate suite was green"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "The modules look fine in isolation. The join is wrong.",
+            "incorrect": "Do not blame the printer for a booking logic fault."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-20",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Normal, boundary and invalid hire data",
+      "status": "available",
+      "summary": "Classify hire_days values against the 1 to 14 day rule.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-20",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Classification",
+      "topics": [
+        "Test data"
+      ],
+      "detail": "Classify hire_days values against the 1 to 14 day rule."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-20-data",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-20:data",
+          "sourceQuestionId": "data",
+          "prompt": "Classify each hire_days value. Boundary means an edge of the valid range.",
+          "categories": [
+            {
+              "id": "normal",
+              "label": "Normal valid"
+            },
+            {
+              "id": "boundary",
+              "label": "Boundary"
+            },
+            {
+              "id": "invalid",
+              "label": "Invalid"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "hire_days = 5",
+              "correctCategoryId": "normal"
+            },
+            {
+              "id": "item-2",
+              "label": "hire_days = 1",
+              "correctCategoryId": "boundary"
+            },
+            {
+              "id": "item-3",
+              "label": "hire_days = 14",
+              "correctCategoryId": "boundary"
+            },
+            {
+              "id": "item-4",
+              "label": "hire_days = 0",
+              "correctCategoryId": "invalid"
+            },
+            {
+              "id": "item-5",
+              "label": "hire_days = 15",
+              "correctCategoryId": "invalid"
+            }
+          ],
+          "feedback": {
+            "correct": "5 is comfortably valid. 1 and 14 are edges. 0 and 15 are outside the rule.",
+            "incorrect": "0 is invalid for this product rule, not a success path."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-21",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Missing boundary for duration discount",
+      "status": "available",
+      "summary": "Find the case the plan forgot.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-21",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Test cases"
+      ],
+      "detail": "Find the case the plan forgot."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-21-miss",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-21:miss",
+          "sourceQuestionId": "miss",
+          "sourceType": "single",
+          "prompt": "The plan tests discount at hire_days=7 (10 percent off) and hire_days=3 (no discount). Which important boundary is still missing?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Whether the shop plays music"
+            },
+            {
+              "id": "b",
+              "label": "The colour of the deposit receipt"
+            },
+            {
+              "id": "c",
+              "label": "The founder's favourite equipment brand"
+            },
+            {
+              "id": "d",
+              "label": "hire_days=6, the last day with no duration discount"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "6 is the edge just below the discount threshold and often hides off-by-one faults.",
+            "incorrect": "Boundaries sit next to the rule change, not only on the happy day."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-22",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Complete a test-case row for unavailable equipment",
+      "status": "available",
+      "summary": "Write purpose, input and expected result.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-22",
+      "estimatedDurationMinutes": 7,
+      "activityType": "Written response",
+      "topics": [
+        "Test cases"
+      ],
+      "detail": "Write purpose, input and expected result."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-22-row",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-22:row",
+          "sourceQuestionId": "row",
+          "prompt": "Write one test case for booking equipment that is already hired on the requested dates: purpose, input, expected result.",
+          "placeholder": "Purpose: ... Input: ... Expected: ...",
+          "guidance": "Purpose: refuse overlapping hire. Input: equipment already booked for those dates. Expected: booking rejected and availability unchanged.",
+          "minChars": 80
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-23",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Positive and negative testing",
+      "status": "available",
+      "summary": "Classify each hire check as positive or negative testing.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-23",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Classification",
+      "topics": [
+        "Test cases"
+      ],
+      "detail": "Classify each hire check as positive or negative testing."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-23-pn",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-23:pn",
+          "sourceQuestionId": "pn",
+          "prompt": "Classify each check as positive or negative testing.",
+          "categories": [
+            {
+              "id": "pos",
+              "label": "Positive"
+            },
+            {
+              "id": "neg",
+              "label": "Negative"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "Valid 3-day hire of free equipment stores a booking and reduces availability",
+              "correctCategoryId": "pos"
+            },
+            {
+              "id": "item-2",
+              "label": "hire_days=0 is rejected and nothing is stored",
+              "correctCategoryId": "neg"
+            },
+            {
+              "id": "item-3",
+              "label": "Cancelling a booking restores availability for those dates",
+              "correctCategoryId": "pos"
+            },
+            {
+              "id": "item-4",
+              "label": "A deposit of 0 when hire_cost is 100 is rejected",
+              "correctCategoryId": "neg"
+            }
+          ],
+          "feedback": {
+            "correct": "Positive checks show valid work succeeding. Negative checks show invalid work being refused.",
+            "incorrect": "A successful cancel that restores stock is still a positive path for that requirement."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-24",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Link a test to a non-functional need",
+      "status": "available",
+      "summary": "Separate functional from non-functional checks.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-24",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Requirements"
+      ],
+      "detail": "Separate functional from non-functional checks."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-24-nfr",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-24:nfr",
+          "sourceQuestionId": "nfr",
+          "sourceType": "single",
+          "prompt": "Which test best supports a non-functional requirement that counter staff must complete a standard hire in under two minutes?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Checking that calc_deposit(50) returns 10"
+            },
+            {
+              "id": "b",
+              "label": "Checking the shop's holiday rota font"
+            },
+            {
+              "id": "c",
+              "label": "Measuring the time for a typical booking path on the target till hardware"
+            },
+            {
+              "id": "d",
+              "label": "Asking whether the logo uses serif type"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Time-to-complete is a non-functional performance need. Deposit arithmetic is functional.",
+            "incorrect": "Match the test to the kind of requirement."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-25",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Correct an incomplete test plan row",
+      "status": "available",
+      "summary": "Fill expected and pass or fail from an actual result.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-25",
+      "estimatedDurationMinutes": 7,
+      "activityType": "Written response",
+      "topics": [
+        "Test plans"
+      ],
+      "detail": "Fill expected and pass or fail from an actual result."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-25-row",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Row so far: purpose 'duration discount at 7 days'; input hire_days=7, daily_rate=20; expected blank; actual returned 140 with no discount."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-25-fix",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-25:fix",
+          "sourceQuestionId": "fix",
+          "prompt": "Write the missing expected result and the outcome for this actual result.",
+          "placeholder": "Expected: ... Outcome: ...",
+          "guidance": "Expected: 126 after 10 percent discount on 140. Outcome: fail.",
+          "minChars": 60
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-26",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Reproducible plan detail",
+      "status": "available",
+      "summary": "Choose what makes the hire test reproducible.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-26",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Test plans"
+      ],
+      "detail": "Choose what makes the hire test reproducible."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-26-repro",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-26:repro",
+          "sourceQuestionId": "repro",
+          "sourceType": "single",
+          "prompt": "Which addition makes a hire booking test reproducible for another tester?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The phrase 'try a few bookings until it feels right'"
+            },
+            {
+              "id": "b",
+              "label": "A note that the tester was hungry"
+            },
+            {
+              "id": "c",
+              "label": "A reminder to use whichever equipment is nearest the door"
+            },
+            {
+              "id": "d",
+              "label": "Exact equipment_id, start and end dates, and the expected stored hire_cost"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Reproducible plans name precise inputs and expected stored results.",
+            "incorrect": "Vague 'feelings' are not a plan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-27",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Invalid input correctly rejected is a pass",
+      "status": "available",
+      "summary": "Judge the hire validation outcome.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-27",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Pass and fail"
+      ],
+      "detail": "Judge the hire validation outcome."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-27-pass",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-27:pass",
+          "sourceQuestionId": "pass",
+          "sourceType": "single",
+          "prompt": "The test expected create_booking to reject end_date before start_date and store nothing. It rejected the dates and stored nothing. What is the outcome?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Fail, because no booking was created"
+            },
+            {
+              "id": "b",
+              "label": "Pass, because the invalid input was refused as required"
+            },
+            {
+              "id": "c",
+              "label": "Ignore the test, because invalid dates should never appear in a plan"
+            },
+            {
+              "id": "d",
+              "label": "Fail, because any validation message means the product is broken"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Meeting the expected rejection is a pass.",
+            "incorrect": "A deliberate refusal is not a defect."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-28",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Find the defect in apparently working cost code",
+      "status": "available",
+      "summary": "Read the snippet and state the fault. Interpretation only.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-28",
+      "estimatedDurationMinutes": 7,
+      "activityType": "Written response",
+      "topics": [
+        "Debugging",
+        "Code interpretation"
+      ],
+      "detail": "Read the snippet and state the fault. Interpretation only."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-28-code",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "JavaScript (interpretation only): function applyDurationDiscount(days, cost) { if (days > 7) return cost * 0.9; return cost; }"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-28-bug",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-28:bug",
+          "sourceQuestionId": "bug",
+          "prompt": "The rule is 10 percent off when hire_days is 7 or more. What is wrong, and which boundary input exposes it?",
+          "placeholder": "Fault: ... Exposing input: ...",
+          "guidance": "Uses > 7 instead of >= 7. hire_days=7 still pays full price.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-29",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Module failure versus integration failure",
+      "status": "available",
+      "summary": "Classify two hire incidents.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-29",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Classification",
+      "topics": [
+        "Integration testing"
+      ],
+      "detail": "Classify two hire incidents."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-29-kind",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-29:kind",
+          "sourceQuestionId": "kind",
+          "prompt": "Classify each incident.",
+          "categories": [
+            {
+              "id": "module",
+              "label": "Module failure"
+            },
+            {
+              "id": "integration",
+              "label": "Integration failure"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "calc_deposit returns 15 for hire_cost 100",
+              "correctCategoryId": "module"
+            },
+            {
+              "id": "item-2",
+              "label": "Deposit is correct in isolation but the receipt prints the pre-discount cost because the wrong field is passed",
+              "correctCategoryId": "integration"
+            },
+            {
+              "id": "item-3",
+              "label": "is_available returns true for overlapping dates",
+              "correctCategoryId": "module"
+            },
+            {
+              "id": "item-4",
+              "label": "Cancel restores stock in the availability service but the booking list still shows the hire as active",
+              "correctCategoryId": "integration"
+            }
+          ],
+          "feedback": {
+            "correct": "Wrong arithmetic inside one function is a module failure. Wrong wiring between correct parts is integration.",
+            "incorrect": "Do not call every fault integration."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-1-ex-30",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Consolidation: one hire testing note",
+      "status": "available",
+      "summary": "Bring levels, data and expected results together.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-1-ex-30",
+      "estimatedDurationMinutes": 8,
+      "activityType": "Written response",
+      "topics": [
+        "Consolidation"
+      ],
+      "detail": "Bring levels, data and expected results together."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-module-integration"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-1-ex-30-note",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-1-ex-30:note",
+          "sourceQuestionId": "note",
+          "prompt": "In four short lines, name one module test, one integration test, one boundary input, and one expected result for refusing an overlapping hire.",
+          "placeholder": "Module: ... Integration: ... Boundary: ... Expected: ...",
+          "guidance": "Keep each line specific to Equipment Hire, not a slogan.",
+          "minChars": 90
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
     "id": "week-9-lesson-2-retrieval",
     "version": "0.2.0",
     "metadata": {
@@ -30075,6 +31319,1263 @@
   {
     "schema": "lp.content.activity",
     "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-12",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Manual versus automated for hire checks",
+      "status": "available",
+      "summary": "Choose when automation fits.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-12",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Manual vs automated"
+      ],
+      "detail": "Choose when automation fits."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-12-scenario",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "title": "Equipment Hire Management System",
+          "text": "Equipment Hire Management System rules used in these activities: equipment that is already booked cannot be hired again for an overlapping period; hire duration has a minimum of 1 day and a maximum of 14 days; a duration discount of 10 percent applies only when hire_days is 7 or more; a deposit is 20 percent of the hire cost before discount; cancelling a booking restores availability; a later price change must not rewrite the cost already stored on a confirmed booking.",
+          "tone": "info"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-12-when",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-12:when",
+          "sourceQuestionId": "when",
+          "sourceType": "single",
+          "prompt": "Which hire check is the better candidate for automation?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Whether a new counter assistant feels welcomed on day one"
+            },
+            {
+              "id": "b",
+              "label": "Whether calc_deposit(hire_cost) returns 20 percent on every build"
+            },
+            {
+              "id": "c",
+              "label": "Whether the shop window display looks seasonal"
+            },
+            {
+              "id": "d",
+              "label": "Whether a customer enjoyed the conversation"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Stable calculation rules are strong automation candidates. Feelings and window dressing are not.",
+            "incorrect": "Automate repeatable rules; keep human judgement for experience."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-13",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Pros and cons of automated hire tests",
+      "status": "available",
+      "summary": "Balance speed with what automation misses.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-13",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Manual vs automated"
+      ],
+      "detail": "Balance speed with what automation misses."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-13-pros",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-13:pros",
+          "sourceQuestionId": "pros",
+          "prompt": "Give one advantage and one limitation of automating Equipment Hire deposit checks.",
+          "placeholder": "Advantage: ... Limitation: ...",
+          "guidance": "Advantage: fast repeat after each change. Limitation: it will not notice unclear wording on the deposit screen.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-14",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Name a suitable tool family",
+      "status": "available",
+      "summary": "Match language to a common test runner.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-14",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Automated testing tools"
+      ],
+      "detail": "Match language to a common test runner."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-14-tool",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-14:tool",
+          "sourceQuestionId": "tool",
+          "sourceType": "single",
+          "prompt": "The hire cost module is written in Python. Which tool family is the most direct fit for automated unit tests?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A paper till roll alone"
+            },
+            {
+              "id": "b",
+              "label": "A paint program"
+            },
+            {
+              "id": "c",
+              "label": "pytest"
+            },
+            {
+              "id": "d",
+              "label": "A social media scheduler"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "pytest is a common Python unit-test runner. The others are not test frameworks for this code.",
+            "incorrect": "Pick the tool that matches the language and job."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-15",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Vitest and xUnit roles",
+      "status": "available",
+      "summary": "Classify runners by typical language.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-15",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Classification",
+      "topics": [
+        "Automated testing tools"
+      ],
+      "detail": "Classify runners by typical language."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-15-runner",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-15:runner",
+          "sourceQuestionId": "runner",
+          "prompt": "Classify each runner by the language it is most often used with in this course.",
+          "categories": [
+            {
+              "id": "py",
+              "label": "Python"
+            },
+            {
+              "id": "js",
+              "label": "JavaScript"
+            },
+            {
+              "id": "cs",
+              "label": "C#"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "pytest",
+              "correctCategoryId": "py"
+            },
+            {
+              "id": "item-2",
+              "label": "Vitest",
+              "correctCategoryId": "js"
+            },
+            {
+              "id": "item-3",
+              "label": "xUnit",
+              "correctCategoryId": "cs"
+            }
+          ],
+          "feedback": {
+            "correct": "pytest with Python, Vitest with JavaScript, xUnit with C#.",
+            "incorrect": "Do not mix the runners at random."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-16",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Complete a pytest-style assertion",
+      "status": "available",
+      "summary": "Fill the expected value. Interpretation only.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-16",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Writing automated tests"
+      ],
+      "detail": "Fill the expected value. Interpretation only."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-16-code",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Python (interpretation only): assert calc_deposit(200) == ____"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-16-fill",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-16:fill",
+          "sourceQuestionId": "fill",
+          "prompt": "What value belongs in the blank if the deposit is 20 percent?",
+          "placeholder": "Blank: ...",
+          "guidance": "40",
+          "minChars": 20
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-17",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Spot the incorrect Vitest assertion",
+      "status": "available",
+      "summary": "Find the wrong expectation.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-17",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Writing automated tests"
+      ],
+      "detail": "Find the wrong expectation."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-17-bad",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-17:bad",
+          "sourceQuestionId": "bad",
+          "sourceType": "single",
+          "prompt": "Rule: 10 percent duration discount when hire_days >= 7. Which assertion is incorrect?",
+          "options": [
+            {
+              "id": "a",
+              "label": "expect(applyDurationDiscount(7, 100)).toBe(90)"
+            },
+            {
+              "id": "b",
+              "label": "expect(applyDurationDiscount(6, 100)).toBe(100)"
+            },
+            {
+              "id": "c",
+              "label": "expect(applyDurationDiscount(7, 100)).toBe(100)"
+            },
+            {
+              "id": "d",
+              "label": "expect(applyDurationDiscount(10, 200)).toBe(180)"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "At 7 days the cost should be discounted. Expecting 100 ignores the rule.",
+            "incorrect": "Read the threshold carefully."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-18",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Predict pass or fail for an xUnit-style case",
+      "status": "available",
+      "summary": "Judge the case without running it.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-18",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Writing automated tests"
+      ],
+      "detail": "Judge the case without running it."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-18-pf",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-18:pf",
+          "sourceQuestionId": "pf",
+          "sourceType": "single",
+          "prompt": "C# style case (interpretation only): Assert.Equal(20, CalcDeposit(100)); production CalcDeposit wrongly returns 25. What is the result?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Pass"
+            },
+            {
+              "id": "b",
+              "label": "Fail"
+            },
+            {
+              "id": "c",
+              "label": "The test is skipped because C# cannot assert numbers"
+            },
+            {
+              "id": "d",
+              "label": "Pass, because any deposit above zero is fine"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Expected 20, actual 25. That is a fail.",
+            "incorrect": "Compare expected with actual."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-19",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Suite versus case",
+      "status": "available",
+      "summary": "Separate the collection from one check.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-19",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Written response",
+      "topics": [
+        "Writing automated tests"
+      ],
+      "detail": "Separate the collection from one check."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-19-suite",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-19:suite",
+          "sourceQuestionId": "suite",
+          "prompt": "In one sentence each, what is a test case and what is a test suite for Equipment Hire?",
+          "placeholder": "Case: ... Suite: ...",
+          "guidance": "Case: one expected check such as deposit for 100. Suite: the grouped set of hire calculation tests run together.",
+          "minChars": 60
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-20",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Interpret a failed suite summary",
+      "status": "available",
+      "summary": "Read the output and name the broken behaviour.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-20",
+      "estimatedDurationMinutes": 7,
+      "activityType": "Written response",
+      "topics": [
+        "Interpreting results"
+      ],
+      "detail": "Read the output and name the broken behaviour."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-20-out",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Suite HireCosts: 5 passed, 1 failed. Failed: apply_duration_discount_at_seven_days Expected 126 Actual 140"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-20-read",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-20:read",
+          "sourceQuestionId": "read",
+          "prompt": "What behaviour failed, and what should you check in the code first?",
+          "placeholder": "Failed behaviour: ... Check first: ...",
+          "guidance": "Seven-day discount not applied. Check the comparison that decides when the discount starts.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-21",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Regression after a deposit fix",
+      "status": "available",
+      "summary": "Choose what to re-run.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-21",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Regression testing"
+      ],
+      "detail": "Choose what to re-run."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-21-reg",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-21:reg",
+          "sourceQuestionId": "reg",
+          "sourceType": "single",
+          "prompt": "You fix calc_deposit so 100 returns 20. Which earlier automated check should you run again?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only a survey about the staff-room biscuits"
+            },
+            {
+              "id": "b",
+              "label": "No tests, because deposit cannot affect booking"
+            },
+            {
+              "id": "c",
+              "label": "A brand-new test for the shop's playlist"
+            },
+            {
+              "id": "d",
+              "label": "The overlapping-booking rejection test, in case shared validation helpers changed"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Regression re-runs nearby behaviour that should still pass after a fix.",
+            "incorrect": "Do not assume a local fix is isolated without evidence."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-22",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Select regression tests after a price-list change",
+      "status": "available",
+      "summary": "Protect stored booking costs.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-22",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Regression testing"
+      ],
+      "detail": "Protect stored booking costs."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-22-sel",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-22:sel",
+          "sourceQuestionId": "sel",
+          "prompt": "Daily rates change next month. Name two regression checks that protect already confirmed bookings.",
+          "placeholder": "1. ... 2. ...",
+          "guidance": "Confirmed booking still shows its original hire_cost. Recalculating a historic booking must not rewrite stored cost.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-23",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Functional testing versus UAT",
+      "status": "available",
+      "summary": "Classify the purpose of each activity.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-23",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Classification",
+      "topics": [
+        "User acceptance testing"
+      ],
+      "detail": "Classify the purpose of each activity."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-23-uat",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-23:uat",
+          "sourceQuestionId": "uat",
+          "prompt": "Classify each activity.",
+          "categories": [
+            {
+              "id": "func",
+              "label": "Functional or automated product test"
+            },
+            {
+              "id": "uat",
+              "label": "User acceptance testing"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "Assert calc_hire_cost(2, 30) equals 60 in CI",
+              "correctCategoryId": "func"
+            },
+            {
+              "id": "item-2",
+              "label": "A hire desk supervisor tries a real Saturday booking against the acceptance list",
+              "correctCategoryId": "uat"
+            },
+            {
+              "id": "item-3",
+              "label": "Automated refusal of hire_days=0",
+              "correctCategoryId": "func"
+            },
+            {
+              "id": "item-4",
+              "label": "Two counter staff confirm they can take a deposit and explain the receipt to a customer",
+              "correctCategoryId": "uat"
+            }
+          ],
+          "feedback": {
+            "correct": "UAT asks whether real users accept the product against agreed criteria. Automated functional checks prove coded rules.",
+            "incorrect": "Do not rename every check as UAT."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-24",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Plan UAT against acceptance criteria",
+      "status": "available",
+      "summary": "Write a short UAT task for Equipment Hire.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-24",
+      "estimatedDurationMinutes": 7,
+      "activityType": "Written response",
+      "topics": [
+        "User acceptance testing"
+      ],
+      "detail": "Write a short UAT task for Equipment Hire."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-24-plan",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-24:plan",
+          "sourceQuestionId": "plan",
+          "prompt": "Write one UAT task linked to the criterion 'staff can refuse an overlapping hire without help from a developer'. Include the actor and the evidence you will keep.",
+          "placeholder": "Actor: ... Task: ... Evidence: ...",
+          "guidance": "Actor: counter supervisor. Task: attempt an overlapping booking. Evidence: screenshot or note that the refusal appeared and stock stayed blocked.",
+          "minChars": 80
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-25",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Technical versus non-technical feedback",
+      "status": "available",
+      "summary": "Choose the better audience match.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-25",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Feedback"
+      ],
+      "detail": "Choose the better audience match."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-25-aud",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-25:aud",
+          "sourceQuestionId": "aud",
+          "sourceType": "single",
+          "prompt": "You need feedback on whether the deposit explanation makes sense to customers. Who is the better audience?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only the database administrator"
+            },
+            {
+              "id": "b",
+              "label": "Counter staff and a small set of customers who are not developers"
+            },
+            {
+              "id": "c",
+              "label": "Only the compiler"
+            },
+            {
+              "id": "d",
+              "label": "Only the package-lock.json file"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Clarity for customers needs non-technical users and the staff who speak to them.",
+            "incorrect": "Match the audience to the question."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-26",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Open, closed, and leading questions",
+      "status": "available",
+      "summary": "Improve a poor feedback question.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-26",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Feedback"
+      ],
+      "detail": "Improve a poor feedback question."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-26-bad",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Poor question asked of counter staff: 'You love the new overlapping-hire warning, don't you?'"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-26-fix",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-26:fix",
+          "sourceQuestionId": "fix",
+          "prompt": "Rewrite it as one closed question and one open question that are not leading.",
+          "placeholder": "Closed: ... Open: ...",
+          "guidance": "Closed: Did the overlapping-hire warning appear when you expected? Open: What, if anything, was unclear about the warning?",
+          "minChars": 80
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-27",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Qualitative versus quantitative feedback",
+      "status": "available",
+      "summary": "Classify feedback items from a hire trial.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-27",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Classification",
+      "topics": [
+        "Feedback"
+      ],
+      "detail": "Classify feedback items from a hire trial."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-27-qq",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-27:qq",
+          "sourceQuestionId": "qq",
+          "prompt": "Classify each item.",
+          "categories": [
+            {
+              "id": "qual",
+              "label": "Qualitative"
+            },
+            {
+              "id": "quant",
+              "label": "Quantitative"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "Three of five staff said the deposit wording was confusing",
+              "correctCategoryId": "quant"
+            },
+            {
+              "id": "item-2",
+              "label": "A supervisor said 'I was not sure whether the deposit was refundable'",
+              "correctCategoryId": "qual"
+            },
+            {
+              "id": "item-3",
+              "label": "Average time to complete a booking was 2 minutes 40 seconds",
+              "correctCategoryId": "quant"
+            },
+            {
+              "id": "item-4",
+              "label": "A customer described the receipt as 'clear until the discount line'",
+              "correctCategoryId": "qual"
+            }
+          ],
+          "feedback": {
+            "correct": "Counts and timings are quantitative. Quoted wording and descriptions are qualitative.",
+            "incorrect": "A count of people reporting confusion is still quantitative evidence."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-28",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Prioritise improvements from hire feedback",
+      "status": "available",
+      "summary": "Order by severity, frequency and user impact.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-28",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Interpreting feedback"
+      ],
+      "detail": "Order by severity, frequency and user impact."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-28-prio",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-28:prio",
+          "sourceQuestionId": "prio",
+          "sourceType": "single",
+          "prompt": "Feedback: (1) rare wish for a darker logo; (2) overlapping hires sometimes accepted, reported by four staff; (3) deposit help text could be shorter. What should you fix first?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The logo colour"
+            },
+            {
+              "id": "b",
+              "label": "The overlapping-hire defect"
+            },
+            {
+              "id": "c",
+              "label": "Only the help-text length"
+            },
+            {
+              "id": "d",
+              "label": "Nothing until after go-live"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "A correctness fault that several staff hit outranks cosmetic wishes.",
+            "incorrect": "Prioritise severity and user impact."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-29",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Analyse realistic hire feedback",
+      "status": "available",
+      "summary": "Turn notes into actions and retests.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-29",
+      "estimatedDurationMinutes": 7,
+      "activityType": "Written response",
+      "topics": [
+        "Interpreting feedback"
+      ],
+      "detail": "Turn notes into actions and retests."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-29-notes",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Trial notes: 'Booking saved but availability grid still showed the equipment as free until refresh. Happened on two tills. Deposit math looked right.'"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-29-act",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-29:act",
+          "sourceQuestionId": "act",
+          "prompt": "State the defect, one likely area to inspect, and one retest after a fix.",
+          "placeholder": "Defect: ... Inspect: ... Retest: ...",
+          "guidance": "Defect: availability not updating with booking. Inspect: events or cache between booking and grid. Retest: book then confirm grid without a manual refresh, plus deposit still correct.",
+          "minChars": 90
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-2-ex-30",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Consolidation: automated check and UAT evidence",
+      "status": "available",
+      "summary": "Close the lesson with both strands.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-2-ex-30",
+      "estimatedDurationMinutes": 8,
+      "activityType": "Written response",
+      "topics": [
+        "Consolidation"
+      ],
+      "detail": "Close the lesson with both strands."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-automated-user"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-2-ex-30-both",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-2-ex-30:both",
+          "sourceQuestionId": "both",
+          "prompt": "Write one automated assertion you would keep for deposit, and one UAT evidence note for refusing an overlapping hire.",
+          "placeholder": "Automated: ... UAT evidence: ...",
+          "guidance": "Be specific to Equipment Hire. Do not invent Pearson mark-scheme wording.",
+          "minChars": 80
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
     "id": "week-9-lesson-3-retrieval",
     "version": "0.2.0",
     "metadata": {
@@ -30802,6 +33303,1310 @@
             "correct": "A failing confirmation is a reason to stay on the previous version. The announcement does not outrank the test.",
             "incorrect": "Do not ship a version that fails the check staff will meet tonight."
           }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-12",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "What deployment involves for hire",
+      "status": "available",
+      "summary": "Separate build from deploy.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-12",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Deployment"
+      ],
+      "detail": "Separate build from deploy."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-12-scenario",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "title": "Equipment Hire Management System",
+          "text": "Equipment Hire Management System rules used in these activities: equipment that is already booked cannot be hired again for an overlapping period; hire duration has a minimum of 1 day and a maximum of 14 days; a duration discount of 10 percent applies only when hire_days is 7 or more; a deposit is 20 percent of the hire cost before discount; cancelling a booking restores availability; a later price change must not rewrite the cost already stored on a confirmed booking.",
+          "tone": "info"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-12-dep",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-12:dep",
+          "sourceQuestionId": "dep",
+          "sourceType": "single",
+          "prompt": "Which statement best describes deployment for the Equipment Hire product?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only writing unit tests on a laptop"
+            },
+            {
+              "id": "b",
+              "label": "Making a specific version available to run in a target environment with its configuration"
+            },
+            {
+              "id": "c",
+              "label": "Choosing a playlist for the shop floor"
+            },
+            {
+              "id": "d",
+              "label": "Deleting the source repository after the first commit"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Deployment places a version where it will run, with the settings that environment needs.",
+            "incorrect": "Tests alone are not deployment."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-13",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Dev, test, staging, production",
+      "status": "available",
+      "summary": "Match environments to purpose.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-13",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Matching",
+      "topics": [
+        "Environments"
+      ],
+      "detail": "Match environments to purpose."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-13-env",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "drag-drop",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-13:env",
+          "sourceQuestionId": "env",
+          "prompt": "Match each environment to its usual purpose for Equipment Hire.",
+          "items": [
+            {
+              "id": "e1",
+              "label": "Developers try unfinished booking changes"
+            },
+            {
+              "id": "e2",
+              "label": "Automated and manual tests run against a stable build"
+            },
+            {
+              "id": "e3",
+              "label": "A production-like rehearsal before go-live"
+            },
+            {
+              "id": "e4",
+              "label": "Real customers and counter staff take live hires"
+            }
+          ],
+          "targets": [
+            {
+              "id": "dev",
+              "label": "Development"
+            },
+            {
+              "id": "test",
+              "label": "Test"
+            },
+            {
+              "id": "staging",
+              "label": "Staging"
+            },
+            {
+              "id": "prod",
+              "label": "Production"
+            }
+          ],
+          "correct": {
+            "e1": "dev",
+            "e2": "test",
+            "e3": "staging",
+            "e4": "prod"
+          },
+          "feedback": {
+            "correct": "Dev is for building. Test is for checking. Staging rehearses production. Production serves real hires.",
+            "incorrect": "Do not practise irreversible data changes first in production."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-14",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Environment differences that matter",
+      "status": "available",
+      "summary": "Name a safe difference between staging and production.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-14",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Environments"
+      ],
+      "detail": "Name a safe difference between staging and production."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-14-diff",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-14:diff",
+          "sourceQuestionId": "diff",
+          "prompt": "Give one setting that should differ between staging and production for Equipment Hire, and why.",
+          "placeholder": "Setting: ... Why: ...",
+          "guidance": "Example: production customer personal data must not be copied into staging without controls. Or payment keys differ.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-15",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Read a package.json dependency error",
+      "status": "available",
+      "summary": "Identify the missing dependency from a realistic message.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-15",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Dependencies"
+      ],
+      "detail": "Identify the missing dependency from a realistic message."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-15-miss",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-15:miss",
+          "sourceQuestionId": "miss",
+          "sourceType": "single",
+          "prompt": "Node error when starting the hire API: Cannot find module 'express'. package.json lists express under dependencies. node_modules is missing on this machine. What should you run first on Windows?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Format the hard drive"
+            },
+            {
+              "id": "b",
+              "label": "Delete package.json"
+            },
+            {
+              "id": "c",
+              "label": "npm install"
+            },
+            {
+              "id": "d",
+              "label": "Rename the project to avoid Express"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "npm install reads package.json and restores node_modules.",
+            "incorrect": "Do not destroy the manifest to silence the error."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-16",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "npm install versus npm ci",
+      "status": "available",
+      "summary": "Choose the safer CI install.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-16",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Package managers"
+      ],
+      "detail": "Choose the safer CI install."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-16-ci",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-16:ci",
+          "sourceQuestionId": "ci",
+          "sourceType": "single",
+          "prompt": "The hire pipeline must install exact versions from package-lock.json in a clean environment. Which command is the better fit?",
+          "options": [
+            {
+              "id": "a",
+              "label": "npm install with whatever versions feel lucky"
+            },
+            {
+              "id": "b",
+              "label": "Skipping install because a laptop once worked"
+            },
+            {
+              "id": "c",
+              "label": "Copying node_modules from a USB stick of unknown origin"
+            },
+            {
+              "id": "d",
+              "label": "npm ci"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "npm ci installs from the lockfile in clean CI environments.",
+            "incorrect": "Guesswork versions are not reproducible."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-17",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Interpret manifests across stacks",
+      "status": "available",
+      "summary": "Classify each file.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-17",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Classification",
+      "topics": [
+        "Package managers"
+      ],
+      "detail": "Classify each file."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-17-man",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-17:man",
+          "sourceQuestionId": "man",
+          "prompt": "Classify each manifest.",
+          "categories": [
+            {
+              "id": "node",
+              "label": "Node.js"
+            },
+            {
+              "id": "py",
+              "label": "Python"
+            },
+            {
+              "id": "dotnet",
+              "label": ".NET"
+            }
+          ],
+          "items": [
+            {
+              "id": "item-1",
+              "label": "package.json and package-lock.json",
+              "correctCategoryId": "node"
+            },
+            {
+              "id": "item-2",
+              "label": "requirements.txt",
+              "correctCategoryId": "py"
+            },
+            {
+              "id": "item-3",
+              "label": "A .csproj with PackageReference entries",
+              "correctCategoryId": "dotnet"
+            }
+          ],
+          "feedback": {
+            "correct": "Each ecosystem records dependencies in its own manifest.",
+            "incorrect": "Do not invent a single universal filename."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-18",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Python venv on Windows",
+      "status": "available",
+      "summary": "Select the correct activation style.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-18",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Dependencies"
+      ],
+      "detail": "Select the correct activation style."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-18-venv",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-18:venv",
+          "sourceQuestionId": "venv",
+          "sourceType": "single",
+          "prompt": "You created a virtual environment with python -m venv .venv for the hire pricing tools. Which activation command fits Windows PowerShell?",
+          "options": [
+            {
+              "id": "a",
+              "label": "source .venv/bin/activate only, with no Windows alternative"
+            },
+            {
+              "id": "b",
+              "label": "Format-Volume C"
+            },
+            {
+              "id": "c",
+              "label": ".venv\\Scripts\\Activate.ps1"
+            },
+            {
+              "id": "d",
+              "label": "pip uninstall python"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "On Windows, activation uses Scripts\\Activate.ps1 in PowerShell. Unix source paths differ.",
+            "incorrect": "Give learners the Windows form when that is their environment."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-19",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Spot incorrect configuration",
+      "status": "available",
+      "summary": "Find the unsafe or wrong setting.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-19",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Configuration"
+      ],
+      "detail": "Find the unsafe or wrong setting."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-19-cfg",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-19:cfg",
+          "sourceQuestionId": "cfg",
+          "sourceType": "single",
+          "prompt": "Which configuration choice is inappropriate for the hire API?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Reading the database URL from an environment variable"
+            },
+            {
+              "id": "b",
+              "label": "Committing a production payment secret into the public repository"
+            },
+            {
+              "id": "c",
+              "label": "Keeping an .env.example with placeholder names and no real secrets"
+            },
+            {
+              "id": "d",
+              "label": "Listing .env in .gitignore"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Secrets must not sit in source control. Examples and gitignore are the safer pattern.",
+            "incorrect": "Treat credentials as configuration, not code."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-20",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Fix an environment variable mistake",
+      "status": "available",
+      "summary": "Correct the hire API configuration.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-20",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Configuration"
+      ],
+      "detail": "Correct the hire API configuration."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-20-bad",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Developer .env has HIRE_DB=localhost. Production process has no HIRE_DB set and crashes on boot. .env is gitignored."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-20-fix",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-20:fix",
+          "sourceQuestionId": "fix",
+          "prompt": "What should operations set for production, and what should remain out of the git repo?",
+          "placeholder": "Production: ... Keep out of git: ...",
+          "guidance": "Production needs HIRE_DB set in the host or secret store to the live database. Real secrets and .env values stay out of git.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-21",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Install and run commands that match the stack",
+      "status": "available",
+      "summary": "Pick the coherent Node sequence.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-21",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Install and run"
+      ],
+      "detail": "Pick the coherent Node sequence."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-21-seq",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-21:seq",
+          "sourceQuestionId": "seq",
+          "sourceType": "single",
+          "prompt": "For the hire web app with tests and a production build, which sequence is coherent?",
+          "options": [
+            {
+              "id": "a",
+              "label": "npm run build, then delete package-lock.json, then skip tests"
+            },
+            {
+              "id": "b",
+              "label": "npm test without installing dependencies"
+            },
+            {
+              "id": "c",
+              "label": "dotnet publish as the only step for a pure Node app"
+            },
+            {
+              "id": "d",
+              "label": "npm ci, then npm test, then npm run build"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Install from the lockfile, test, then build.",
+            "incorrect": "Commands must match the stated stack."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-22",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "dotnet restore, build, test, publish",
+      "status": "available",
+      "summary": "Order the .NET release steps.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-22",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Matching",
+      "topics": [
+        "Install and run"
+      ],
+      "detail": "Order the .NET release steps."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-22-dn",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "drag-drop",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-22:dn",
+          "sourceQuestionId": "dn",
+          "prompt": "Match each .NET command to its role for a hire pricing service.",
+          "items": [
+            {
+              "id": "s1",
+              "label": "dotnet restore"
+            },
+            {
+              "id": "s2",
+              "label": "dotnet build"
+            },
+            {
+              "id": "s3",
+              "label": "dotnet test"
+            },
+            {
+              "id": "s4",
+              "label": "dotnet publish"
+            }
+          ],
+          "targets": [
+            {
+              "id": "restore",
+              "label": "Fetch packages"
+            },
+            {
+              "id": "build",
+              "label": "Compile"
+            },
+            {
+              "id": "test",
+              "label": "Run automated tests"
+            },
+            {
+              "id": "publish",
+              "label": "Produce the deployable output"
+            }
+          ],
+          "correct": {
+            "s1": "restore",
+            "s2": "build",
+            "s3": "test",
+            "s4": "publish"
+          },
+          "feedback": {
+            "correct": "Restore, build, test, then publish the output you will deploy.",
+            "incorrect": "Publishing first without restore is not a workable plan."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-23",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Semantic versioning for a hire release",
+      "status": "available",
+      "summary": "Interpret MAJOR.MINOR.PATCH.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-23",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Versioning"
+      ],
+      "detail": "Interpret MAJOR.MINOR.PATCH."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-23-semver",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-23:semver",
+          "sourceQuestionId": "semver",
+          "sourceType": "single",
+          "prompt": "The hire API moves from 1.4.2 to 2.0.0 because create_booking now requires a customer_id that old clients do not send. What does the MAJOR bump signal?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only a documentation typo fix"
+            },
+            {
+              "id": "b",
+              "label": "That tests were deleted"
+            },
+            {
+              "id": "c",
+              "label": "A breaking change for existing clients"
+            },
+            {
+              "id": "d",
+              "label": "That production should skip staging"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "MAJOR increases when compatible clients can break.",
+            "incorrect": "PATCH would be a backward-compatible bug fix."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-24",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Update risk for stored bookings",
+      "status": "available",
+      "summary": "Identify the dangerous update.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-24",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Updates"
+      ],
+      "detail": "Identify the dangerous update."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-24-risk",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-24:risk",
+          "sourceQuestionId": "risk",
+          "sourceType": "single",
+          "prompt": "Which update is the highest risk for Equipment Hire?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A migration that recalculates and overwrites hire_cost on old confirmed bookings using today's rates"
+            },
+            {
+              "id": "b",
+              "label": "A help-text clarifying that deposits are 20 percent"
+            },
+            {
+              "id": "c",
+              "label": "Adding a non-breaking optional note field on bookings"
+            },
+            {
+              "id": "d",
+              "label": "Updating the staging seed with fictional equipment names"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Rewriting historic prices breaks the rule that price changes must not alter confirmed bookings.",
+            "incorrect": "Judge updates against the business rules."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-25",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Database migration caution",
+      "status": "available",
+      "summary": "Say what must be true before migrating production.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-25",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Updates"
+      ],
+      "detail": "Say what must be true before migrating production."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-25-mig",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-25:mig",
+          "sourceQuestionId": "mig",
+          "prompt": "List two checks before applying a booking-table migration to production.",
+          "placeholder": "1. ... 2. ...",
+          "guidance": "Backup or restore point taken. Migration rehearsed on staging with a copy of the schema.",
+          "minChars": 60
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-26",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "When rollback is appropriate",
+      "status": "available",
+      "summary": "Judge the hire release incident.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-26",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "Rollback"
+      ],
+      "detail": "Judge the hire release incident."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-26-rb",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-26:rb",
+          "sourceQuestionId": "rb",
+          "sourceType": "single",
+          "prompt": "After deploy, create_booking writes overlapping hires. Automated smoke tests fail. The previous version is available. What is the responsible action?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Leave the broken version live because the release notes looked nice"
+            },
+            {
+              "id": "b",
+              "label": "Delete the backup so nobody can compare"
+            },
+            {
+              "id": "c",
+              "label": "Ask customers to edit the database by hand"
+            },
+            {
+              "id": "d",
+              "label": "Roll back to the previous version, then investigate"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "A failing smoke test on a critical path is a reason to roll back.",
+            "incorrect": "Do not keep a known-bad booking service live."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-27",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Post-deployment smoke checks",
+      "status": "available",
+      "summary": "Choose the smoke set for hire.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-27",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "Post-deployment testing"
+      ],
+      "detail": "Choose the smoke set for hire."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-27-smoke",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-27:smoke",
+          "sourceQuestionId": "smoke",
+          "prompt": "List three smoke checks to run immediately after deploying Equipment Hire.",
+          "placeholder": "1. ... 2. ... 3. ...",
+          "guidance": "Sign-in or health endpoint. Create a harmless test booking on free equipment. Confirm deposit calculation on a known price.",
+          "minChars": 70
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-28",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "CI pipeline stages",
+      "status": "available",
+      "summary": "Interpret a simple pipeline result.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-28",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Single choice",
+      "topics": [
+        "CI/CD"
+      ],
+      "detail": "Interpret a simple pipeline result."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-28-ci",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-28:ci",
+          "sourceQuestionId": "ci",
+          "sourceType": "single",
+          "prompt": "Pipeline: install (pass), test (fail on discount boundary), build (skipped). What should happen next?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Deploy anyway because install passed"
+            },
+            {
+              "id": "b",
+              "label": "Skip straight to production to save time"
+            },
+            {
+              "id": "c",
+              "label": "Fix the failing test or code, then re-run the pipeline before deploy"
+            },
+            {
+              "id": "d",
+              "label": "Delete the test job so the pipeline goes green"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "A failed test stage stops a responsible release.",
+            "incorrect": "Do not silence the signal."
+          }
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-29",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Continuous delivery versus continuous deployment",
+      "status": "available",
+      "summary": "Distinguish the two ideas at an introductory level.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-29",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Written response",
+      "topics": [
+        "CI/CD"
+      ],
+      "detail": "Distinguish the two ideas at an introductory level."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-29-cd",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-29:cd",
+          "sourceQuestionId": "cd",
+          "prompt": "In one sentence each, how does continuous delivery differ from continuous deployment for the hire API?",
+          "placeholder": "Delivery: ... Deployment: ...",
+          "guidance": "Delivery keeps every green build releasable, often with a human go-live decision. Deployment releases every green build to production automatically.",
+          "minChars": 80
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-lesson-3-ex-30",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Consolidation: release readiness for hire",
+      "status": "available",
+      "summary": "Bring environments, config, versioning and smoke testing together.",
+      "href": null,
+      "difficulty": "standard",
+      "familyId": "week-9-lesson-3-ex-30",
+      "estimatedDurationMinutes": 8,
+      "activityType": "Written response",
+      "topics": [
+        "Consolidation"
+      ],
+      "detail": "Bring environments, config, versioning and smoke testing together."
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo1",
+        "w9-deploy"
+      ],
+      "assignment": "os-formative",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-9-lesson-3-ex-30-ready",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-9-lesson-3-ex-30:ready",
+          "sourceQuestionId": "ready",
+          "prompt": "Write a four-line go or no-go note: environment checked, secret handling, version identity, and one smoke check.",
+          "placeholder": "Environment: ... Secrets: ... Version: ... Smoke: ...",
+          "guidance": "Be specific to Equipment Hire. Do not claim a live deploy from this activity.",
+          "minChars": 90
         }
       }
     ]
@@ -34521,7 +38326,7 @@
           "formative": true,
           "questionId": "week-12-lesson-1-retrieval:three",
           "sourceQuestionId": "three",
-          "prompt": "Who tests, who writes code, and who keeps a live service running \u2014 before today's official names?",
+          "prompt": "Who tests, who writes code, and who keeps a live service running — before today's official names?",
           "placeholder": "Test: ... Code: ... Run: ..."
         }
       }
@@ -35822,7 +39627,7 @@
         "relationships": {},
         "type": "paragraph",
         "content": {
-          "text": "Waterfall: staged structure, heavier upfront documentation, different cost profile, client interaction often at stage gates. Choose from risk, regulation, client availability and uncertainty \u2014 not preference."
+          "text": "Waterfall: staged structure, heavier upfront documentation, different cost profile, client interaction often at stage gates. Choose from risk, regulation, client availability and uncertainty — not preference."
         }
       },
       {
@@ -36869,7 +40674,7 @@
             },
             {
               "id": "b",
-              "label": "Designing with real user context, needs, and assessment \u2014 not only the sponsor's request"
+              "label": "Designing with real user context, needs, and assessment — not only the sponsor's request"
             },
             {
               "id": "c",
@@ -37100,7 +40905,7 @@
           "formative": true,
           "questionId": "week-15-lesson-2-retrieval:four",
           "sourceQuestionId": "four",
-          "prompt": "Context, requirements, design, assessment \u2014 one Oakfield example each in a phrase.",
+          "prompt": "Context, requirements, design, assessment — one Oakfield example each in a phrase.",
           "placeholder": "Context: ..."
         }
       }
@@ -38649,7 +42454,7 @@
           "formative": true,
           "questionId": "week-17-lesson-2-main:profile",
           "sourceQuestionId": "profile",
-          "prompt": "Profile object recognition, biometrics or robotics for Oakfield. Include data, risk and user impact \u2014 not only benefits.",
+          "prompt": "Profile object recognition, biometrics or robotics for Oakfield. Include data, risk and user impact — not only benefits.",
           "placeholder": "Technology: ... Data: ... Risk: ... Users: ... Decision: ..."
         }
       },
@@ -40438,7 +44243,7 @@
           "formative": true,
           "questionId": "week-19-lesson-3-formative:tick",
           "sourceQuestionId": "tick",
-          "prompt": "Tick: testing? maintenance? PO \u2260 PM? One handover?",
+          "prompt": "Tick: testing? maintenance? PO ≠ PM? One handover?",
           "placeholder": "Ticks: ..."
         }
       }
@@ -41766,7 +45571,7 @@
           "questionId": "week-21-lesson-3-main:grid",
           "sourceQuestionId": "grid",
           "prompt": "Complete a source grid (at least four sources) with traffic lights. Then name one qualitative and one quantitative method and the decision each would support.",
-          "placeholder": "Grid: ... Qual method \u2192 decision: ... Quant method \u2192 decision: ..."
+          "placeholder": "Grid: ... Qual method → decision: ... Quant method → decision: ..."
         }
       },
       {
@@ -42010,7 +45815,7 @@
           "correctOptionId": "b",
           "feedback": {
             "correct": "The week practises the Occupational Specialism proposal process. Who benefits, and who is not included?",
-            "incorrect": "Specimen structure only \u2014 not assessed responses."
+            "incorrect": "Specimen structure only — not assessed responses."
           }
         }
       }

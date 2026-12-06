@@ -350,3 +350,15 @@ WEEK_9 = {
         ],
     },
 }
+
+
+def _extend_with_hire_activities() -> None:
+    """Append Equipment Hire activities. Existing Week 9 ids stay untouched."""
+    from week9_hire_extension import L1_EXTRA, L2_EXTRA, L3_EXTRA
+
+    WEEK_9["lessons"][0]["exercises"].extend(L1_EXTRA)
+    WEEK_9["lessons"][1]["exercises"].extend(L2_EXTRA)
+    WEEK_9["lessons"][2]["exercises"].extend(L3_EXTRA)
+
+
+_extend_with_hire_activities()
