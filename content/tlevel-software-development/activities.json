@@ -32268,7 +32268,7 @@
       {
         "schema": "lp.content.block",
         "schemaVersion": "0.1.0",
-        "id": "week-9-lesson-2-ex-24-lib",
+        "id": "week-9-lesson-2-ex-24-ctx",
         "version": "0.1.0",
         "metadata": {},
         "relationships": {},

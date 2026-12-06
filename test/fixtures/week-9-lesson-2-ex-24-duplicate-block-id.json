@@ -1,0 +1,83 @@
+{
+  "schema": "lp.content.activity",
+  "schemaVersion": "0.1.0",
+  "id": "week-9-lesson-2-ex-24",
+  "version": "0.1.0",
+  "metadata": {
+    "title": "Library fines: small separate TDD scenario",
+    "status": "available",
+    "summary": "Apply TDD thinking away from hire and FizzBuzz.",
+    "href": null,
+    "difficulty": "standard",
+    "familyId": "week-9-lesson-2-ex-24",
+    "estimatedDurationMinutes": 5,
+    "activityType": "Single choice",
+    "topics": [
+      "TDD"
+    ],
+    "detail": "Apply TDD thinking away from hire and FizzBuzz."
+  },
+  "relationships": {
+    "learningOutcomes": [
+      "lo1",
+      "w9-automated-user"
+    ],
+    "assignment": "os-formative",
+    "questions": [],
+    "assets": [],
+    "prerequisites": []
+  },
+  "blocks": [
+    {
+      "schema": "lp.content.block",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-24-lib",
+      "version": "0.1.0",
+      "metadata": {},
+      "relationships": {},
+      "type": "paragraph",
+      "content": {
+        "text": "Small library system: fine is 0.20 per overdue day, maximum fine 5.00. No Equipment Hire rules apply here."
+      }
+    },
+    {
+      "schema": "lp.content.block",
+      "schemaVersion": "0.1.0",
+      "id": "week-9-lesson-2-ex-24-lib",
+      "version": "0.1.0",
+      "metadata": {},
+      "relationships": {},
+      "type": "single-choice",
+      "content": {
+        "formative": true,
+        "questionId": "week-9-lesson-2-ex-24:lib",
+        "sourceQuestionId": "lib",
+        "sourceType": "single",
+        "prompt": "Using Test-Driven Development (TDD), which failing test is the best next step after overdue_days=0 returning 0 already passes?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A test that overdue_days=3 returns 0.60"
+          },
+          {
+            "id": "b",
+            "label": "A test that the library website colour scheme matches the brand guide"
+          },
+          {
+            "id": "c",
+            "label": "A test that removes the overdue_days=0 case so the suite stays empty"
+          },
+          {
+            "id": "d",
+            "label": "A production deploy before any further tests"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": "Grow the next clear behaviour with a failing test: a small positive overdue amount.",
+          "incorrect": "Brand checks and deleting green tests are not the next TDD step."
+        }
+      }
+    }
+  ]
+}
