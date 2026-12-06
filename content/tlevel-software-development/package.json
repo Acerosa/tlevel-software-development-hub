@@ -35546,7 +35546,7 @@
       "id": "week-9-lesson-2-ex-16",
       "version": "0.1.0",
       "metadata": {
-        "title": "Complete a pytest assertion for deposit",
+        "title": "Complete a FizzBuzz pytest assertion",
         "status": "available",
         "summary": "Fill the expected value. Interpretation only.",
         "href": null,
@@ -35556,7 +35556,8 @@
         "activityType": "Single choice",
         "topics": [
           "Writing automated tests",
-          "pytest"
+          "pytest",
+          "FizzBuzz"
         ],
         "detail": "Fill the expected value. Interpretation only."
       },
@@ -35580,7 +35581,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Python pytest style (interpretation only; not executed here): assert calc_deposit(200) == ?"
+            "text": "Python FizzBuzz with pytest (interpretation only; this week page does not execute code): assert fizzbuzz(15) == ?"
           }
         },
         {
@@ -35596,29 +35597,29 @@
             "questionId": "week-9-lesson-2-ex-16:fill",
             "sourceQuestionId": "fill",
             "sourceType": "single",
-            "prompt": "If the deposit is 20 percent of hire cost before discount, which value belongs in the assertion?",
+            "prompt": "FizzBuzz returns Fizz for multiples of 3, Buzz for multiples of 5, and FizzBuzz for multiples of both. Which value belongs in the assertion for 15?",
             "options": [
               {
                 "id": "a",
-                "label": "20"
+                "label": "'Fizz'"
               },
               {
                 "id": "b",
-                "label": "200"
+                "label": "'Buzz'"
               },
               {
                 "id": "c",
-                "label": "40"
+                "label": "'FizzBuzz'"
               },
               {
                 "id": "d",
-                "label": "160"
+                "label": "'15'"
               }
             ],
             "correctOptionId": "c",
             "feedback": {
-              "correct": "20 percent of 200 is 40.",
-              "incorrect": "Do not assert the original hire cost or an unrelated remainder."
+              "correct": "15 is a multiple of both 3 and 5, so the expected value is FizzBuzz.",
+              "incorrect": "Do not treat 15 as only a multiple of 3 or only a multiple of 5."
             }
           }
         }
@@ -35714,18 +35715,20 @@
       "id": "week-9-lesson-2-ex-18",
       "version": "0.1.0",
       "metadata": {
-        "title": "Spot the incorrect Vitest assertion",
+        "title": "Spot the incorrect FizzBuzz pytest assertion",
         "status": "available",
-        "summary": "Find the wrong expectation for the discount rule.",
+        "summary": "Find the wrong expectation. Interpretation only.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-2-ex-18",
         "estimatedDurationMinutes": 5,
         "activityType": "Single choice",
         "topics": [
-          "Writing automated tests"
+          "Writing automated tests",
+          "pytest",
+          "FizzBuzz"
         ],
-        "detail": "Find the wrong expectation for the discount rule."
+        "detail": "Find the wrong expectation. Interpretation only."
       },
       "relationships": {
         "learningOutcomes": [
@@ -35747,7 +35750,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "JavaScript Vitest examples below are interpretation only; this week page does not execute them."
+            "text": "Python pytest examples below are interpretation only; this week page does not execute them."
           }
         },
         {
@@ -35763,29 +35766,29 @@
             "questionId": "week-9-lesson-2-ex-18:bad",
             "sourceQuestionId": "bad",
             "sourceType": "single",
-            "prompt": "Rule: 10 percent duration discount when hire_days >= 7. Which assertion is incorrect?",
+            "prompt": "FizzBuzz rules: Fizz for multiples of 3, Buzz for multiples of 5, FizzBuzz for both. Which assertion is incorrect?",
             "options": [
               {
                 "id": "a",
-                "label": "expect(applyDurationDiscount(7, 100)).toBe(90)"
+                "label": "assert fizzbuzz(3) == 'Fizz'"
               },
               {
                 "id": "b",
-                "label": "expect(applyDurationDiscount(6, 100)).toBe(100)"
+                "label": "assert fizzbuzz(5) == 'Buzz'"
               },
               {
                 "id": "c",
-                "label": "expect(applyDurationDiscount(7, 100)).toBe(100)"
+                "label": "assert fizzbuzz(15) == 'Fizz'"
               },
               {
                 "id": "d",
-                "label": "expect(applyDurationDiscount(10, 200)).toBe(180)"
+                "label": "assert fizzbuzz(1) == '1'"
               }
             ],
             "correctOptionId": "c",
             "feedback": {
-              "correct": "At 7 days the cost should be discounted. Expecting 100 ignores the rule.",
-              "incorrect": "Read the threshold carefully."
+              "correct": "15 is a multiple of both 3 and 5, so the correct expectation is FizzBuzz, not Fizz.",
+              "incorrect": "Check the combined rule before the single-multiple branches."
             }
           }
         }
@@ -36109,7 +36112,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Suite FizzBuzz: 4 passed, 1 failed. Failed: test_fifteen Expected 'FizzBuzz' Actual 'Fizz'"
+            "text": "Pytest summary (interpretation only; this week page does not execute code): Suite FizzBuzz: 4 passed, 1 failed. Failed: test_fifteen Expected 'FizzBuzz' Actual 'Fizz'."
           }
         },
         {
@@ -36508,18 +36511,20 @@
       "id": "week-9-lesson-2-ex-29",
       "version": "0.1.0",
       "metadata": {
-        "title": "Improve a leading feedback question",
+        "title": "Write the missing FizzBuzz behaviour",
         "status": "available",
-        "summary": "Rewrite biased wording.",
+        "summary": "Implement the missing case in writing. Not executed here.",
         "href": null,
         "difficulty": "standard",
         "familyId": "week-9-lesson-2-ex-29",
-        "estimatedDurationMinutes": 6,
+        "estimatedDurationMinutes": 7,
         "activityType": "Written response",
         "topics": [
-          "Feedback"
+          "TDD",
+          "FizzBuzz",
+          "Code interpretation"
         ],
-        "detail": "Rewrite biased wording."
+        "detail": "Implement the missing case in writing. Not executed here."
       },
       "relationships": {
         "learningOutcomes": [
@@ -36535,31 +36540,31 @@
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-2-ex-29-bad",
+          "id": "week-9-lesson-2-ex-29-gap",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Poor question asked of counter staff: 'You love the new overlapping-hire warning, don't you?'"
+            "text": "Python FizzBuzz (written answer only; this week page does not run your code). Current body handles multiples of 3 as Fizz and multiples of 5 as Buzz, but 15 still returns Fizz. Tests expect 15 to return FizzBuzz."
           }
         },
         {
           "schema": "lp.content.block",
           "schemaVersion": "0.1.0",
-          "id": "week-9-lesson-2-ex-29-fix",
+          "id": "week-9-lesson-2-ex-29-impl",
           "version": "0.1.0",
           "metadata": {},
           "relationships": {},
           "type": "short-response",
           "content": {
             "formative": true,
-            "questionId": "week-9-lesson-2-ex-29:fix",
-            "sourceQuestionId": "fix",
-            "prompt": "Rewrite it as one closed question and one open question that are not leading.",
-            "placeholder": "Closed: ... Open: ...",
-            "guidance": "Closed: Did the overlapping-hire warning appear when you expected? Open: What, if anything, was unclear about the warning?",
-            "minChars": 70
+            "questionId": "week-9-lesson-2-ex-29:impl",
+            "sourceQuestionId": "impl",
+            "prompt": "Write the missing condition and return that should come before the Fizz-only and Buzz-only branches.",
+            "placeholder": "if ...: return ...",
+            "guidance": "if n % 15 == 0: return 'FizzBuzz' (or equivalent combined check for multiples of both 3 and 5), placed before the separate Fizz and Buzz branches.",
+            "minChars": 40
           }
         }
       ]

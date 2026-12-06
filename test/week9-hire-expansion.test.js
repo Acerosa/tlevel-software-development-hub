@@ -135,17 +135,22 @@ test("Lesson 2 additive set covers TDD and BDD topics", () => {
     "green",
     "refactor",
     "pytest.raises",
+    "assert fizzbuzz",
     "given",
     "when",
     "then",
     "behaviour-driven development",
-    "fizzbuzz"
+    "fizzbuzz",
+    "does not run your code"
   ]) {
     assert.ok(blob.includes(needle), `missing ${needle}`);
   }
   assert.ok(lesson2New.includes("week-9-lesson-2-ex-13"));
+  assert.ok(lesson2New.includes("week-9-lesson-2-ex-16"));
+  assert.ok(lesson2New.includes("week-9-lesson-2-ex-18"));
   assert.ok(lesson2New.includes("week-9-lesson-2-ex-21"));
   assert.ok(lesson2New.includes("week-9-lesson-2-ex-22"));
+  assert.ok(lesson2New.includes("week-9-lesson-2-ex-29"));
 });
 
 test("Week 9 additive coding snippets stay honest about non-execution", () => {
@@ -161,8 +166,10 @@ test("Week 9 additive coding snippets stay honest about non-execution", () => {
       || text.includes("pytest.raises")
       || text.includes("expect(apply")
       || text.includes("assert calc_")
+      || text.includes("assert fizzbuzz")
       || text.includes("def calc_hire_cost")
       || text.includes("function applydurationdiscount")
+      || text.includes("does not run your code")
     );
   });
   assert.ok(withSnippet.length >= 4);
