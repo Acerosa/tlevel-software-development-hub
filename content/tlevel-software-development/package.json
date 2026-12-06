@@ -35432,22 +35432,22 @@
             "options": [
               {
                 "id": "a",
-                "label": "Write a failing automated test for hire_days=7 expecting 10 percent off, then implement just enough to pass"
-              },
-              {
-                "id": "b",
                 "label": "Write the full discount function, then invent tests that already pass"
               },
               {
-                "id": "c",
+                "id": "b",
                 "label": "Deploy to production, then write tests if customers complain"
               },
               {
-                "id": "d",
+                "id": "c",
                 "label": "Skip tests because the discount formula looks obvious"
+              },
+              {
+                "id": "d",
+                "label": "Write a failing automated test for hire_days=7 expecting 10 percent off, then implement just enough to pass"
               }
             ],
-            "correctOptionId": "a",
+            "correctOptionId": "d",
             "feedback": {
               "correct": "TDD starts with a failing test that describes the next behaviour, then the minimum implementation.",
               "incorrect": "Writing code first and decorating it with passing tests is not TDD."
@@ -35516,22 +35516,22 @@
             "options": [
               {
                 "id": "a",
-                "label": "Add a failing test that 3 returns 'Fizz', then write the smallest code to pass"
-              },
-              {
-                "id": "b",
                 "label": "Rewrite the whole function for every rule before adding any new test"
               },
               {
-                "id": "c",
+                "id": "b",
                 "label": "Delete the tests for 1 and 2 so the suite stays short"
               },
               {
-                "id": "d",
+                "id": "c",
                 "label": "Mark the feature done because two cases already pass"
+              },
+              {
+                "id": "d",
+                "label": "Add a failing test that 3 returns 'Fizz', then write the smallest code to pass"
               }
             ],
-            "correctOptionId": "a",
+            "correctOptionId": "d",
             "feedback": {
               "correct": "TDD grows one failing behaviour at a time. Multiples of 3 are the next clear rule.",
               "incorrect": "Do not implement every rule before the next failing test exists."
@@ -36563,8 +36563,8 @@
             "sourceQuestionId": "impl",
             "prompt": "Write the missing condition and return that should come before the Fizz-only and Buzz-only branches.",
             "placeholder": "if ...: return ...",
-            "guidance": "if n % 15 == 0: return 'FizzBuzz' (or equivalent combined check for multiples of both 3 and 5), placed before the separate Fizz and Buzz branches.",
-            "minChars": 40
+            "guidance": "Accepted forms include: if n % 15 == 0: return 'FizzBuzz'; if n % 15 == 0: return \"FizzBuzz\"; if n%15==0: return 'FizzBuzz'; or if n % 3 == 0 and n % 5 == 0: return 'FizzBuzz'. Place the combined check before the separate Fizz and Buzz branches.",
+            "minChars": 20
           }
         }
       ]
@@ -37416,22 +37416,22 @@
             "options": [
               {
                 "id": "a",
-                "label": "Making a specific version available to run in a target environment with its configuration"
-              },
-              {
-                "id": "b",
                 "label": "Only writing unit tests on a developer laptop"
               },
               {
-                "id": "c",
+                "id": "b",
                 "label": "Editing the receipt template font before any build exists"
               },
               {
-                "id": "d",
+                "id": "c",
                 "label": "Removing the source repository once the first local build succeeds"
+              },
+              {
+                "id": "d",
+                "label": "Making a specific version available to run in a target environment with its configuration"
               }
             ],
-            "correctOptionId": "a",
+            "correctOptionId": "d",
             "feedback": {
               "correct": "Deployment places a version where it will run, with the settings that environment needs.",
               "incorrect": "Tests alone are not deployment."
@@ -37630,22 +37630,22 @@
             "options": [
               {
                 "id": "a",
-                "label": "npm install"
-              },
-              {
-                "id": "b",
                 "label": "Remove express from package.json so the error disappears"
               },
               {
-                "id": "c",
+                "id": "b",
                 "label": "Change the project folder name so Node looks elsewhere for modules"
               },
               {
-                "id": "d",
+                "id": "c",
                 "label": "Copy node_modules from another developer's laptop without checking versions"
+              },
+              {
+                "id": "d",
+                "label": "Run npm install so dependencies listed in package.json are restored into node_modules"
               }
             ],
-            "correctOptionId": "a",
+            "correctOptionId": "d",
             "feedback": {
               "correct": "npm install reads package.json and restores node_modules.",
               "incorrect": "Removing the dependency or copying unchecked modules is not the fix."

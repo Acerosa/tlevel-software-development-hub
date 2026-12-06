@@ -8,79 +8,124 @@ const pkg = JSON.parse(
   fs.readFileSync(path.join(root, "content/tlevel-software-development/package.json"), "utf8")
 );
 
-function guidanceCandidates(content) {
-  const values = [];
-  if (typeof content.guidance === "string" && content.guidance.trim()) {
-    values.push(content.guidance.trim());
-  }
-  // Teacher-facing expected answers sometimes sit only in guidance. Also treat
-  // a single-token placeholder hint such as "Blank: 40" style prompts via prompt.
-  return values;
-}
-
-function looksLikeClosedShortAnswer(guidance) {
-  if (!guidance) return false;
-  const trimmed = guidance.trim();
+function looksLikeClosedShortAnswer(text) {
+  if (!text) return false;
+  const trimmed = text.trim();
   if (/^\d+(\.\d+)?$/.test(trimmed)) return true;
   if (/^[A-Za-z0-9_./\\+-]+$/.test(trimmed) && trimmed.length <= 24) return true;
-  // Short technical phrases without requiring a full paragraph.
   if (trimmed.length > 0 && trimmed.length <= 12) return true;
   return false;
 }
 
-test("short-response minChars never blocks the documented closed answer", () => {
+function looksLikeCodeModelAnswer(text) {
+  const trimmed = String(text || "").trim();
+  if (!trimmed) return false;
+  if (/^(if\b|assert\b|def\b|return\b|with\b|expect\s*\()/i.test(trimmed)) return true;
+  if (/\breturn\s+['"]/.test(trimmed) && /%|==|!=/.test(trimmed)) return true;
+  if (/^assert\s+\w+/i.test(trimmed)) return true;
+  return false;
+}
+
+function expandAnswerVariants(answer) {
+  const base = String(answer || "").trim();
+  const variants = new Set();
+  if (!base) return [];
+  const add = (value) => {
+    const next = String(value || "").trim();
+    if (next) variants.add(next);
+  };
+  add(base);
+  add(base.replace(/\s+/g, " "));
+  add(base.replace(/'/g, "\""));
+  add(base.replace(/"/g, "'"));
+  // Compact Python comparison / modulo spacing learners often type.
+  add(
+    base
+      .replace(/\s*%\s*/g, "%")
+      .replace(/\s*==\s*/g, "==")
+      .replace(/\s*!=\s*/g, "!=")
+      .replace(/\s*:\s*/g, ": ")
+      .replace(/\s+/g, " ")
+  );
+  add(base.replace(/\s*%\s*/g, " % ").replace(/\s+/g, " "));
+  return [...variants];
+}
+
+function extractModelAnswers(content) {
+  const guidance = String(content.guidance || "").trim();
+  const placeholder = String(content.placeholder || "").trim();
+  const answers = [];
+
+  if (!guidance && !placeholder) return answers;
+
+  if (guidance) {
+    // Primary model before parenthetical alternatives: "... (or equivalent...)"
+    const primary = guidance.split(/\s*\(\s*or\b/i)[0].trim();
+    // Also support "Accepted forms include: a; b; c."
+    const acceptedList = guidance.match(/Accepted forms include:\s*(.+?)(?:\. Place|\.\s+[A-Z]|$)/i);
+    if (acceptedList) {
+      for (const part of acceptedList[1].split(/\s*;\s*/)) {
+        const cleaned = part.replace(/^or\s+/i, "").trim();
+        if (cleaned) answers.push(cleaned);
+      }
+    }
+    if (looksLikeCodeModelAnswer(primary) || looksLikeClosedShortAnswer(primary)) {
+      answers.push(primary);
+    }
+    if (looksLikeClosedShortAnswer(guidance) || looksLikeCodeModelAnswer(guidance)) {
+      answers.push(guidance);
+    }
+    // Only treat a bare number as the whole model answer when guidance is that number alone.
+    if (/^\d+(\.\d+)?$/.test(guidance)) {
+      answers.push(guidance);
+    }
+  }
+
+  const blankHint = placeholder.match(/^(?:Blank|Return|Expected):\s*(.+)$/i);
+  if (blankHint) {
+    const hint = blankHint[1].trim();
+    if (hint && !/^\.+$/.test(hint)) answers.push(hint);
+  }
+
+  // Deduplicate while preserving order.
+  return [...new Set(answers.map((item) => item.trim()).filter(Boolean))];
+}
+
+test("short-response minChars never blocks documented model answers or accepted variants", () => {
   const problems = [];
   for (const activity of pkg.activities) {
     for (const block of activity.blocks || []) {
-      if (block.type !== "short-response") continue;
+      if (block.type !== "short-response" && block.type !== "reflection") continue;
       const content = block.content || {};
       const minChars = Number(content.minChars || content.minimumCharacters || 0);
       if (!(minChars > 0)) continue;
-      const prompt = String(content.prompt || "");
-      const placeholder = String(content.placeholder || "");
-      for (const candidate of guidanceCandidates(content)) {
-        if (!looksLikeClosedShortAnswer(candidate)) continue;
-        if (candidate.length < minChars) {
-          problems.push(
-            `${activity.id} ${block.id}: guidance/answer ${JSON.stringify(candidate)} length ${candidate.length} < minChars ${minChars}`
-          );
-        }
-      }
-      // Catch numeric / short-token answers implied by the prompt when guidance is that token.
-      const guidance = String(content.guidance || "").trim();
-      if (/^\d+(\.\d+)?$/.test(guidance) && guidance.length < minChars) {
-        problems.push(
-          `${activity.id} ${block.id}: numeric guidance ${JSON.stringify(guidance)} shorter than minChars ${minChars}`
-        );
-      }
-      // Placeholder patterns like "Blank: 40" — ignore ellipsis scaffolds such as "Expected: ...".
-      const blankHint = placeholder.match(/^(?:Blank|Return|Expected):\s*(.+)$/i);
-      if (blankHint) {
-        const hint = blankHint[1].trim();
+
+      for (const model of extractModelAnswers(content)) {
+        // Skip long teaching-hint paragraphs that are not themselves submitable answers.
         if (
-          hint
-          && !/^\.+$/.test(hint)
-          && looksLikeClosedShortAnswer(hint)
-          && hint.length < minChars
+          !looksLikeClosedShortAnswer(model)
+          && !looksLikeCodeModelAnswer(model)
+          && model.length > 80
         ) {
-          problems.push(
-            `${activity.id} ${block.id}: placeholder hint ${JSON.stringify(hint)} shorter than minChars ${minChars}`
-          );
+          continue;
         }
-      }
-      if (/\b(only|just)\s+(enter|type|write)\s+(the\s+)?(number|value|code)\b/i.test(prompt)
-        && looksLikeClosedShortAnswer(guidance)
-        && guidance.length < minChars) {
-        problems.push(
-          `${activity.id} ${block.id}: closed prompt answer ${JSON.stringify(guidance)} shorter than minChars ${minChars}`
-        );
+        for (const variant of expandAnswerVariants(model)) {
+          if (
+            (looksLikeClosedShortAnswer(variant) || looksLikeCodeModelAnswer(variant))
+            && variant.length < minChars
+          ) {
+            problems.push(
+              `${activity.id} ${block.id}: model/variant ${JSON.stringify(variant)} length ${variant.length} < minChars ${minChars}`
+            );
+          }
+        }
       }
     }
   }
   assert.deepEqual(problems, []);
 });
 
-test("Week 9 hire additive shorts keep usable minChars for numeric and short technical answers", () => {
+test("Week 9 hire additive shorts keep usable minChars for numeric, code and short technical answers", () => {
   const hireIds = pkg.sessions
     .filter((session) => /^week-9-lesson-[123]$/.test(session.id))
     .flatMap((session) => session.relationships.activities)
@@ -93,21 +138,42 @@ test("Week 9 hire additive shorts keep usable minChars for numeric and short tec
       if (block.type !== "short-response") continue;
       const content = block.content || {};
       const minChars = Number(content.minChars || 0);
-      const guidance = String(content.guidance || "").trim();
-      if (!guidance) continue;
-      // If guidance itself is a plausible saved answer, minChars must allow it.
-      if (guidance.length < minChars && (looksLikeClosedShortAnswer(guidance) || guidance.length <= 40)) {
-        // Allow long open prompts whose guidance is only a teaching hint shorter than minChars,
-        // unless the guidance looks like the intended saved answer (closed / short).
-        if (looksLikeClosedShortAnswer(guidance) || /^(Return:|Blank:|Expected:)/i.test(String(content.placeholder || ""))) {
-          problems.push(`${id}: ${JSON.stringify(guidance)} vs minChars ${minChars}`);
+      if (!(minChars > 0)) continue;
+      const models = extractModelAnswers(content);
+      for (const model of models) {
+        for (const variant of expandAnswerVariants(model)) {
+          if (
+            (looksLikeClosedShortAnswer(variant) || looksLikeCodeModelAnswer(variant))
+            && variant.length < minChars
+          ) {
+            problems.push(`${id}: ${JSON.stringify(variant)} vs minChars ${minChars}`);
+          }
         }
       }
-      // Hard rule from review: never require more than 5 characters for a pure numeric guidance answer.
+      const guidance = String(content.guidance || "").trim();
       if (/^\d+(\.\d+)?$/.test(guidance) && minChars > guidance.length) {
         problems.push(`${id}: numeric guidance ${guidance} blocked by minChars ${minChars}`);
       }
     }
   }
   assert.deepEqual(problems, []);
+});
+
+test("regression: FizzBuzz written model answers are not blocked by minChars", () => {
+  const activity = pkg.activities.find((item) => item.id === "week-9-lesson-2-ex-29");
+  assert.ok(activity);
+  const block = activity.blocks.find((item) => item.type === "short-response");
+  const minChars = Number(block.content.minChars || 0);
+  const variants = [
+    "if n % 15 == 0: return 'FizzBuzz'",
+    'if n % 15 == 0: return "FizzBuzz"',
+    "if n%15==0: return 'FizzBuzz'",
+    "if n % 3 == 0 and n % 5 == 0: return 'FizzBuzz'"
+  ];
+  for (const variant of variants) {
+    assert.ok(
+      variant.length >= minChars,
+      `${JSON.stringify(variant)} length ${variant.length} < minChars ${minChars}`
+    );
+  }
 });
