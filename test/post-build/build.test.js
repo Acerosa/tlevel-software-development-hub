@@ -71,10 +71,14 @@ test("the Vite production build is a static GitHub Pages site", function () {
   // Package 0.4.48 adds the Weeks 8 to 11 teaching sets. The authoring
   // package.json grows by about 188KB (1,344,227 to 1,536,538 bytes).
   // Previous learner JS was about 1631KB uncompressed and 356KB gzip.
-  // Do not raise further without a new attribution.
-  assert.ok(jsTotal < 1920 * 1024, "learner JS should stay under 1920KB uncompressed, got " + jsTotal);
+  // Package 0.4.55 expands Weeks 12 to 14 from stubs to 26 activities per
+  // lesson (plus homework). Authoring package.json grows to about 2.1MB;
+  // learner JS is about 2170KB uncompressed and 453KB gzip. Caps raised
+  // only for that catalogue growth — do not raise further without a new
+  // attribution.
+  assert.ok(jsTotal < 2300 * 1024, "learner JS should stay under 2300KB uncompressed, got " + jsTotal);
   assert.ok(cssTotal < 200 * 1024, "learner CSS should stay under 200KB, got " + cssTotal);
-  assert.ok(gzipTotal < 420 * 1024, "learner JS gzip should stay under 420KB, got " + gzipTotal);
+  assert.ok(gzipTotal < 480 * 1024, "learner JS gzip should stay under 480KB, got " + gzipTotal);
   assert.doesNotMatch(jsFiles.join("\n"), /xlsx/i);
   const authoring = fs.readFileSync(path.resolve(__dirname, "../../content/tlevel-software-development/package.json"), "utf8");
   assert.match(authoring, /"correctOptionId"/);

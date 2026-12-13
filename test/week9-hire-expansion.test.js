@@ -48,7 +48,7 @@ const EXISTING_WEEK9 = [
 ];
 
 test("Week 9 additive expansion keeps existing ids and versions", () => {
-  assert.equal(pkg.version, "0.4.54");
+  assert.equal(pkg.version, "0.4.55");
   const byId = new Map(pkg.activities.map((item) => [item.id, item]));
   for (const id of EXISTING_WEEK9) {
     assert.ok(byId.has(id), id);
@@ -102,14 +102,14 @@ test("new Week 9 package validates and learner-safe strip removes keys", () => {
   const authoring = validatePackage(pkg);
   assert.equal(authoring.valid, true, JSON.stringify(authoring.issues || []).slice(0, 500));
   const safe = learnerSafePackage(structuredClone(pkg));
-  assert.equal(safe.activities.length, 549);
+  assert.equal(safe.activities.length, 756);
   const sample = safe.activities.find((item) => item.id === "week-9-lesson-1-ex-15");
   const block = sample.blocks.find((item) => item.type === "single-choice");
   assert.equal("correctOptionId" in (block.content || {}), false);
 });
 
 test("catalogue totals and Week 9 progress-unit growth are explicit", () => {
-  assert.equal(pkg.activities.length, 549);
+  assert.equal(pkg.activities.length, 756);
   assert.equal(pkg.sessions.length, 88);
   assert.equal(pkg.weeks.length, 22);
   const interactive = new Set(["single-choice", "classification", "drag-drop", "short-response"]);
