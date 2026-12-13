@@ -20,6 +20,9 @@ from week8_curriculum import WEEK_8
 from week9_curriculum import WEEK_9
 from week10_curriculum import WEEK_10
 from week11_curriculum import WEEK_11
+from week12_curriculum import WEEK_12
+from week13_curriculum import WEEK_13
+from week14_curriculum import WEEK_14
 
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content" / "tlevel-software-development"
@@ -29,14 +32,15 @@ SCHEMA = "0.1.0"
 # publication. Do not reuse 0.4.48 for a visibility-only bump.
 # 0.4.50 remounted Weeks 8 to 11 marking. Live catalogue reached 0.4.53 with
 # Weeks 8 to 11 available. 0.4.54 adds Week 9 Equipment Hire activities.
+# 0.4.55 expands Weeks 12 to 14 from stubs to full lessons and homework.
 # Answers and teacher notes stay in this authoring copy.
-PACKAGE_VERSION = "0.4.54"
+PACKAGE_VERSION = "0.4.55"
 
-# Reconciled with live publication 0.4.53 (Weeks 8 to 11 available).
+# Reconciled with live publication 0.4.54, then Weeks 12 to 14 made available.
 # Visibility still lives in the published package metadata that the hub
 # overlays at runtime. This set must not hide weeks that are already live.
 # Admin can still override visibility without a git commit.
-POSTED_TEACHING_WEEKS = frozenset({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11})
+POSTED_TEACHING_WEEKS = frozenset({1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14})
 
 # Sessions that stay planned inside an available week (live 0.4.47).
 HELD_SESSION_IDS = frozenset({
@@ -760,185 +764,9 @@ WEEKS_REST = [
     WEEK_9,
     WEEK_10,
     WEEK_11,
-    w(12, "Remaining Team Roles and Agile Artefacts", "2026-11-30", "digital-team",
-      "LO1 / 1.2 — identify developer, operations and security roles; explain tester and QA; use Agile sprints, epics, stories and spikes",
-      ["lo1"],
-      [("w12-dev-ops-sec", "Identify developer, operations and security roles"), ("w12-tester-qa", "Explain tester and quality-assurance responsibilities"), ("w12-agile-artefacts", "Use Agile sprints, epics, stories and spikes")],
-      [
-        L("Lesson 1: Developer, operations and security", "Who writes code, who keeps a service running, who owns security.",
-          A("Retrieval: Week 11 roles", "Retrieve Week 11 roles and name who tests, who writes code and who keeps a service running.", "Retrieval", 8, ["Roles"], [
-              ("h2", "Retrieve Week 11"),
-              ("short", "three", "Who tests, who writes code, and who keeps a live service running — before today's official names?", "Test: ... Code: ... Run: ..."),
-          ]),
-          A("Developer, operations, security", "Match remaining roles to SDLC activities.", "Guided learning", 30, ["Developer", "Operations", "Security"], [
-              ("h2", "Build, run, protect"),
-              ("p", "intro", "Excluding testers or security engineers from early work can harm users later. Quality is not just the tester's job."),
-              ("short", "roles", "In the Oakfield increment, what does the developer, operations engineer and security engineer each own?", "Dev: ... Ops: ... Sec: ..."),
-              ("short", "conflict", "Show a conflict between security and delivery pressure, and how it should be resolved.", "Conflict: ... Resolution: ..."),
-              ("t", "SoL Week 12: remaining roles. Extension: security vs delivery pressure."),
-          ]),
-          A("Progress check: quality is shared", "Questioning checks that quality is not just the tester's job.", "Progress check", 8, ["Quality"], [
-              ("h2", "Not only the tester"),
-              ("short", "q", "Give one quality action that is the developer's or security engineer's, not only the tester's.", "Action: ... Owner: ..."),
-          ])),
-        L("Lesson 2: Tester and quality assurance", "Software tester and QA responsibilities.",
-          A("Retrieval: when testing starts", "Retrieve when testing is planned.", "Retrieval", 8, ["Testing roles"], [
-              ("h2", "Early quality"),
-              ("short", "when", "When should the tester first see Oakfield's acceptance criteria?", "They should see them..."),
-          ]),
-          A("Tester and QA", "Explain the two quality roles on the increment.", "Guided learning", 25, ["Tester", "QA"], [
-              ("h2", "Tester and QA"),
-              ("short", "diff", "How is a software tester different from quality assurance on Oakfield?", "Tester: ... QA: ..."),
-              ("short", "feedback", "How would customer or tutor feedback change the next sprint?", "Feedback would..."),
-              ("t", "SoL Week 12: tester and QA responsibilities."),
-          ]),
-          A("Progress check: QA is not an end-gate only", "Place QA in the increment, not only at the end.", "Progress check", 8, ["QA"], [
-              ("h2", "Throughout"),
-              ("short", "place", "Name one QA activity that belongs before coding finishes.", "Activity: ..."),
-          ])),
-        L("Lesson 3: Sprint, epic, story, spike", "Write one epic, one user story and one spike for an uncertainty.",
-          A("Retrieval: story versus epic", "Retrieve the difference between an epic and a story.", "Retrieval", 8, ["Agile artefacts"], [
-              ("h2", "Size of work"),
-              ("single", "q1", "A spike is:",
-               [("a", "A punishment for slow developers"), ("b", "Time-boxed investigation to reduce an unknown before committing scope"), ("c", "The same as a user story"), ("d", "A type of database")],
-               "b", "Agile artefacts manage changing requirements; they do not replace analysis.", "Know epic vs story vs spike."),
-          ]),
-          A("Write the artefacts", "Independent application: epic, story and spike for Oakfield.", "Independent application", 30, ["Epics", "Stories", "Spikes"], [
-              ("h2", "One increment's artefacts"),
-              ("short", "artefacts", "Write one epic, one user story and one spike (question + time box) for an Oakfield uncertainty.", "Epic: ... Story: ... Spike: ..."),
-              ("short", "assign", "Assign the full role set to this increment in one short table of names/roles.", "Roles: ..."),
-              ("t", "SoL Week 12 independent: epic, story, spike; full role set; customer feedback to next sprint."),
-          ]),
-          A("Progress check: spike purpose", "Explain the purpose of a spike.", "Progress check", 8, ["Spikes"], [
-              ("h2", "Why spike"),
-              ("short", "why", "Why would Oakfield spike 'offline register' before promising it?", "Because..."),
-          ])),
-      ],
-      H("Homework: sprint review or stand-up", "Find one public description of a sprint review or stand-up and note what artefact was being discussed.", "sprint", 15, ["Agile artefacts"], [
-          ("h2", "Independent study"),
-          ("short", "find", "What event was described, and which artefact (epic, story, spike, board) was in play?", "Event: ... Artefact: ..."),
-      ])),
-    w(13, "Agile Delivery, Scaled Agile and Waterfall", "2026-12-07", "methodologies",
-      "LO1 / 1.3 — explain Agile incremental delivery; outline Scaled Agile; explain Waterfall structure, documentation, costs and client interaction",
-      ["lo1"],
-      [("w13-agile", "Explain Agile incremental delivery, changing requirements and client feedback"), ("w13-scaled", "Outline Scaled Agile and product increments"), ("w13-waterfall", "Explain Waterfall structure, documentation, costs and client interaction")],
-      [
-        L("Lesson 1: Agile incremental delivery", "Map changing requirements and client feedback onto an incremental plan.",
-          A("Retrieval: how Oakfield already changed", "Retrieve how the project has already changed after research and user analysis.", "Retrieval", 8, ["Agile"], [
-              ("h2", "Would a fixed long plan have survived?"),
-              ("short", "change", "Name two ways the Oakfield project has already changed since Week 1.", "1. ... 2. ..."),
-              ("single", "q1", "A characteristic of Agile that is not 'no documentation' is:",
-               [("a", "Never write anything down"), ("b", "Deliver in increments and use client feedback to change the next slice"), ("c", "Skip testing"), ("d", "Ignore regulation")],
-               "b", "Methodology choice is justified by context. Excluding users from increments can produce services that do not work in real life.", "Agile is not an excuse for no evidence."),
-          ]),
-          A("Increments and feedback", "Map Oakfield onto an incremental plan.", "Guided learning", 30, ["Agile", "Feedback"], [
-              ("h2", "Change is expected"),
-              ("short", "incr", "Describe three increments for Oakfield and what feedback you would seek after increment 1.", "Inc1: ... Inc2: ... Inc3: ... Feedback: ..."),
-              ("short", "change-req", "Give one requirement that might change after a tutor trial, and how Agile would absorb it.", "Change: ... Absorb: ..."),
-              ("t", "SoL Week 13: tutor compares Agile using the same client scenario. Increment board."),
-          ]),
-          A("Progress check: not 'no documentation'", "Name a characteristic of Agile that is not 'no documentation'.", "Progress check", 8, ["Agile"], [
-              ("h2", "Evidence still exists"),
-              ("short", "char", "Name one Agile characteristic besides 'working software', that still produces evidence for Task 1.", "Characteristic: ..."),
-          ])),
-        L("Lesson 2: Scaled Agile and product increments", "When more than one team must align.",
-          A("Retrieval: small-team Agile", "Retrieve small-team Agile before scaling.", "Retrieval", 8, ["Scaled Agile"], [
-              ("h2", "One team first"),
-              ("short", "small", "Why is Oakfield increment 1 probably a small-team problem, not a Scaled Agile programme?", "Because..."),
-          ]),
-          A("What Scaled Agile adds", "Outline product increments when several teams share a product.", "Guided learning", 30, ["Scaled Agile"], [
-              ("h2", "Alignment across teams"),
-              ("p", "intro", "Scaled Agile is not 'Agile but louder'. It is used when multiple teams must deliver a shared product increment to a cadence."),
-              ("short", "diff", "Give one difference between Agile and Scaled Agile.", "Difference: ..."),
-              ("short", "when", "When might a local-authority digital programme (not just Oakfield's first increment) justify Scaled Agile?", "When..."),
-              ("t", "SoL Week 13: Scaled Agile and product increments. Extension: Scaled vs small-team for this client."),
-          ]),
-          A("Progress check: one difference", "Explain one difference between Agile and Scaled Agile.", "Progress check", 8, ["Scaled Agile"], [
-              ("h2", "Difference"),
-              ("short", "d", "One difference, in a sentence.", "Scaled Agile..."),
-          ])),
-        L("Lesson 3: Waterfall and a justified choice", "When Waterfall documentation and staged client interaction might still be justified.",
-          A("Retrieval: uncertainty and regulation", "Retrieve Oakfield's uncertainty and regulatory load.", "Retrieval", 8, ["Waterfall"], [
-              ("h2", "Context for choice"),
-              ("short", "ctx", "Is Oakfield high-uncertainty, high-regulation, or both? Evidence?", "It is ... because ..."),
-          ]),
-          A("Recommend Agile or Waterfall", "Independent application: justified methodology choice.", "Independent application", 30, ["Waterfall", "Methodology selection"], [
-              ("h2", "Justify from context"),
-              ("p", "intro", "Waterfall: staged structure, heavier upfront documentation, different cost profile, client interaction often at stage gates. Choose from risk, regulation, client availability and uncertainty — not preference."),
-              ("short", "choice", "Recommend Agile or Waterfall for Oakfield increment 1. Justify with risk, regulation, client availability and uncertainty.", "Recommendation: ... Because: ..."),
-              ("short", "wf", "When might Waterfall still be justified for a different digital project in the same authority?", "Waterfall if..."),
-              ("t", "SoL Week 13 independent: recommend Agile or Waterfall. Decision tree for support."),
-          ]),
-          A("Progress check: justified by context", "Methodology choice is justified by context.", "Progress check", 8, ["Methodology"], [
-              ("h2", "Not a label"),
-              ("short", "why", "Write the one-sentence justification you would put in a proposal.", "We recommend ... because ..."),
-          ])),
-      ],
-      H("Homework: a delayed digital project", "Find a public case of a delayed digital project and suggest whether a fixed plan or changing requirements contributed.", "delay", 20, ["Methodology", "Public projects"], [
-          ("h2", "Independent study"),
-          ("short", "case", "Name the case and whether a fixed plan, changing requirements, or both, look relevant.", "Case: ... Factor: ..."),
-      ])),
-    w(14, "RAD, Lean and Methodology Selection", "2026-12-14", "methodologies",
-      "LO1 / 1.3 — explain RAD and Lean; compare methodologies and select one for a project",
-      ["lo1"],
-      [("w14-rad", "Explain RAD prototyping, reuse and suitability"), ("w14-lean", "Explain Lean waste reduction, late decisions and short iterations"), ("w14-select", "Compare methodologies and select one for a project")],
-      [
-        L("Lesson 1: RAD", "Prototyping, reuse and when RAD is suitable.",
-          A("Retrieval: Week 13 comparison", "Retrieve the Agile and Waterfall comparison.", "Retrieval", 8, ["RAD"], [
-              ("h2", "Retrieve Week 13"),
-              ("short", "aw", "In one line each, why Agile and why Waterfall might be chosen.", "Agile: ... Waterfall: ..."),
-              ("single", "q1", "RAD is most suitable when:",
-               [("a", "Users can try prototypes early and parts can be reused"), ("b", "You want to skip all security"), ("c", "The client can never be contacted"), ("d", "Documentation is banned")],
-               "a", "RAD is prototyping and reuse, not 'hack it on Friday'.", "Know when it fits Oakfield."),
-          ]),
-          A("RAD on Oakfield", "Apply RAD prototyping and reuse to the scenario.", "Guided learning", 30, ["RAD"], [
-              ("h2", "Prototype and reuse"),
-              ("short", "rad", "What would you prototype first, and what existing 365 component might you reuse?", "Prototype: ... Reuse: ..."),
-              ("short", "risk", "What risk appears if RAD is applied poorly?", "Risk: ..."),
-              ("t", "SoL Week 14: tutor models RAD. Worked prototype examples."),
-          ]),
-          A("Progress check: when RAD fits", "Explain when RAD prototyping would be suitable.", "Progress check", 8, ["RAD"], [
-              ("h2", "Suitability"),
-              ("short", "when", "Would RAD be suitable for Oakfield's booking form? Why?", "Yes/No: ... Because: ..."),
-          ])),
-        L("Lesson 2: Lean", "Waste reduction, late decisions and short iterations.",
-          A("Retrieval: what counts as waste", "Retrieve an Oakfield waste example.", "Retrieval", 8, ["Lean"], [
-              ("h2", "Waste"),
-              ("short", "waste", "Name one waste in Oakfield's current process (for example retyping registers).", "Waste: ..."),
-              ("single", "q1", "Lean is not:",
-               [("a", "Reducing wasted rework"), ("b", "Do less testing"), ("c", "Delaying decisions until you have evidence"), ("d", "Short iterations")],
-               "b", "Lean is not an excuse to skip testing. Wasted rework can delay access to public services.", "Keep quality; cut waste."),
-          ]),
-          A("Lean moves on Oakfield", "Apply waste reduction, late decisions, short iterations.", "Guided learning", 30, ["Lean"], [
-              ("h2", "Cut waste, keep learning"),
-              ("short", "apply", "Give one waste to cut, one decision to take late, and one short iteration for Oakfield.", "Waste: ... Late: ... Iteration: ..."),
-              ("t", "SoL Week 14: Lean waste reduction, late decisions, short iterations."),
-          ]),
-          A("Progress check: not less testing", "Lean is not treated as 'do less testing'.", "Progress check", 8, ["Lean"], [
-              ("h2", "Quality stays"),
-              ("short", "q", "Which testing would you keep even in a Lean Oakfield increment, and why?", "Keep: ... Why: ..."),
-          ])),
-        L("Lesson 3: Compare and select", "Compare Agile, Scaled Agile, Waterfall, RAD and Lean; write a client-readable justification.",
-          A("Retrieval: five names", "Retrieve the five methodology names.", "Retrieval", 8, ["Methodology"], [
-              ("h2", "The set"),
-              ("short", "five", "List Agile, Scaled Agile, Waterfall, RAD and Lean in any order with a three-word reminder each.", "1. ..."),
-          ]),
-          A("Select for the continuing project", "Independent application: comparison then a short justification a client could read.", "Independent application", 30, ["Methodology selection"], [
-              ("h2", "A justified proposal decision"),
-              ("p", "intro", "Methodology selection is a justified proposal decision, not a label."),
-              ("short", "grid", "Complete a comparison grid for Oakfield (one strength and one risk per methodology).", "Agile: ... SAFe-style: ... Waterfall: ... RAD: ... Lean: ..."),
-              ("short", "select", "Select one methodology for the continuing project. Write a short justification a client could read.", "We recommend ... because ..."),
-              ("t", "SoL Week 14 independent: select one methodology. Extension: risk if applied poorly."),
-          ]),
-          A("Progress check: more than preference", "Justify a methodology with more than a preference.", "Progress check", 8, ["Methodology"], [
-              ("h2", "Evidence"),
-              ("short", "j", "Quote the context factor (risk, regulation, availability, uncertainty) that decided it.", "Factor: ..."),
-          ])),
-      ],
-      H("Homework: waste in a familiar process", "Identify one waste in a familiar process, such as repeated data entry, and suggest a shorter iteration that would reduce it.", "waste", 15, ["Lean"], [
-          ("h2", "Independent study"),
-          ("short", "w", "Process, waste, and a shorter iteration that would reduce it.", "Process: ... Waste: ... Iteration: ..."),
-      ])),
+    WEEK_12,
+    WEEK_13,
+    WEEK_14,
     w(15, "User-Centred Design and Secure by Design", "2027-01-04", "ucd-security",
       "LO1 / 1.4 — explain UCD considerations and characteristics; apply UCD stages; apply secure by design to functional requirements",
       ["lo1"],
@@ -1422,13 +1250,44 @@ def week9_hire_refresh_ids() -> set[str]:
     return ids
 
 
+# Stub activity ids that already shipped in live 0.4.54 as planned Weeks 12–14.
+# Regenerating them requires an activity version bump for marking alignment.
+WEEKS_12_14_STUB_IDS = frozenset(
+    {
+        f"week-{week}-lesson-{lesson}-{suffix}"
+        for week in (12, 13, 14)
+        for lesson in (1, 2, 3)
+        for suffix in ("retrieval", "main", "formative")
+    }
+    | {
+        "week-12-homework-sprint",
+        "week-13-homework-delay",
+        "week-14-homework-waste",
+    }
+)
+
+
+def weeks_12_14_refresh_ids() -> set[str]:
+    """All Week 12–14 activity ids regenerated from week12/13/14_curriculum.py."""
+    ids: set[str] = set(WEEKS_12_14_STUB_IDS)
+    for spec in (WEEK_12, WEEK_13, WEEK_14):
+        n = spec["n"]
+        for index, lesson in enumerate(spec["lessons"], start=1):
+            for exercise in lesson["exercises"]:
+                ids.add(f"week-{n}-lesson-{index}-{exercise['id']}")
+        hw = spec["homework"]
+        ids.add(f"week-{n}-homework-{hw['id_suffix']}")
+    return ids
+
+
 def preserve_existing_activities(activities: list) -> list:
     """Keep published activity documents for existing ids (additive packages only).
 
     Existing published ids keep their committed blocks, marking definitions,
-    feedback and versions. Additive Week 9 hire-extension ids are always
-    regenerated from source so authoring fixes can land without a version bump
-    before first publication.
+    feedback and versions. Additive Week 9 hire-extension ids and all Week
+    12–14 expansion ids are always regenerated from source so authoring fixes
+    can land. Previously published Week 12–14 stubs bump to 0.2.0 because their
+    blocks and marking change in 0.4.55.
     """
     path = CONTENT / "activities.json"
     if not path.exists():
@@ -1437,7 +1296,7 @@ def preserve_existing_activities(activities: list) -> list:
         str(item.get("id")): item
         for item in json.loads(path.read_text(encoding="utf-8"))
     }
-    refresh = week9_hire_refresh_ids()
+    refresh = week9_hire_refresh_ids() | weeks_12_14_refresh_ids()
     merged = []
     for activity in activities:
         ident = str(activity.get("id"))
@@ -1445,6 +1304,9 @@ def preserve_existing_activities(activities: list) -> list:
         if prior is not None and ident not in refresh:
             merged.append(prior)
         else:
+            if ident in WEEKS_12_14_STUB_IDS:
+                activity = dict(activity)
+                activity["version"] = "0.2.0"
             merged.append(activity)
     return merged
 

@@ -1277,7 +1277,7 @@
     "metadata": {
       "title": "Lesson 1: Developer, operations and security",
       "kind": "session",
-      "summary": "Who writes code, who keeps a service running, who owns security.",
+      "summary": "Who builds, who keeps a service running, who protects it — and where those jobs overlap.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -1287,7 +1287,30 @@
       "activities": [
         "week-12-lesson-1-retrieval",
         "week-12-lesson-1-main",
-        "week-12-lesson-1-formative"
+        "week-12-lesson-1-formative",
+        "week-12-lesson-1-ex-04",
+        "week-12-lesson-1-ex-05",
+        "week-12-lesson-1-ex-06",
+        "week-12-lesson-1-ex-07",
+        "week-12-lesson-1-ex-08",
+        "week-12-lesson-1-ex-09",
+        "week-12-lesson-1-ex-10",
+        "week-12-lesson-1-ex-11",
+        "week-12-lesson-1-ex-12",
+        "week-12-lesson-1-ex-13",
+        "week-12-lesson-1-ex-14",
+        "week-12-lesson-1-ex-15",
+        "week-12-lesson-1-ex-16",
+        "week-12-lesson-1-ex-17",
+        "week-12-lesson-1-ex-18",
+        "week-12-lesson-1-ex-19",
+        "week-12-lesson-1-ex-20",
+        "week-12-lesson-1-ex-21",
+        "week-12-lesson-1-ex-22",
+        "week-12-lesson-1-ex-23",
+        "week-12-lesson-1-ex-24",
+        "week-12-lesson-1-ex-25",
+        "week-12-lesson-1-ex-26"
       ]
     }
   },
@@ -1299,7 +1322,7 @@
     "metadata": {
       "title": "Lesson 2: Tester and quality assurance",
       "kind": "session",
-      "summary": "Software tester and QA responsibilities.",
+      "summary": "Tester versus QA, defects, acceptance criteria and quality throughout — building on Week 9 without repeating test-level basics.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -1309,7 +1332,30 @@
       "activities": [
         "week-12-lesson-2-retrieval",
         "week-12-lesson-2-main",
-        "week-12-lesson-2-formative"
+        "week-12-lesson-2-formative",
+        "week-12-lesson-2-ex-04",
+        "week-12-lesson-2-ex-05",
+        "week-12-lesson-2-ex-06",
+        "week-12-lesson-2-ex-07",
+        "week-12-lesson-2-ex-08",
+        "week-12-lesson-2-ex-09",
+        "week-12-lesson-2-ex-10",
+        "week-12-lesson-2-ex-11",
+        "week-12-lesson-2-ex-12",
+        "week-12-lesson-2-ex-13",
+        "week-12-lesson-2-ex-14",
+        "week-12-lesson-2-ex-15",
+        "week-12-lesson-2-ex-16",
+        "week-12-lesson-2-ex-17",
+        "week-12-lesson-2-ex-18",
+        "week-12-lesson-2-ex-19",
+        "week-12-lesson-2-ex-20",
+        "week-12-lesson-2-ex-21",
+        "week-12-lesson-2-ex-22",
+        "week-12-lesson-2-ex-23",
+        "week-12-lesson-2-ex-24",
+        "week-12-lesson-2-ex-25",
+        "week-12-lesson-2-ex-26"
       ]
     }
   },
@@ -1321,7 +1367,7 @@
     "metadata": {
       "title": "Lesson 3: Sprint, epic, story, spike",
       "kind": "session",
-      "summary": "Write one epic, one user story and one spike for an uncertainty.",
+      "summary": "Create and judge Agile artefacts — and keep research spikes distinct from performance spike tests.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -1331,7 +1377,30 @@
       "activities": [
         "week-12-lesson-3-retrieval",
         "week-12-lesson-3-main",
-        "week-12-lesson-3-formative"
+        "week-12-lesson-3-formative",
+        "week-12-lesson-3-ex-04",
+        "week-12-lesson-3-ex-05",
+        "week-12-lesson-3-ex-06",
+        "week-12-lesson-3-ex-07",
+        "week-12-lesson-3-ex-08",
+        "week-12-lesson-3-ex-09",
+        "week-12-lesson-3-ex-10",
+        "week-12-lesson-3-ex-11",
+        "week-12-lesson-3-ex-12",
+        "week-12-lesson-3-ex-13",
+        "week-12-lesson-3-ex-14",
+        "week-12-lesson-3-ex-15",
+        "week-12-lesson-3-ex-16",
+        "week-12-lesson-3-ex-17",
+        "week-12-lesson-3-ex-18",
+        "week-12-lesson-3-ex-19",
+        "week-12-lesson-3-ex-20",
+        "week-12-lesson-3-ex-21",
+        "week-12-lesson-3-ex-22",
+        "week-12-lesson-3-ex-23",
+        "week-12-lesson-3-ex-24",
+        "week-12-lesson-3-ex-25",
+        "week-12-lesson-3-ex-26"
       ]
     }
   },
@@ -1341,9 +1410,9 @@
     "id": "week-12-homework",
     "version": "0.1.0",
     "metadata": {
-      "title": "Homework: sprint review or stand-up",
+      "title": "Homework: roles and artefacts on one sprint",
       "kind": "homework",
-      "summary": "Find one public description of a sprint review or stand-up and note what artefact was being discussed.",
+      "summary": "Apply developer, operations, security, tester and QA responsibilities with Agile artefacts on a realistic project slice.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
@@ -1363,7 +1432,7 @@
     "metadata": {
       "title": "Lesson 1: Agile incremental delivery",
       "kind": "session",
-      "summary": "Map changing requirements and client feedback onto an incremental plan.",
+      "summary": "Deliver working software in increments, take feedback, and decide what ships first, without pretending Agile means no plan.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -1373,7 +1442,30 @@
       "activities": [
         "week-13-lesson-1-retrieval",
         "week-13-lesson-1-main",
-        "week-13-lesson-1-formative"
+        "week-13-lesson-1-formative",
+        "week-13-lesson-1-ex-04",
+        "week-13-lesson-1-ex-05",
+        "week-13-lesson-1-ex-06",
+        "week-13-lesson-1-ex-07",
+        "week-13-lesson-1-ex-08",
+        "week-13-lesson-1-ex-09",
+        "week-13-lesson-1-ex-10",
+        "week-13-lesson-1-ex-11",
+        "week-13-lesson-1-ex-12",
+        "week-13-lesson-1-ex-13",
+        "week-13-lesson-1-ex-14",
+        "week-13-lesson-1-ex-15",
+        "week-13-lesson-1-ex-16",
+        "week-13-lesson-1-ex-17",
+        "week-13-lesson-1-ex-18",
+        "week-13-lesson-1-ex-19",
+        "week-13-lesson-1-ex-20",
+        "week-13-lesson-1-ex-21",
+        "week-13-lesson-1-ex-22",
+        "week-13-lesson-1-ex-23",
+        "week-13-lesson-1-ex-24",
+        "week-13-lesson-1-ex-25",
+        "week-13-lesson-1-ex-26"
       ]
     }
   },
@@ -1385,7 +1477,7 @@
     "metadata": {
       "title": "Lesson 2: Scaled Agile and product increments",
       "kind": "session",
-      "summary": "When more than one team must align.",
+      "summary": "When several teams must align on objectives, dependencies and integrated increments.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -1395,7 +1487,30 @@
       "activities": [
         "week-13-lesson-2-retrieval",
         "week-13-lesson-2-main",
-        "week-13-lesson-2-formative"
+        "week-13-lesson-2-formative",
+        "week-13-lesson-2-ex-04",
+        "week-13-lesson-2-ex-05",
+        "week-13-lesson-2-ex-06",
+        "week-13-lesson-2-ex-07",
+        "week-13-lesson-2-ex-08",
+        "week-13-lesson-2-ex-09",
+        "week-13-lesson-2-ex-10",
+        "week-13-lesson-2-ex-11",
+        "week-13-lesson-2-ex-12",
+        "week-13-lesson-2-ex-13",
+        "week-13-lesson-2-ex-14",
+        "week-13-lesson-2-ex-15",
+        "week-13-lesson-2-ex-16",
+        "week-13-lesson-2-ex-17",
+        "week-13-lesson-2-ex-18",
+        "week-13-lesson-2-ex-19",
+        "week-13-lesson-2-ex-20",
+        "week-13-lesson-2-ex-21",
+        "week-13-lesson-2-ex-22",
+        "week-13-lesson-2-ex-23",
+        "week-13-lesson-2-ex-24",
+        "week-13-lesson-2-ex-25",
+        "week-13-lesson-2-ex-26"
       ]
     }
   },
@@ -1405,9 +1520,9 @@
     "id": "week-13-lesson-3",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 3: Waterfall and a justified choice",
+      "title": "Lesson 3: Waterfall structure, documentation and client interaction",
       "kind": "session",
-      "summary": "When Waterfall documentation and staged client interaction might still be justified.",
+      "summary": "Sequential stages, approvals and change control, suitable when characteristics fit, not a second-class method.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -1417,7 +1532,30 @@
       "activities": [
         "week-13-lesson-3-retrieval",
         "week-13-lesson-3-main",
-        "week-13-lesson-3-formative"
+        "week-13-lesson-3-formative",
+        "week-13-lesson-3-ex-04",
+        "week-13-lesson-3-ex-05",
+        "week-13-lesson-3-ex-06",
+        "week-13-lesson-3-ex-07",
+        "week-13-lesson-3-ex-08",
+        "week-13-lesson-3-ex-09",
+        "week-13-lesson-3-ex-10",
+        "week-13-lesson-3-ex-11",
+        "week-13-lesson-3-ex-12",
+        "week-13-lesson-3-ex-13",
+        "week-13-lesson-3-ex-14",
+        "week-13-lesson-3-ex-15",
+        "week-13-lesson-3-ex-16",
+        "week-13-lesson-3-ex-17",
+        "week-13-lesson-3-ex-18",
+        "week-13-lesson-3-ex-19",
+        "week-13-lesson-3-ex-20",
+        "week-13-lesson-3-ex-21",
+        "week-13-lesson-3-ex-22",
+        "week-13-lesson-3-ex-23",
+        "week-13-lesson-3-ex-24",
+        "week-13-lesson-3-ex-25",
+        "week-13-lesson-3-ex-26"
       ]
     }
   },
@@ -1427,9 +1565,9 @@
     "id": "week-13-homework",
     "version": "0.1.0",
     "metadata": {
-      "title": "Homework: a delayed digital project",
+      "title": "Homework: compare Agile, Scaled Agile and Waterfall",
       "kind": "homework",
-      "summary": "Find a public case of a delayed digital project and suggest whether a fixed plan or changing requirements contributed.",
+      "summary": "Use one scenario to compare the three approaches across requirements, team size, dependencies, uncertainty and client involvement.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
@@ -1447,9 +1585,9 @@
     "id": "week-14-lesson-1",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 1: RAD",
+      "title": "Lesson 1: Rapid Application Development",
       "kind": "session",
-      "summary": "Prototyping, reuse and when RAD is suitable.",
+      "summary": "RAD prototyping, reuse, user feedback and when rapid development is appropriate — building on Week 8.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -1459,7 +1597,30 @@
       "activities": [
         "week-14-lesson-1-retrieval",
         "week-14-lesson-1-main",
-        "week-14-lesson-1-formative"
+        "week-14-lesson-1-formative",
+        "week-14-lesson-1-ex-04",
+        "week-14-lesson-1-ex-05",
+        "week-14-lesson-1-ex-06",
+        "week-14-lesson-1-ex-07",
+        "week-14-lesson-1-ex-08",
+        "week-14-lesson-1-ex-09",
+        "week-14-lesson-1-ex-10",
+        "week-14-lesson-1-ex-11",
+        "week-14-lesson-1-ex-12",
+        "week-14-lesson-1-ex-13",
+        "week-14-lesson-1-ex-14",
+        "week-14-lesson-1-ex-15",
+        "week-14-lesson-1-ex-16",
+        "week-14-lesson-1-ex-17",
+        "week-14-lesson-1-ex-18",
+        "week-14-lesson-1-ex-19",
+        "week-14-lesson-1-ex-20",
+        "week-14-lesson-1-ex-21",
+        "week-14-lesson-1-ex-22",
+        "week-14-lesson-1-ex-23",
+        "week-14-lesson-1-ex-24",
+        "week-14-lesson-1-ex-25",
+        "week-14-lesson-1-ex-26"
       ]
     }
   },
@@ -1469,9 +1630,9 @@
     "id": "week-14-lesson-2",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 2: Lean",
+      "title": "Lesson 2: Lean Software Development",
       "kind": "session",
-      "summary": "Waste reduction, late decisions and short iterations.",
+      "summary": "Deliver value, cut waste, decide late with evidence, keep short iterations — without cutting testing, security or accessibility.",
       "sortOrder": 2,
       "defaultOpen": false,
       "status": "available"
@@ -1481,7 +1642,30 @@
       "activities": [
         "week-14-lesson-2-retrieval",
         "week-14-lesson-2-main",
-        "week-14-lesson-2-formative"
+        "week-14-lesson-2-formative",
+        "week-14-lesson-2-ex-04",
+        "week-14-lesson-2-ex-05",
+        "week-14-lesson-2-ex-06",
+        "week-14-lesson-2-ex-07",
+        "week-14-lesson-2-ex-08",
+        "week-14-lesson-2-ex-09",
+        "week-14-lesson-2-ex-10",
+        "week-14-lesson-2-ex-11",
+        "week-14-lesson-2-ex-12",
+        "week-14-lesson-2-ex-13",
+        "week-14-lesson-2-ex-14",
+        "week-14-lesson-2-ex-15",
+        "week-14-lesson-2-ex-16",
+        "week-14-lesson-2-ex-17",
+        "week-14-lesson-2-ex-18",
+        "week-14-lesson-2-ex-19",
+        "week-14-lesson-2-ex-20",
+        "week-14-lesson-2-ex-21",
+        "week-14-lesson-2-ex-22",
+        "week-14-lesson-2-ex-23",
+        "week-14-lesson-2-ex-24",
+        "week-14-lesson-2-ex-25",
+        "week-14-lesson-2-ex-26"
       ]
     }
   },
@@ -1491,9 +1675,9 @@
     "id": "week-14-lesson-3",
     "version": "0.1.0",
     "metadata": {
-      "title": "Lesson 3: Compare and select",
+      "title": "Lesson 3: Comparing and selecting methodologies",
       "kind": "session",
-      "summary": "Compare Agile, Scaled Agile, Waterfall, RAD and Lean; write a client-readable justification.",
+      "summary": "Compare Agile, Scaled Agile, Waterfall, RAD and Lean; justify a choice from scenario evidence — approaches can complement.",
       "sortOrder": 3,
       "defaultOpen": false,
       "status": "available"
@@ -1503,7 +1687,30 @@
       "activities": [
         "week-14-lesson-3-retrieval",
         "week-14-lesson-3-main",
-        "week-14-lesson-3-formative"
+        "week-14-lesson-3-formative",
+        "week-14-lesson-3-ex-04",
+        "week-14-lesson-3-ex-05",
+        "week-14-lesson-3-ex-06",
+        "week-14-lesson-3-ex-07",
+        "week-14-lesson-3-ex-08",
+        "week-14-lesson-3-ex-09",
+        "week-14-lesson-3-ex-10",
+        "week-14-lesson-3-ex-11",
+        "week-14-lesson-3-ex-12",
+        "week-14-lesson-3-ex-13",
+        "week-14-lesson-3-ex-14",
+        "week-14-lesson-3-ex-15",
+        "week-14-lesson-3-ex-16",
+        "week-14-lesson-3-ex-17",
+        "week-14-lesson-3-ex-18",
+        "week-14-lesson-3-ex-19",
+        "week-14-lesson-3-ex-20",
+        "week-14-lesson-3-ex-21",
+        "week-14-lesson-3-ex-22",
+        "week-14-lesson-3-ex-23",
+        "week-14-lesson-3-ex-24",
+        "week-14-lesson-3-ex-25",
+        "week-14-lesson-3-ex-26"
       ]
     }
   },
@@ -1513,9 +1720,9 @@
     "id": "week-14-homework",
     "version": "0.1.0",
     "metadata": {
-      "title": "Homework: waste in a familiar process",
+      "title": "Homework: recommend a methodology for a case study",
       "kind": "homework",
-      "summary": "Identify one waste in a familiar process, such as repeated data entry, and suggest a shorter iteration that would reduce it.",
+      "summary": "Integrated case study: recommend and justify a methodology, considering alternatives, benefits, limitations, constraints and risks.",
       "sortOrder": 4,
       "defaultOpen": false,
       "status": "available"
