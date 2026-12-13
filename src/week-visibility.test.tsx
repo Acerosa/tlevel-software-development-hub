@@ -108,8 +108,8 @@ describe("live week visibility", () => {
   });
 
   it("Test 4 — async hydration updates home and sidebar from the live package", async () => {
-    // Week 12 stays planned in the bundled package; the live overlay posts it.
-    const live = withWeekStatus(bundled, { "week-12": "available" });
+    // Week 15 stays planned in the bundled package; the live overlay posts it.
+    const live = withWeekStatus(bundled, { "week-15": "available" });
     render(
       <DeferredCurriculum live={live}>
         {(pkg) => (
@@ -120,10 +120,10 @@ describe("live week visibility", () => {
         )}
       </DeferredCurriculum>
     );
-    expect(screen.queryByRole("link", { name: "Open Week 12" })).toBeNull();
-    expect(within(screen.getByRole("navigation", { name: "Course sections" })).queryByRole("link", { name: /^Week 12(?!\d)/ })).toBeNull();
-    expect(await screen.findByRole("link", { name: "Open Week 12" })).toBeTruthy();
-    expect(within(screen.getByRole("navigation", { name: "Course sections" })).getByRole("link", { name: /^Week 12(?!\d)/ })).toBeTruthy();
+    expect(screen.queryByRole("link", { name: "Open Week 15" })).toBeNull();
+    expect(within(screen.getByRole("navigation", { name: "Course sections" })).queryByRole("link", { name: /^Week 15(?!\d)/ })).toBeNull();
+    expect(await screen.findByRole("link", { name: "Open Week 15" })).toBeTruthy();
+    expect(within(screen.getByRole("navigation", { name: "Course sections" })).getByRole("link", { name: /^Week 15(?!\d)/ })).toBeTruthy();
   });
 
   it("keeps bundled session release when live publication omits session status", () => {

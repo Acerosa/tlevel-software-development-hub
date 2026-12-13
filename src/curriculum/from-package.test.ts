@@ -65,7 +65,7 @@ describe("T Level package hydration", () => {
     expect(weeks[1].weekCommencing).toBe("2026-09-07");
     expect(weeks[21].openable).toBe(false);
     expect(weeks[21].status).toBe("planned");
-    expect(weeks.filter((week) => week.openable)).toHaveLength(11);
+    expect(weeks.filter((week) => week.openable)).toHaveLength(14);
     expect(isWeekAvailable("available")).toBe(true);
     expect(isWeekAvailable("planned")).toBe(false);
     expect(isWeekAvailable("archived")).toBe(false);

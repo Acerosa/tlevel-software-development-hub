@@ -1,5 +1,5 @@
 {
-  "auditedPublishedActivities": 493,
+  "auditedPublishedActivities": 700,
   "highMediumCount": 2,
   "findings": [
     {
@@ -27,30 +27,6 @@
       "issue": "\"Name one...\" prompt inherits default minChars 200",
       "min": 200,
       "prompt": "Name one constraint, one in-scope need and one milestone that could slip."
-    },
-    {
-      "severity": "low",
-      "id": "week-12-lesson-2-formative",
-      "blockId": "week-12-lesson-2-formative-place",
-      "issue": "\"Name one...\" prompt inherits default minChars 200",
-      "min": 200,
-      "prompt": "Name one QA activity that belongs before coding finishes."
-    },
-    {
-      "severity": "low",
-      "id": "week-13-lesson-1-formative",
-      "blockId": "week-13-lesson-1-formative-char",
-      "issue": "\"Name one...\" prompt inherits default minChars 200",
-      "min": 200,
-      "prompt": "Name one Agile characteristic besides 'working software', that still produces evidence for Task 1."
-    },
-    {
-      "severity": "low",
-      "id": "week-14-lesson-2-retrieval",
-      "blockId": "week-14-lesson-2-retrieval-waste",
-      "issue": "\"Name one...\" prompt inherits default minChars 200",
-      "min": 200,
-      "prompt": "Name one waste in Oakfield's current process (for example retyping registers)."
     },
     {
       "severity": "low",

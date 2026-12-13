@@ -38,7 +38,7 @@ test("week catalogue activities keep interactive blocks in the bundled package",
 test("the converted T Level package keeps Foundations identity and activity ids", () => {
   assert.equal(pkg.hub.id, "tlevel-software-development");
   assert.equal(pkg.curriculum.metadata.course, "t-level-digital-software-development");
-  assert.equal(pkg.version, "0.4.54");
+  assert.equal(pkg.version, "0.4.55");
   const foundationIds = pkg.activities
     .filter((item) => String(item.id).startsWith("foundations-"))
     .map((item) => item.id);
@@ -121,9 +121,21 @@ test("Week 2 taught lessons use the curated 18-exercise activity model", () => {
   assert.equal(week2Total, 55);
 });
 
-test("Weeks 3, 4, 6 and 12 to 22 keep retrieval, main and formative activity ids", () => {
+test("Weeks 3, 4, 6 and 15 to 22 keep retrieval, main and formative activity ids", () => {
   for (let week = 3; week <= 22; week += 1) {
-    if (week === 5 || week === 7 || week === 8 || week === 9 || week === 10 || week === 11) continue;
+    if (
+      week === 5 ||
+      week === 7 ||
+      week === 8 ||
+      week === 9 ||
+      week === 10 ||
+      week === 11 ||
+      week === 12 ||
+      week === 13 ||
+      week === 14
+    ) {
+      continue;
+    }
     for (let lesson = 1; lesson <= 3; lesson += 1) {
       const session = pkg.sessions.find((item) => item.id === `week-${week}-lesson-${lesson}`);
       assert.deepEqual(session.relationships.activities, [
@@ -286,7 +298,7 @@ test("Week 7 expanded exercises stay available with 18 activities per lesson", (
   assert.equal(total, 55);
 });
 
-test("bundled week status posts Weeks 1 to 11 as available", () => {
+test("bundled week status posts Weeks 1 to 14 as available", () => {
   const statuses = pkg.weeks.map((week) => [week.id, week.metadata.status, week.metadata.teachingWeek]);
   assert.equal(pkg.weeks[0].metadata.status, "available");
   assert.equal(pkg.weeks[0].id, "week-1");
@@ -296,9 +308,11 @@ test("bundled week status posts Weeks 1 to 11 as available", () => {
   assert.equal(pkg.weeks.find((item) => item.id === "week-8").metadata.status, "available");
   assert.equal(pkg.weeks.find((item) => item.id === "week-9").metadata.status, "available");
   assert.equal(pkg.weeks.find((item) => item.id === "week-11").metadata.status, "available");
+  assert.equal(pkg.weeks.find((item) => item.id === "week-12").metadata.status, "available");
+  assert.equal(pkg.weeks.find((item) => item.id === "week-14").metadata.status, "available");
   for (const week of pkg.weeks) {
     const n = week.metadata.teachingWeek;
-    const expected = n <= 11 ? "available" : "planned";
+    const expected = n <= 14 ? "available" : "planned";
     assert.equal(week.metadata.status, expected, week.id + " status");
   }
   assert.equal(statuses.length, 22);
@@ -308,7 +322,7 @@ test("generator marks posted teaching weeks available via POSTED_TEACHING_WEEKS"
   const source = read("scripts/generate-os-curriculum.py");
   assert.match(
     source,
-    /POSTED_TEACHING_WEEKS\s*=\s*frozenset\(\{1,\s*2,\s*3,\s*4,\s*5,\s*6,\s*7,\s*8,\s*9,\s*10,\s*11\}\)/
+    /POSTED_TEACHING_WEEKS\s*=\s*frozenset\(\{1,\s*2,\s*3,\s*4,\s*5,\s*6,\s*7,\s*8,\s*9,\s*10,\s*11,\s*12,\s*13,\s*14\}\)/
   );
   assert.match(source, /HELD_SESSION_IDS/);
   assert.match(source, /available" if n in POSTED_TEACHING_WEEKS else "planned"/);

@@ -433,7 +433,7 @@
     "metadata": {
       "teachingWeek": 12,
       "title": "Remaining Team Roles and Agile Artefacts",
-      "status": "planned",
+      "status": "available",
       "phase": "digital-team",
       "professionalPractice": "LO1 / 1.2 — identify developer, operations and security roles; explain tester and QA; use Agile sprints, epics, stories and spikes",
       "route": "weeks/week-12/",
@@ -466,9 +466,9 @@
     "metadata": {
       "teachingWeek": 13,
       "title": "Agile Delivery, Scaled Agile and Waterfall",
-      "status": "planned",
+      "status": "available",
       "phase": "methodologies",
-      "professionalPractice": "LO1 / 1.3 — explain Agile incremental delivery; outline Scaled Agile; explain Waterfall structure, documentation, costs and client interaction",
+      "professionalPractice": "LO1 / 1.3 - explain Agile incremental delivery; outline Scaled Agile; explain Waterfall structure, documentation, costs and client interaction",
       "route": "weeks/week-13/",
       "weekCommencing": "2026-12-07",
       "releaseDate": null,
@@ -499,7 +499,7 @@
     "metadata": {
       "teachingWeek": 14,
       "title": "RAD, Lean and Methodology Selection",
-      "status": "planned",
+      "status": "available",
       "phase": "methodologies",
       "professionalPractice": "LO1 / 1.3 — explain RAD and Lean; compare methodologies and select one for a project",
       "route": "weeks/week-14/",

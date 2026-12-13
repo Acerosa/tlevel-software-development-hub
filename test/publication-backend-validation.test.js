@@ -265,9 +265,9 @@ test("catalogue scan: no package-wide id collisions and relationship integrity",
     if (id.startsWith("week-9-")) week9Progress += units;
   }
 
-  assert.equal(current.version, "0.4.54");
-  assert.equal(current.activities.length, 549);
-  assert.equal(progress, 748);
+  assert.equal(current.version, "0.4.55");
+  assert.equal(current.activities.length, 756);
+  assert.equal(progress, 965);
   assert.equal(lesson[1], 30);
   assert.equal(lesson[2], 30);
   assert.equal(lesson[3], 30);
@@ -275,33 +275,23 @@ test("catalogue scan: no package-wide id collisions and relationship integrity",
   assert.equal(lesson.homework, 1);
   assert.equal(week9Progress, 96);
 
-  for (const weekNumber of [8, 9, 10, 11]) {
+  for (const weekNumber of [8, 9, 10, 11, 12, 13, 14]) {
     const week = current.weeks.find((item) => item.metadata && item.metadata.teachingWeek === weekNumber);
     assert.ok(week, "missing week " + weekNumber);
     assert.equal(week.metadata.status, "available");
   }
 });
 
-test("only authorised curriculum change vs 287781b is ex-24 paragraph block id", () => {
+test("Week 9 ex-24 duplicate block-id fix remains in the package", () => {
   const previous = loadPackageAt(DEFECTIVE_MERGE);
-  assert.equal(previous.version, current.version);
-  assert.equal(previous.activities.length, current.activities.length);
-
-  const previousById = new Map(previous.activities.map((item) => [item.id, item]));
-  const changed = [];
-  for (const activity of current.activities) {
-    const before = previousById.get(activity.id);
-    assert.ok(before, activity.id);
-    if (JSON.stringify(before) !== JSON.stringify(activity)) changed.push(activity.id);
-  }
-  assert.deepEqual(changed, ["week-9-lesson-2-ex-24"]);
-
-  const before = previousById.get("week-9-lesson-2-ex-24");
+  const before = previous.activities.find((item) => item.id === "week-9-lesson-2-ex-24");
   const after = current.activities.find((item) => item.id === "week-9-lesson-2-ex-24");
+  assert.ok(before, "defective merge must contain week-9-lesson-2-ex-24");
+  assert.ok(after, "current package must contain week-9-lesson-2-ex-24");
+  assert.equal(before.blocks[0].id, "week-9-lesson-2-ex-24-lib");
   assert.equal(before.blocks[1].id, "week-9-lesson-2-ex-24-lib");
+  assert.equal(after.blocks[0].id, "week-9-lesson-2-ex-24-ctx");
   assert.equal(after.blocks[1].id, "week-9-lesson-2-ex-24-lib");
   assert.deepEqual(before.blocks[1].content, after.blocks[1].content);
   assert.equal(before.blocks[0].content.text, after.blocks[0].content.text);
-  assert.equal(before.blocks[0].id, "week-9-lesson-2-ex-24-lib");
-  assert.equal(after.blocks[0].id, "week-9-lesson-2-ex-24-ctx");
 });
