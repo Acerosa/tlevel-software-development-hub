@@ -159,6 +159,34 @@ test("Week 12 to 14 progress-unit totals are explicit", () => {
   assert.equal(totals[14], 87);
 });
 
+test("Week 12 to 14 single-choice answers are not length outliers", () => {
+  // Independent review gate: correct length / mean distractor length >= 1.35
+  // or absolute advantage >= 35 characters.
+  const flagged = [];
+  for (const activity of pkg.activities) {
+    if (!/^week-1[234]-/.test(activity.id)) continue;
+    for (const block of activity.blocks || []) {
+      if (block.type !== "single-choice") continue;
+      const content = block.content || {};
+      const correctId = content.correctOptionId;
+      const options = content.options || [];
+      const correct = options.find((item) => item.id === correctId);
+      assert.ok(correct, activity.id);
+      const distractors = options.filter((item) => item.id !== correctId);
+      const mean =
+        distractors.reduce((sum, item) => sum + String(item.label || "").length, 0) /
+        distractors.length;
+      const correctLen = String(correct.label || "").length;
+      const ratio = correctLen / mean;
+      const advantage = correctLen - mean;
+      if (ratio >= 1.35 || advantage >= 35) {
+        flagged.push(`${block.id} ratio=${ratio.toFixed(2)} adv=${advantage.toFixed(1)}`);
+      }
+    }
+  }
+  assert.deepEqual(flagged, []);
+});
+
 test("Weeks 15 to 22 remain planned", () => {
   for (let week = 15; week <= 22; week += 1) {
     assert.equal(

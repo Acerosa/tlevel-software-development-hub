@@ -42597,7 +42597,7 @@
           "relationships": {},
           "type": "paragraph",
           "content": {
-            "text": "Week 11 covered product owner, Scrum master, technical lead, project manager, systems analyst and UX/UI designer. Today adds developer, operations and security."
+            "text": "Week 11 covered product owner, Scrum master, technical lead, project manager, systems analyst and user experience (UX)/user interface (UI) designer. Today adds developer, operations and security."
           }
         },
         {
@@ -42964,7 +42964,7 @@
             "questionId": "week-12-lesson-1-ex-06:fs",
             "sourceQuestionId": "fs",
             "sourceType": "single",
-            "prompt": "A full-stack developer works on both the booking screen and the booking API for a healthcare appointments system. What should they still not decide alone?",
+            "prompt": "A full-stack developer works on both the booking screen and the booking Application Programming Interface (API) for a healthcare appointments system. What should they still not decide alone?",
             "options": [
               {
                 "id": "a",
@@ -47745,7 +47745,7 @@
             "formative": true,
             "questionId": "week-12-lesson-3-ex-19:split",
             "sourceQuestionId": "split",
-            "prompt": "Epic: 'Residents can apply for a parking permit online.' Write three user stories that together move toward that epic without trying to finish everything at once.",
+            "prompt": "Epic: 'Residents can apply for a parking permit online.' Write three user stories that together move towards that epic without trying to finish everything at once.",
             "placeholder": "1. ... 2. ... 3. ...",
             "guidance": "Examples: start application, upload proof, see status. Each should be independently valuable and testable.",
             "minChars": 90
@@ -48217,7 +48217,7 @@
             "sourceQuestionId": "project",
             "prompt": "Name your project and the user who benefits from the next sprint.",
             "placeholder": "Project: ... User: ...",
-            "guidance": "One concrete project and one primary user is enough.",
+            "guidance": "One concrete project and one primary user is enough. Equivalent wording is accepted.",
             "minChars": 40
           }
         },
@@ -48235,7 +48235,7 @@
             "sourceQuestionId": "roles",
             "prompt": "For that sprint, state what the developer, operations, security, tester and QA each own. Name one task that is shared between two of them.",
             "placeholder": "Developer: ... Operations: ... Security: ... Tester: ... QA: ... Shared: ...",
-            "guidance": "Keep Week 11 roles out unless you only consult them. Show shared work without erasing who leads.",
+            "guidance": "Keep Week 11 roles out unless you only consult them. Show shared work without erasing who leads. Equivalent wording is accepted.",
             "minChars": 120
           }
         },
@@ -48253,7 +48253,7 @@
             "sourceQuestionId": "artefacts",
             "prompt": "Write one epic, two user stories with acceptance criteria outlines, and one research spike (question + time box). Say which stories fit the sprint backlog and which wait on the product backlog.",
             "placeholder": "Epic: ... Stories: ... Spike: ... Sprint backlog: ... Product backlog: ...",
-            "guidance": "Keep the research spike distinct from any performance load test. Stories in the sprint must be thin enough to finish.",
+            "guidance": "Keep the research spike distinct from any performance load test. Stories in the sprint must be thin enough to finish. Equivalent wording is accepted.",
             "minChars": 140
           }
         },
@@ -48271,7 +48271,7 @@
             "sourceQuestionId": "risk",
             "prompt": "Describe one delivery-versus-security or quality tension on this sprint and the most appropriate action.",
             "placeholder": "Tension: ... Action: ...",
-            "guidance": "Name the risk and the responsible action. Do not invent a pass by hiding the issue.",
+            "guidance": "Name the risk and the responsible action. Do not invent a pass by hiding the issue. Equivalent wording is accepted.",
             "minChars": 60
           }
         }
@@ -48557,7 +48557,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Never document anything, skip testing, and avoid stakeholder reviews entirely"
+                "label": "Skip documentation, testing and stakeholder reviews because short cycles make evidence optional"
               },
               {
                 "id": "b",
@@ -48632,15 +48632,15 @@
               },
               {
                 "id": "b",
-                "label": "Because clients never need a finished product and testing can wait forever"
+                "label": "Because clients only need a demo slice and finished quality can wait until after go-live"
               },
               {
                 "id": "c",
-                "label": "Because testing is banned until the final month in every logistics programme"
+                "label": "Because testing should wait until the final month in every logistics programme"
               },
               {
                 "id": "d",
-                "label": "Because documentation is forbidden in logistics and planning is optional"
+                "label": "Because documentation and planning can be dropped once a depot scan demo exists"
               }
             ],
             "correctOptionId": "a",
@@ -48699,7 +48699,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Ignore the request forever because the first written plan must never change at all"
+                "label": "Reject the request outright because the first written plan must stay unchanged"
               },
               {
                 "id": "b",
@@ -48849,7 +48849,7 @@
               },
               {
                 "id": "c",
-                "label": "Never, because stakeholder feedback always slows developers too much"
+                "label": "As late as possible, because frequent feedback is assumed to slow developers"
               },
               {
                 "id": "d",
@@ -48912,19 +48912,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Whoever typed the most lines of code today"
+                "label": "The developer who wrote the most code this week, treating effort as priority"
               },
               {
                 "id": "b",
-                "label": "A random learner in the corridor"
+                "label": "Any available learner nearby, because classroom proximity equals ownership"
               },
               {
                 "id": "c",
-                "label": "The canteen manager"
+                "label": "The network technician, because infrastructure must outrank every feature request"
               },
               {
                 "id": "d",
-                "label": "The product owner, using tutor feedback and what is feasible"
+                "label": "The product owner, informed by tutor feedback and what the team can deliver"
               }
             ],
             "correctOptionId": "d",
@@ -49058,15 +49058,15 @@
               },
               {
                 "id": "b",
-                "label": "Guaranteed zero defects forever"
+                "label": "A permanent guarantee that every defect is removed without further testing"
               },
               {
                 "id": "c",
-                "label": "No need for any cost or schedule conversation"
+                "label": "No further need for any cost, schedule or risk conversation with sponsors"
               },
               {
                 "id": "d",
-                "label": "Automatic legal compliance without review"
+                "label": "Automatic legal and accessibility compliance without specialist review"
               }
             ],
             "correctOptionId": "a",
@@ -49125,19 +49125,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Stakeholders can never be involved in any increment review"
+                "label": "Stakeholder reviews become optional, so increments rarely get real user input"
               },
               {
                 "id": "b",
-                "label": "Working software is forbidden until year three under every contract"
+                "label": "Working software must wait until every future requirement is fully frozen"
               },
               {
                 "id": "c",
-                "label": "Product backlogs are illegal for software teams in the United Kingdom"
+                "label": "Ordered backlogs add no value once more than one developer joins the team"
               },
               {
                 "id": "d",
-                "label": "Undisciplined change can blur scope, cost and contractual clarity when governance is weak"
+                "label": "Weak governance can let change blur scope, cost and contractual clarity"
               }
             ],
             "correctOptionId": "d",
@@ -49869,19 +49869,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Working software is reviewed with stakeholders during the project"
+                "label": "Working software is reviewed with stakeholders during the project, not only at the end"
               },
               {
                 "id": "b",
-                "label": "Changing requirements can be absorbed through backlog ordering"
+                "label": "Changing requirements can be absorbed by refining and reordering the backlog"
               },
               {
                 "id": "c",
-                "label": "Agile means the team can skip accessibility and security because increments are short"
+                "label": "Agile lets teams skip accessibility and security checks because cycles are short"
               },
               {
                 "id": "d",
-                "label": "Collaboration helps decide what to build next"
+                "label": "Collaboration with users and the team helps decide what to build next"
               }
             ],
             "correctOptionId": "c",
@@ -50435,7 +50435,7 @@
               },
               {
                 "id": "b",
-                "label": "Abolish all planning meetings forever and let each team invent its own goals"
+                "label": "Drop joint planning so each team invents its own goals without shared priorities"
               },
               {
                 "id": "c",
@@ -50502,11 +50502,11 @@
             "options": [
               {
                 "id": "a",
-                "label": "Each team ships an unrelated pet project"
+                "label": "Each team ships an unrelated internal experiment with no shared customer outcome"
               },
               {
                 "id": "b",
-                "label": "Reporting changes its logo font only"
+                "label": "Reporting only refreshes its logo font while booking and payment stay unfinished"
               },
               {
                 "id": "c",
@@ -50514,7 +50514,7 @@
               },
               {
                 "id": "d",
-                "label": "Authentication rewrites every library with no booking impact"
+                "label": "Authentication rewrites libraries in isolation with no effect on the booking journey"
               }
             ],
             "correctOptionId": "c",
@@ -50573,15 +50573,15 @@
             "options": [
               {
                 "id": "a",
-                "label": "Pretend the token format does not matter"
+                "label": "Assume the token format can stay undefined until the final integration weekend"
               },
               {
                 "id": "b",
-                "label": "Each invent a different token shape and hope integration day is lucky"
+                "label": "Each invent a different token shape and hope the joint release still integrates cleanly"
               },
               {
                 "id": "c",
-                "label": "Delete authentication so booking has nothing to wait for"
+                "label": "Remove authentication entirely so booking no longer depends on a shared login contract"
               },
               {
                 "id": "d",
@@ -50715,15 +50715,15 @@
             "options": [
               {
                 "id": "a",
-                "label": "Never sharing roadmaps so each team stays 'Agile'"
+                "label": "Keeping roadmaps private so each team can claim it is being independently Agile"
               },
               {
                 "id": "b",
-                "label": "Only emailing after a production outage"
+                "label": "Sending a single email after a production outage to explain what already failed"
               },
               {
                 "id": "c",
-                "label": "Hiding interface changes until go-live"
+                "label": "Holding interface changes secret until go-live so partners cannot prepare"
               },
               {
                 "id": "d",
@@ -50798,7 +50798,7 @@
               },
               {
                 "id": "d",
-                "label": "Documentation becomes illegal whenever a schedule slips by two weeks"
+                "label": "Slippage means documentation no longer matters and can be dropped without review"
               }
             ],
             "correctOptionId": "a",
@@ -50932,11 +50932,11 @@
               },
               {
                 "id": "b",
-                "label": "Teams can never deliver working software once more than one squad exists"
+                "label": "Working software becomes impossible once more than one squad contributes to a product"
               },
               {
                 "id": "c",
-                "label": "Clients are forbidden from giving feedback in every scaled programme"
+                "label": "Clients must be excluded from feedback in every programme that uses more than one team"
               },
               {
                 "id": "d",
@@ -52326,15 +52326,15 @@
               },
               {
                 "id": "b",
-                "label": "Immediate retirement of the product"
+                "label": "Immediate retirement of the live product before any build starts"
               },
               {
                 "id": "c",
-                "label": "Deleting the requirements document"
+                "label": "Deleting the signed requirements so design work can be ignored"
               },
               {
                 "id": "d",
-                "label": "Skipping straight to marketing posters"
+                "label": "Skipping build and test to publish marketing posters about the design"
               }
             ],
             "correctOptionId": "a",
@@ -52405,7 +52405,7 @@
               },
               {
                 "id": "d",
-                "label": "Because clients may never read emails, so documents replace all conversation"
+                "label": "To replace all conversation with paperwork even when a quick clarification would resolve the issue"
               }
             ],
             "correctOptionId": "c",
@@ -52536,7 +52536,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "No budgets are ever needed once a Waterfall plan exists on paper somewhere"
+                "label": "No budgets are needed once a Waterfall plan exists on paper somewhere"
               },
               {
                 "id": "b",
@@ -52548,7 +52548,7 @@
               },
               {
                 "id": "d",
-                "label": "Change is always free at every stage because signed documents already exist"
+                "label": "Change stays free at every stage because signed documents already exist"
               }
             ],
             "correctOptionId": "b",
@@ -52611,7 +52611,7 @@
               },
               {
                 "id": "b",
-                "label": "Refuse every conversation about the report forever without any impact analysis at all"
+                "label": "Refuse every conversation about the report without any impact analysis at all"
               },
               {
                 "id": "c",
@@ -52820,7 +52820,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Documentation is never allowed once coding has started on the project"
+                "label": "Documentation must stop completely once coding has started on the project"
               },
               {
                 "id": "b",
@@ -52828,7 +52828,7 @@
               },
               {
                 "id": "c",
-                "label": "Clients can never approve anything at stage gates or during testing"
+                "label": "Clients cannot approve anything at stage gates or during testing under Waterfall"
               },
               {
                 "id": "d",
@@ -52891,11 +52891,11 @@
             "options": [
               {
                 "id": "a",
-                "label": "Waterfall is always worse than Agile on every project in every sector"
+                "label": "Waterfall is worse than Agile on every project in every sector without exception"
               },
               {
                 "id": "b",
-                "label": "Agile is illegal on public-sector projects and must never be discussed"
+                "label": "Agile cannot be used on public-sector projects and should be excluded from discussion"
               },
               {
                 "id": "c",
@@ -52903,7 +52903,7 @@
               },
               {
                 "id": "d",
-                "label": "Methodology choice never needs justification from project characteristics"
+                "label": "Methodology choice needs no justification from project characteristics or constraints"
               }
             ],
             "correctOptionId": "c",
@@ -53645,7 +53645,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Agree, because sequential stages never work on any modern software project anywhere"
+                "label": "Agree, because sequential stages cannot work on any modern software project"
               },
               {
                 "id": "b",
@@ -53653,7 +53653,7 @@
               },
               {
                 "id": "c",
-                "label": "Say methodology never matters because tools and vendors decide everything alone"
+                "label": "Say methodology choice does not matter because tools and vendors decide everything"
               },
               {
                 "id": "d",
@@ -53904,7 +53904,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Yes: always choose Agile slogans over evidence from the actual project constraints"
+                "label": "Yes: choose Agile slogans over evidence from the actual project constraints"
               },
               {
                 "id": "b",
@@ -54001,7 +54001,7 @@
             "sourceQuestionId": "scenario",
             "prompt": "Name your scenario. Summarise requirements stability, team size, cross-team dependencies, uncertainty and how available the client or users are.",
             "placeholder": "Scenario: ... Stability: ... Team size: ... Dependencies: ... Uncertainty: ... Client/users: ...",
-            "guidance": "Give enough context that a reader can judge methodology fit. Do not invent Oakfield facts beyond what teaching already established.",
+            "guidance": "Give enough context that a reader can judge methodology fit. Do not invent Oakfield facts beyond what teaching already established. Equivalent wording that covers the same factors is accepted.",
             "minChars": 100
           }
         },
@@ -54019,7 +54019,7 @@
             "sourceQuestionId": "compare",
             "prompt": "Compare Agile incremental delivery, Scaled Agile and Waterfall for your scenario. For each approach, state one strength and one limitation given your factors.",
             "placeholder": "Agile: ... Scaled Agile: ... Waterfall: ...",
-            "guidance": "Tie each point to stability, scale, dependencies, uncertainty or client rhythm. Do not rank one method as always best.",
+            "guidance": "Tie each point to stability, scale, dependencies, uncertainty or client rhythm. Do not rank one method as always best. Equivalent wording that shows the same points is accepted.",
             "minChars": 140
           }
         },
@@ -54037,7 +54037,7 @@
             "sourceQuestionId": "recommend",
             "prompt": "Recommend which approach fits best now (or a justified blend of ideas). Explain what would make you change that recommendation.",
             "placeholder": "Recommend: ... Would change if: ...",
-            "guidance": "Justify from the scenario evidence. Week 14 will add RAD, Lean and fuller selection practice.",
+            "guidance": "Justify from the scenario evidence. Week 14 will add RAD, Lean and fuller selection practice. Equivalent wording that shows the same reasoning is accepted.",
             "minChars": 80
           }
         },
@@ -54055,7 +54055,7 @@
             "sourceQuestionId": "delay",
             "prompt": "Optional stretch: if a public digital project was delayed, note one factor that sounds like unstable requirements, weak coordination across teams, or costly late change under a fixed plan, and link it to one methodology lesson from this week.",
             "placeholder": "Public case (optional): ... Link: ...",
-            "guidance": "Keep claims cautious. Prefer factors over blame. The activity id suffix stays delay for continuity.",
+            "guidance": "Keep claims cautious. Prefer factors over blame. The activity id suffix stays delay for continuity. Equivalent wording that makes the same link is accepted.",
             "minChars": 60
           }
         }
@@ -54429,7 +54429,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Nothing — RAD always bans every form of testing and review"
+                "label": "Nothing — RAD treats testing and review as optional extras to drop"
               },
               {
                 "id": "b",
@@ -54437,7 +54437,7 @@
               },
               {
                 "id": "c",
-                "label": "RAD only applies to hardware devices and never to software"
+                "label": "RAD only applies to hardware devices and not to software services"
               },
               {
                 "id": "d",
@@ -54649,7 +54649,7 @@
               },
               {
                 "id": "b",
-                "label": "Delete all prototypes and switch to paper forever"
+                "label": "Delete all prototypes and switch the whole product back to paper"
               },
               {
                 "id": "c",
@@ -54788,7 +54788,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Because RAD never allows any form of documentation at all"
+                "label": "Because RAD forbids every form of documentation by definition"
               },
               {
                 "id": "b",
@@ -55933,19 +55933,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Go live tomorrow because RAD means speed always wins"
+                "label": "Go live tomorrow because RAD treats every deadline as more important than assurance"
               },
               {
                 "id": "b",
-                "label": "Delete the prototype so nobody can test it"
+                "label": "Delete the prototype entirely so no further trials or learning can continue"
               },
               {
                 "id": "c",
-                "label": "Refuse live release until agreed security and accessibility checks pass"
+                "label": "Hold live release until security and accessibility checks pass"
               },
               {
                 "id": "d",
-                "label": "Hide accessibility failures from the client"
+                "label": "Hide accessibility failures from the client and ship the untested build"
               }
             ],
             "correctOptionId": "c",
@@ -56253,7 +56253,7 @@
             "options": [
               {
                 "id": "a",
-                "label": "Deleting the test plan to look faster"
+                "label": "Deleting the test plan so the team appears faster on paper"
               },
               {
                 "id": "b",
@@ -56261,11 +56261,11 @@
               },
               {
                 "id": "c",
-                "label": "Delivering value by removing waste and improving flow, with quality built in"
+                "label": "Delivering value by cutting waste and keeping quality in"
               },
               {
                 "id": "d",
-                "label": "Adding as many handovers as possible between teams"
+                "label": "Adding as many handovers as possible between teams and managers"
               }
             ],
             "correctOptionId": "c",
@@ -56395,19 +56395,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Capture once in the system of record and stop the second typing step"
+                "label": "Capture once in the system of record and drop the retype"
               },
               {
                 "id": "b",
-                "label": "Hire more people to type faster into both places"
+                "label": "Hire more people so both systems are typed into even faster"
               },
               {
                 "id": "c",
-                "label": "Add a third system to type into"
+                "label": "Add a third clinic system that staff must also type into each day"
               },
               {
                 "id": "d",
-                "label": "Stop checking patient identity to save a minute"
+                "label": "Stop checking patient identity at booking to save a minute"
               }
             ],
             "correctOptionId": "a",
@@ -56538,19 +56538,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Ship anyway and apologise in a newsletter"
+                "label": "Ship anyway and apologise afterwards in a staff newsletter"
               },
               {
                 "id": "b",
-                "label": "Remove all tests so defects are noticed later by customers"
+                "label": "Remove all automated tests so customers notice defects later"
               },
               {
                 "id": "c",
-                "label": "Stop the null reaching live with a design or test check, and keep verifying it"
+                "label": "Block the null with a design or test check and keep verifying"
               },
               {
                 "id": "d",
-                "label": "Blame the night shift and change nothing"
+                "label": "Blame the night shift for the defect and change nothing in the build"
               }
             ],
             "correctOptionId": "c",
@@ -56609,19 +56609,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Lock both channels into a huge build before any trial"
+                "label": "Lock both channels into a huge build before any tutor trial runs"
               },
               {
                 "id": "b",
-                "label": "Never decide, so the project never ships"
+                "label": "Postpone every confirmation decision until funding has already ended"
               },
               {
                 "id": "c",
-                "label": "Choose email only because a sponsor saw it in a brochure"
+                "label": "Choose email only because a sponsor saw it once in a brochure"
               },
               {
                 "id": "d",
-                "label": "Ship a thin on-screen confirmation first, then decide on email from evidence"
+                "label": "Ship a thin on-screen confirmation first, then decide email from evidence"
               }
             ],
             "correctOptionId": "d",
@@ -56692,7 +56692,7 @@
               },
               {
                 "id": "d",
-                "label": "Skip monitoring so alerts are never checked"
+                "label": "Skip monitoring so nobody checks whether the alerts are working"
               }
             ],
             "correctOptionId": "a",
@@ -56822,19 +56822,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Make four more people copy the same configs by hand each time"
+                "label": "Make four more people copy the same configs by hand each release"
               },
               {
                 "id": "b",
-                "label": "Automate or standardise the config path so skilled time goes to valuable change"
+                "label": "Automate or standardise config so skilled time goes to valuable change"
               },
               {
                 "id": "c",
-                "label": "Ban all releases so nobody ever copies configuration again"
+                "label": "Stop all releases so nobody ever copies configuration into environments"
               },
               {
                 "id": "d",
-                "label": "Remove environment checks entirely to save two minutes"
+                "label": "Remove environment checks entirely just to save two minutes on the day"
               }
             ],
             "correctOptionId": "b",
@@ -58115,15 +58115,15 @@
             "options": [
               {
                 "id": "a",
-                "label": "RAD with weekly live trials of unverified rules"
+                "label": "RAD with weekly live trials of unverified statutory rules"
               },
               {
                 "id": "b",
-                "label": "No methodology at all"
+                "label": "No methodology at all, leaving each team to invent its own stages"
               },
               {
                 "id": "c",
-                "label": "Lean as 'skip the audit pack'"
+                "label": "Lean reinterpreted as permission to skip the audit documentation pack"
               },
               {
                 "id": "d",
@@ -58328,11 +58328,11 @@
             "options": [
               {
                 "id": "a",
-                "label": "No risk at all — methodologies never need any client contact"
+                "label": "No risk at all — methodologies can succeed without client contact"
               },
               {
                 "id": "b",
-                "label": "RAD becomes mandatory even without any user trials at all"
+                "label": "RAD becomes mandatory even when the sponsor refuses every trial"
               },
               {
                 "id": "c",
@@ -58400,19 +58400,19 @@
             "options": [
               {
                 "id": "a",
-                "label": "Only Waterfall with zero prototypes, because security exists"
+                "label": "Only Waterfall with zero prototypes, treating security packs as a ban on trials"
               },
               {
                 "id": "b",
-                "label": "RAD learning plus Waterfall-style gates before live data — methods can combine"
+                "label": "RAD learning plus Waterfall-style gates before live data"
               },
               {
                 "id": "c",
-                "label": "Only RAD with live personal data on day one"
+                "label": "Only RAD that puts live personal data into prototypes on day one"
               },
               {
                 "id": "d",
-                "label": "Scaled Agile because two people are on the team"
+                "label": "Scaled Agile solely because two people happen to be on the team"
               }
             ],
             "correctOptionId": "b",
@@ -58547,7 +58547,7 @@
               },
               {
                 "id": "b",
-                "label": "Agile or Lean-informed thin slices toward that proof"
+                "label": "Agile or Lean-informed thin slices towards that proof"
               },
               {
                 "id": "c",
@@ -58690,7 +58690,7 @@
               },
               {
                 "id": "b",
-                "label": "Ignore Wi-Fi because methodologies never care about constraints"
+                "label": "Ignore Wi-Fi because methodologies ignore venue constraints"
               },
               {
                 "id": "c",
@@ -59710,11 +59710,11 @@
             "options": [
               {
                 "id": "a",
-                "label": "Scaled Agile across fictional trains"
+                "label": "Scaled Agile across many trains for a two-developer contract"
               },
               {
                 "id": "b",
-                "label": "RAD with live personal data in week one"
+                "label": "RAD that puts live personal data into trials in week one"
               },
               {
                 "id": "c",
@@ -59722,7 +59722,7 @@
               },
               {
                 "id": "d",
-                "label": "Lean defined as cancelling the acceptance tests"
+                "label": "Lean redefined as cancelling acceptance tests to look faster"
               }
             ],
             "correctOptionId": "c",
@@ -59807,7 +59807,7 @@
             "sourceQuestionId": "case",
             "prompt": "Describe the case in four lines: users, goal, one constraint, and one uncertainty or waste you can see.",
             "placeholder": "Case: ...",
-            "guidance": "Be concrete. Name the constraint (budget, regulation, client access, legacy contract) and the uncertainty or waste.",
+            "guidance": "Be concrete. Name the constraint (budget, regulation, client access, legacy contract) and the uncertainty or waste. Equivalent wording is accepted.",
             "minChars": 80
           }
         },
@@ -59825,7 +59825,7 @@
             "sourceQuestionId": "compare",
             "prompt": "Compare at least three of: Agile, Scaled Agile, Waterfall, RAD, Lean. For each, state one benefit and one limitation in this case.",
             "placeholder": "1. ... 2. ... 3. ...",
-            "guidance": "Use case evidence. Mention if Lean would only complement another primary method.",
+            "guidance": "Use case evidence. Mention if Lean would only complement another primary method. Equivalent wording is accepted.",
             "minChars": 120
           }
         },
@@ -59843,7 +59843,7 @@
             "sourceQuestionId": "recommend",
             "prompt": "Recommend one primary methodology (and optional complement). Justify with requirements stability, complexity, team size, dependencies, client availability, budget or timescales, documentation, regulation, uncertainty, risk, quality and flexibility — pick the factors that actually apply.",
             "placeholder": "Recommendation: ... Justification: ...",
-            "guidance": "A client should see why this case supports your choice. Reject preference-only language.",
+            "guidance": "A client should see why this case supports your choice. Reject preference-only language. Equivalent wording is accepted.",
             "minChars": 140
           }
         },
@@ -59861,7 +59861,7 @@
             "sourceQuestionId": "alt-risk",
             "prompt": "Name one alternative that could also be justified, and one risk if your recommended approach is applied poorly (for example RAD without security, Lean as less testing, Agile without user access).",
             "placeholder": "Alternative: ... Poor-application risk: ...",
-            "guidance": "Show you can see another reasonable option and the failure mode of your own choice.",
+            "guidance": "Show you can see another reasonable option and the failure mode of your own choice. Equivalent wording is accepted.",
             "minChars": 80
           }
         }
